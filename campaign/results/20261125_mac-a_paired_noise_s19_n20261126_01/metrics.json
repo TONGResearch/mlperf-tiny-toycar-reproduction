@@ -1,0 +1,214 @@
+[
+  {
+    "run_id": "20261125_mac-a_paired_noise_s19_n20261126_01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_10db",
+    "machine_id": "01",
+    "n_normal": 350,
+    "n_anomaly": 264,
+    "n_failed": 0,
+    "roc_auc": 0.6563852813852814,
+    "standardized_pauc_0_1": 0.5089428115743905
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s19_n20261126_01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_10db",
+    "machine_id": "02",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.7438274932614556,
+    "standardized_pauc_0_1": 0.5750886650588736
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s19_n20261126_01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_10db",
+    "machine_id": "03",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.5466307277628032,
+    "standardized_pauc_0_1": 0.5153922542204568
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s19_n20261126_01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_10db",
+    "machine_id": "04",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.5635471698113208,
+    "standardized_pauc_0_1": 0.548418215349695
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s19_n20261126_01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_20db",
+    "machine_id": "01",
+    "n_normal": 350,
+    "n_anomaly": 264,
+    "n_failed": 0,
+    "roc_auc": 0.7033549783549784,
+    "standardized_pauc_0_1": 0.6037821827295512
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s19_n20261126_01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_20db",
+    "machine_id": "02",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.8184797843665769,
+    "standardized_pauc_0_1": 0.6999858135905802
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s19_n20261126_01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_20db",
+    "machine_id": "03",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.5802264150943396,
+    "standardized_pauc_0_1": 0.5355937012342176
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s19_n20261126_01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_20db",
+    "machine_id": "04",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.7333153638814016,
+    "standardized_pauc_0_1": 0.6043126684636119
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s19_n20261126_01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_10db",
+    "machine_id": "01",
+    "n_normal": 350,
+    "n_anomaly": 264,
+    "n_failed": 0,
+    "roc_auc": 0.6615584415584416,
+    "standardized_pauc_0_1": 0.51742993848257
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s19_n20261126_01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_10db",
+    "machine_id": "02",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.771967654986523,
+    "standardized_pauc_0_1": 0.6223010356078876
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s19_n20261126_01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_10db",
+    "machine_id": "03",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.565078167115903,
+    "standardized_pauc_0_1": 0.5122712441481061
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s19_n20261126_01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_10db",
+    "machine_id": "04",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.6704582210242588,
+    "standardized_pauc_0_1": 0.5537523052915307
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s19_n20261126_01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_20db",
+    "machine_id": "01",
+    "n_normal": 350,
+    "n_anomaly": 264,
+    "n_failed": 0,
+    "roc_auc": 0.7076190476190476,
+    "standardized_pauc_0_1": 0.5956368193210299
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s19_n20261126_01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_20db",
+    "machine_id": "02",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.8312776280323451,
+    "standardized_pauc_0_1": 0.704241736416513
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s19_n20261126_01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_20db",
+    "machine_id": "03",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.6020808625336928,
+    "standardized_pauc_0_1": 0.5367286139877997
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s19_n20261126_01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_20db",
+    "machine_id": "04",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.7761617250673855,
+    "standardized_pauc_0_1": 0.6215633423180593
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s19_n20261126_01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_10db",
+    "machine_id": "macro",
+    "n_machine_ids": 4,
+    "roc_auc": 0.6275976680552152,
+    "standardized_pauc_0_1": 0.5369604865508539
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s19_n20261126_01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_20db",
+    "machine_id": "macro",
+    "n_machine_ids": 4,
+    "roc_auc": 0.7088441354243241,
+    "standardized_pauc_0_1": 0.6109185915044902
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s19_n20261126_01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_10db",
+    "machine_id": "macro",
+    "n_machine_ids": 4,
+    "roc_auc": 0.6672656211712815,
+    "standardized_pauc_0_1": 0.5514386308825237
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s19_n20261126_01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_20db",
+    "machine_id": "macro",
+    "n_machine_ids": 4,
+    "roc_auc": 0.7292848158131178,
+    "standardized_pauc_0_1": 0.6145426280108505
+  }
+]

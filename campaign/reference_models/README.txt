@@ -1,0 +1,1 @@
+This folder contains the unchanged supplied H5 control model, its MD5 and the original source catalog. That catalog also describes source models not copied here. Final retrained models are in models_and_training/; final deployment graphs are in results/.

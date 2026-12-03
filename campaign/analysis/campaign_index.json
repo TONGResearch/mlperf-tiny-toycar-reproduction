@@ -1,0 +1,173 @@
+{
+  "runs": [
+    {
+      "run_id": "20261125_mac-a_paired_noise_s17_02",
+      "kind": "main",
+      "n_predictions": 14754,
+      "predictions_sha256": "f001dc9c6020e3e9b2132b79e1c65dee9b39d4fbbfb46d778ae81c5702fa8aea",
+      "protocol_sha256": "6ef6ea393b3f34b4ce39fbde6e592092c51c828b0854692caf56ca175d74f507",
+      "model_sha256": {
+        "fp32": "2f5e351db7949ccc01fb61a7b026ddc012408bc71cc2d1f5afa89798652b623d",
+        "int8": "7ed4687aaa1a34d496da7b9ad32006bad3b096c68b928fa58d40d502748b3cb3"
+      }
+    },
+    {
+      "run_id": "20261125_mac-a_paired_noise_s17_n20261126_02",
+      "kind": "main",
+      "n_predictions": 9836,
+      "predictions_sha256": "0cba5a913ab967a709c1d8c56834ee6ac0275cce62585a46b552066aa1c9a92e",
+      "protocol_sha256": "0a5a76813e25e80878a64a517c4cd12e63aeafba45dd724a8392c390dc13bf69",
+      "model_sha256": {
+        "fp32": "2f5e351db7949ccc01fb61a7b026ddc012408bc71cc2d1f5afa89798652b623d",
+        "int8": "7ed4687aaa1a34d496da7b9ad32006bad3b096c68b928fa58d40d502748b3cb3"
+      }
+    },
+    {
+      "run_id": "20261125_mac-a_paired_noise_s17_n20261127_02",
+      "kind": "main",
+      "n_predictions": 9836,
+      "predictions_sha256": "5a179a25982f3a0c703a03e72c4d568ea4d7f41f727e38d22ea6b7111eebbe53",
+      "protocol_sha256": "8cccf2fddaaae5796c131d8e53892cf8ee89f6d391e9a7f8dd0bbb0288390d09",
+      "model_sha256": {
+        "fp32": "2f5e351db7949ccc01fb61a7b026ddc012408bc71cc2d1f5afa89798652b623d",
+        "int8": "7ed4687aaa1a34d496da7b9ad32006bad3b096c68b928fa58d40d502748b3cb3"
+      }
+    },
+    {
+      "run_id": "20261125_mac-a_paired_noise_s18_01",
+      "kind": "main",
+      "n_predictions": 14754,
+      "predictions_sha256": "105825849f7cac028dfeb669bb98d34774d453532df3c068324180b8b3ad5f68",
+      "protocol_sha256": "f256a2c25f48959e035ffe507a710d8e3189a4ff5cdd4ae4b507f907a08856e5",
+      "model_sha256": {
+        "fp32": "a40b00be66e804b19cc14116bf1efcc5ea11945ee622d844c5110069c82ed650",
+        "int8": "38ec1322d33ce3e1c2e8151e8ecf73bee51d3a861855e457e698de6b92d58af1"
+      }
+    },
+    {
+      "run_id": "20261125_mac-a_paired_noise_s18_n20261126_01",
+      "kind": "main",
+      "n_predictions": 9836,
+      "predictions_sha256": "fb454613e244a78f2e2d8ac6ebc3a8b963526176fa7144e54fa957778ebe7764",
+      "protocol_sha256": "b8e67e90e60ccbd195dc3010d8a1210c5ec16e8d95b767325326b971ba12722d",
+      "model_sha256": {
+        "fp32": "a40b00be66e804b19cc14116bf1efcc5ea11945ee622d844c5110069c82ed650",
+        "int8": "38ec1322d33ce3e1c2e8151e8ecf73bee51d3a861855e457e698de6b92d58af1"
+      }
+    },
+    {
+      "run_id": "20261125_mac-a_paired_noise_s18_n20261127_01",
+      "kind": "main",
+      "n_predictions": 9836,
+      "predictions_sha256": "12f6d97bb7f4842fe5fbfd2ba94cfe3e506136fe913dee0cc6376499501717a9",
+      "protocol_sha256": "b376587d3ba293917cec41fd4e99fe64689a00c57233fbc12e8380d8c8c0cded",
+      "model_sha256": {
+        "fp32": "a40b00be66e804b19cc14116bf1efcc5ea11945ee622d844c5110069c82ed650",
+        "int8": "38ec1322d33ce3e1c2e8151e8ecf73bee51d3a861855e457e698de6b92d58af1"
+      }
+    },
+    {
+      "run_id": "20261125_mac-a_paired_noise_s19_01",
+      "kind": "main",
+      "n_predictions": 14754,
+      "predictions_sha256": "470f97a1a603ad759eaf40f61357cc2d20a1a59b3969480a42a1042d44939dd7",
+      "protocol_sha256": "473511b34153f2913657b7628083198e216bee3297db47f8f2f43828553bf617",
+      "model_sha256": {
+        "fp32": "5e1b3fcad13577b0dbf5768fa51122d75d53ee4aa60250a60d020f5db003ee40",
+        "int8": "f03ddb4e3ad11781a65a55ab4c128cc269f1228fd44000976ebaca0f17347670"
+      }
+    },
+    {
+      "run_id": "20261125_mac-a_paired_noise_s19_n20261126_01",
+      "kind": "main",
+      "n_predictions": 9836,
+      "predictions_sha256": "c74a729ec9b319c9d39c8ddde9e6163494d1c4081ba70004a8678814718d2c88",
+      "protocol_sha256": "7fbacee188db6313c60b9fac816fa4473b144aef5a88f3bb2b66396b2ac93922",
+      "model_sha256": {
+        "fp32": "5e1b3fcad13577b0dbf5768fa51122d75d53ee4aa60250a60d020f5db003ee40",
+        "int8": "f03ddb4e3ad11781a65a55ab4c128cc269f1228fd44000976ebaca0f17347670"
+      }
+    },
+    {
+      "run_id": "20261125_mac-a_paired_noise_s19_n20261127_01",
+      "kind": "main",
+      "n_predictions": 9836,
+      "predictions_sha256": "efef5448143375f3d87457e5654b60a6b7b010f8275999cce2ea796465c2e9c9",
+      "protocol_sha256": "b207cf422c5808262a13c5f2490be9b764eecc0de67081785a6e3275ac5b39f7",
+      "model_sha256": {
+        "fp32": "5e1b3fcad13577b0dbf5768fa51122d75d53ee4aa60250a60d020f5db003ee40",
+        "int8": "f03ddb4e3ad11781a65a55ab4c128cc269f1228fd44000976ebaca0f17347670"
+      }
+    },
+    {
+      "run_id": "20261125_mac-a_calibration_sensitivity_s17_c17202612_02",
+      "kind": "calibration_sensitivity",
+      "n_predictions": 2459,
+      "predictions_sha256": "0753fd14d024bf3db0f604e0499be52c1b1206afad852628c2d0811951768e9e",
+      "protocol_sha256": "9a3249e7493b43dabc238385daf9cce498f9b9377ae7c8c3971a22f4e17a24ce",
+      "model_sha256": {
+        "int8": "f5b017ff55429fa889eb93304f9862547828d1dc8bb769da85ab1261b97e0530"
+      }
+    },
+    {
+      "run_id": "20261125_mac-a_calibration_sensitivity_s17_c17202613_02",
+      "kind": "calibration_sensitivity",
+      "n_predictions": 2459,
+      "predictions_sha256": "5c911e90ce15e9ebb012336caf24d09c7b8defb57850e2428152f31cf0ac1666",
+      "protocol_sha256": "44c7e59893e6037b1997975e68268ea20f06db6350fec2cded40c5deaf885859",
+      "model_sha256": {
+        "int8": "bb1fb8dbdac366927cb2a0cfcf5c41c6baf973652c5db92d2ae6a3528c950ab5"
+      }
+    },
+    {
+      "run_id": "20261125_mac-a_calibration_sensitivity_s18_c17202612_01",
+      "kind": "calibration_sensitivity",
+      "n_predictions": 2459,
+      "predictions_sha256": "a89521f866ee595186627adbcfa52f62c3e8ecd82fe4266f8b043be8f6ccb2a9",
+      "protocol_sha256": "507a7a693f5356d944c1f740ebd14efdc99de3cb6dc45cad367e4f14ffaccefd",
+      "model_sha256": {
+        "int8": "06591c7e5542052a87addea926e132afe9e3022a40980cef59b3ef1882071171"
+      }
+    },
+    {
+      "run_id": "20261125_mac-a_calibration_sensitivity_s18_c17202613_01",
+      "kind": "calibration_sensitivity",
+      "n_predictions": 2459,
+      "predictions_sha256": "d494cccf415a5aa5e2d182f348fc97934a86356454b0fb74324dba512ea665ba",
+      "protocol_sha256": "83c3e3b1c64acc3d4211542d3cf2386516443e4b44a1c3ebe35db5c139088138",
+      "model_sha256": {
+        "int8": "f4fcd04dbcc6cb273779e04b5eb56c530e35af0122597406c17c72d3410bc671"
+      }
+    },
+    {
+      "run_id": "20261125_mac-a_calibration_sensitivity_s19_c17202612_01",
+      "kind": "calibration_sensitivity",
+      "n_predictions": 2459,
+      "predictions_sha256": "b350ccc7193deedc94aa008ea01a96a805abbd597ef69a67aae651b9b37459d2",
+      "protocol_sha256": "a2840df5534d3c6cd2d9b07bb97d6785d1116b20b0fe99bdbfb49198dac47b35",
+      "model_sha256": {
+        "int8": "90bec598e9f798f155bcf3583ffad14437a0c5676ffab229ef76cb2862f51e63"
+      }
+    },
+    {
+      "run_id": "20261125_mac-a_calibration_sensitivity_s19_c17202613_01",
+      "kind": "calibration_sensitivity",
+      "n_predictions": 2459,
+      "predictions_sha256": "44810a9eee93bd8f217b64c22c2fb4e500c1f49579d33a7037b4fef0b45be503",
+      "protocol_sha256": "4e76156d66b9afcba066afa5c5fbe38733570fcec65d5cc05a5e879b227cce7c",
+      "model_sha256": {
+        "int8": "0d1fc0fef0cc5113b5daf6471b9893f5d67aac45f6e1b36886467f676732e41b"
+      }
+    }
+  ],
+  "main_predictions": 103278,
+  "calibration_sensitivity_predictions": 14754,
+  "total_predictions": 118032,
+  "shared_waveform_hashes_verified_across_training_seeds": true,
+  "same_fixed_calibration_samples_across_training_seeds": true,
+  "calibration_manifest_sha256": {
+    "17202611": "ff65ca9f17e61a617ed07bdd8e5f938d30f319cf5599e7079c6b091b63460656",
+    "17202612": "fbd4b0a895267d93a8a0151df8c40117464cf9bfe0151112697b573216123e7c",
+    "17202613": "92b3641e54baebbe935bf4c932905ccd711f3cb6d686d4c1e711256b4be51007"
+  }
+}

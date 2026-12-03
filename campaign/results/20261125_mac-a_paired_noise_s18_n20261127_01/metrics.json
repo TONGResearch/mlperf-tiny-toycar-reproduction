@@ -1,0 +1,214 @@
+[
+  {
+    "run_id": "20261125_mac-a_paired_noise_s18_n20261127_01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_10db",
+    "machine_id": "01",
+    "n_normal": 350,
+    "n_anomaly": 264,
+    "n_failed": 0,
+    "roc_auc": 0.6596753246753246,
+    "standardized_pauc_0_1": 0.5111073137388927
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s18_n20261127_01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_10db",
+    "machine_id": "02",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.731633423180593,
+    "standardized_pauc_0_1": 0.5245283018867924
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s18_n20261127_01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_10db",
+    "machine_id": "03",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.57488948787062,
+    "standardized_pauc_0_1": 0.5124982266988225
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s18_n20261127_01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_10db",
+    "machine_id": "04",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.6647547169811321,
+    "standardized_pauc_0_1": 0.5315647609590013
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s18_n20261127_01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_20db",
+    "machine_id": "01",
+    "n_normal": 350,
+    "n_anomaly": 264,
+    "n_failed": 0,
+    "roc_auc": 0.7275757575757575,
+    "standardized_pauc_0_1": 0.6050922761449078
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s18_n20261127_01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_20db",
+    "machine_id": "02",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.8248086253369272,
+    "standardized_pauc_0_1": 0.683359341750603
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s18_n20261127_01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_20db",
+    "machine_id": "03",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.5994285714285714,
+    "standardized_pauc_0_1": 0.5344587884806355
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s18_n20261127_01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_20db",
+    "machine_id": "04",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.7765714285714286,
+    "standardized_pauc_0_1": 0.5976734288551567
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s18_n20261127_01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_10db",
+    "machine_id": "01",
+    "n_normal": 350,
+    "n_anomaly": 264,
+    "n_failed": 0,
+    "roc_auc": 0.6584632034632034,
+    "standardized_pauc_0_1": 0.5171451355661882
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s18_n20261127_01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_10db",
+    "machine_id": "02",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.748,
+    "standardized_pauc_0_1": 0.5392821676833593
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s18_n20261127_01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_10db",
+    "machine_id": "03",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.5806361185983827,
+    "standardized_pauc_0_1": 0.5121010072350688
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s18_n20261127_01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_10db",
+    "machine_id": "04",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.6817466307277629,
+    "standardized_pauc_0_1": 0.527592566321464
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s18_n20261127_01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_20db",
+    "machine_id": "01",
+    "n_normal": 350,
+    "n_anomaly": 264,
+    "n_failed": 0,
+    "roc_auc": 0.7632034632034632,
+    "standardized_pauc_0_1": 0.6099908863066758
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s18_n20261127_01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_20db",
+    "machine_id": "02",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.8554716981132076,
+    "standardized_pauc_0_1": 0.7154773726769755
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s18_n20261127_01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_20db",
+    "machine_id": "03",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.6330566037735849,
+    "standardized_pauc_0_1": 0.5401333522485459
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s18_n20261127_01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_20db",
+    "machine_id": "04",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.84,
+    "standardized_pauc_0_1": 0.6640658249397078
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s18_n20261127_01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_10db",
+    "machine_id": "macro",
+    "n_machine_ids": 4,
+    "roc_auc": 0.6577382381769175,
+    "standardized_pauc_0_1": 0.5199246508208772
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s18_n20261127_01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_20db",
+    "machine_id": "macro",
+    "n_machine_ids": 4,
+    "roc_auc": 0.7320960957281712,
+    "standardized_pauc_0_1": 0.6051459588078257
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s18_n20261127_01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_10db",
+    "machine_id": "macro",
+    "n_machine_ids": 4,
+    "roc_auc": 0.6672114881973372,
+    "standardized_pauc_0_1": 0.52403021920152
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s18_n20261127_01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_20db",
+    "machine_id": "macro",
+    "n_machine_ids": 4,
+    "roc_auc": 0.7729329412725638,
+    "standardized_pauc_0_1": 0.6324168590429762
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "status": "completed",
+  "high_precision_qualification_passed": true,
+  "failed_recordings": [],
+  "n_train": 6300,
+  "n_validation": 700,
+  "n_test": 0,
+  "limits": {
+    "max_absolute_recording_score_error": 0.001,
+    "max_relative_recording_score_error": 0.0001,
+    "max_relative_output_l2_error": 1e-05,
+    "max_float64_algebra_error": 1e-08
+  },
+  "maxima": {
+    "train": {
+      "algebra_max_abs": 1.8903101306477765e-11,
+      "absolute_score_error": 2.5700320684052258e-05,
+      "relative_score_error": 2.636243435831295e-06,
+      "relative_output_l2_error": 8.102617254636274e-06,
+      "max_abs_output_error": 0.00954533736152463
+    },
+    "validation": {
+      "algebra_max_abs": 9.166001291305292e-12,
+      "absolute_score_error": 1.804742517208524e-05,
+      "relative_score_error": 1.8452861696695205e-06,
+      "relative_output_l2_error": 4.325678197857145e-06,
+      "max_abs_output_error": 0.007564358251009651
+    }
+  },
+  "original_strict_FP32_gate": "historical_result_preserved_not_relabelled",
+  "reference_change": "training-diagnostic-informed; reported explicitly",
+  "model_sha256": "62d6e57556416de8b758731b8bc62a0621739d39d7b8ef1a5d4b01777298929c",
+  "elapsed_seconds": 91.96945741702802
+}

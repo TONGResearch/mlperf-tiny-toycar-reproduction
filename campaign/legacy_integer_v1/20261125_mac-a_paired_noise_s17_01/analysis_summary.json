@@ -1,0 +1,69 @@
+{
+  "status": "completed",
+  "n_bootstrap": 1000,
+  "macro_int8_minus_fp32": [
+    {
+      "contrast": "int8_minus_fp32",
+      "condition": "original",
+      "machine_id": "macro",
+      "metric": "roc_auc",
+      "estimate": -0.034120272808952135,
+      "ci95_low": -0.039436107112227274,
+      "ci95_high": -0.0291637923201013,
+      "n_bootstrap": 1000
+    },
+    {
+      "contrast": "int8_minus_fp32",
+      "condition": "original",
+      "machine_id": "macro",
+      "metric": "standardized_pauc_0_1",
+      "estimate": -0.02209597750809278,
+      "ci95_low": -0.03164569738024291,
+      "ci95_high": -0.013757668184182625,
+      "n_bootstrap": 1000
+    },
+    {
+      "contrast": "int8_minus_fp32",
+      "condition": "extra_awgn_20db",
+      "machine_id": "macro",
+      "metric": "roc_auc",
+      "estimate": 0.013202432001960362,
+      "ci95_low": 0.0077878905292820405,
+      "ci95_high": 0.019027835293637083,
+      "n_bootstrap": 1000
+    },
+    {
+      "contrast": "int8_minus_fp32",
+      "condition": "extra_awgn_20db",
+      "machine_id": "macro",
+      "metric": "standardized_pauc_0_1",
+      "estimate": -0.009987715859116064,
+      "ci95_low": -0.0160530762476518,
+      "ci95_high": -0.0032565225241490063,
+      "n_bootstrap": 1000
+    },
+    {
+      "contrast": "int8_minus_fp32",
+      "condition": "extra_awgn_10db",
+      "machine_id": "macro",
+      "metric": "roc_auc",
+      "estimate": -0.03894339622641507,
+      "ci95_low": -0.04766042891856573,
+      "ci95_high": -0.029905277250265445,
+      "n_bootstrap": 1000
+    },
+    {
+      "contrast": "int8_minus_fp32",
+      "condition": "extra_awgn_10db",
+      "machine_id": "macro",
+      "metric": "standardized_pauc_0_1",
+      "estimate": -0.0018907152099802982,
+      "ci95_low": -0.004248466900527608,
+      "ci95_high": 0.0006646870177158509,
+      "n_bootstrap": 1000
+    }
+  ],
+  "runtime_seconds": 2.6105289579718374,
+  "metric_crosscheck": "passed_100_tied_fixtures_and_all_observed_IDs",
+  "strict_gate_failure_preserved": true
+}

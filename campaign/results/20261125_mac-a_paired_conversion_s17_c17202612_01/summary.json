@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "scope": "exploratory_same_folded_graph_FP32_INT8_pair",
+  "original_keras_strict_gate_passed": false,
+  "original_keras_task_qualification_passed": false,
+  "paired_fp32_functional_graph_equals_audited_source": true,
+  "fp32_sha256": "2f5e351db7949ccc01fb61a7b026ddc012408bc71cc2d1f5afa89798652b623d",
+  "int8_sha256": "f5b017ff55429fa889eb93304f9862547828d1dc8bb769da85ab1261b97e0530",
+  "fp32_bytes": 1067876,
+  "int8_bytes": 276296,
+  "fp32_to_int8_file_size_ratio": 3.864970900773084,
+  "input_quantization": {
+    "scale": 0.35494327545166016,
+    "zero_point": 84
+  },
+  "output_quantization": {
+    "scale": 0.3337499797344208,
+    "zero_point": 91
+  },
+  "n_calibration_recordings": 224,
+  "n_calibration_frames": 1792,
+  "no_float_fallback": true,
+  "operations": [
+    "FULLY_CONNECTED",
+    "FULLY_CONNECTED",
+    "FULLY_CONNECTED",
+    "FULLY_CONNECTED",
+    "FULLY_CONNECTED",
+    "FULLY_CONNECTED",
+    "FULLY_CONNECTED",
+    "FULLY_CONNECTED",
+    "FULLY_CONNECTED",
+    "FULLY_CONNECTED",
+    "DELEGATE"
+  ]
+}

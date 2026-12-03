@@ -1,0 +1,12 @@
+{
+  "protocol_id": "runtime_quantize_v2",
+  "reason": "native oracle disagreed with initial custom nearest-even conversion on 10 of 1756160 normal-training-probe input elements; golden half cases also differed",
+  "evidence": "runs/20261126_mac-a_integer_runtime_oracle_01",
+  "preprocessing": "TFLite QUANTIZE builtin version2; FLOAT32 to INT8; BUILTIN_WITHOUT_DEFAULT_DELEGATES; feature matrix shape196x640; num_threads1",
+  "calibration_weights_noise_conditions_unchanged": true,
+  "initial_seed17_evaluations_retained": true,
+  "final_seed17_evaluation_suffix": "02",
+  "final_seed18_and_19_evaluation_suffix": "01",
+  "input_range_audit": "fraction outside float representable grid endpoints; actual int8 endpoint counts separately; no ambiguous round-before-clip estimate",
+  "registration": "engineering correction based on training numerical oracle, not selection by test metrics"
+}

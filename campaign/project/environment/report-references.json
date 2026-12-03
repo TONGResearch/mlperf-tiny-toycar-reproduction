@@ -1,0 +1,40 @@
+{
+  "references": [
+    {
+      "id": 1,
+      "citation": "C. Banbury et al., MLPerf Tiny Benchmark, 2021.",
+      "url": "https://arxiv.org/abs/2106.07597"
+    },
+    {
+      "id": 2,
+      "citation": "MLCommons, tiny anomaly-detection reference, fixed commit 4addd0fa08d216e20637637874e084895f289da4.",
+      "url": "https://github.com/mlcommons/tiny/tree/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection"
+    },
+    {
+      "id": 3,
+      "citation": "Y. Koizumi et al., ToyADMOS: A Dataset of Miniature-Machine Operating Sounds for Anomalous Sound Detection, 2019.",
+      "url": "https://arxiv.org/abs/1908.03299"
+    },
+    {
+      "id": 4,
+      "citation": "H. Purohit et al., MIMII Dataset: Sound Dataset for Malfunctioning Industrial Machine Investigation and Inspection, 2019.",
+      "url": "https://arxiv.org/abs/1909.09347"
+    },
+    {
+      "id": 5,
+      "citation": "Y. Koizumi et al., Description and Discussion on DCASE2020 Challenge Task2: Unsupervised Anomalous Sound Detection for Machine Condition Monitoring, 2020.",
+      "url": "https://arxiv.org/abs/2006.05822"
+    },
+    {
+      "id": 6,
+      "citation": "DCASE 2020 Challenge Task 2 Development Dataset, Zenodo record 3678171, version 1.0.",
+      "url": "https://zenodo.org/records/3678171"
+    },
+    {
+      "id": 7,
+      "citation": "DCASE 2020 Challenge Task 2 Additional Training Dataset, Zenodo record 3727685, version 1.0.",
+      "url": "https://zenodo.org/records/3727685"
+    }
+  ],
+  "source_scope": "primary paper metadata/abstracts, dataset descriptions and pinned local source; not a state-of-the-art literature review"
+}

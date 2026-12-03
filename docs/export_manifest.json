@@ -1,0 +1,3136 @@
+{
+  "version": "0.1.0",
+  "public_snapshot_date": "2026-12-01",
+  "source_package_manifest_sha256": "5697aa390c1a6ff4792e374148979813c201854071852853cbdba91a897a3059",
+  "source_package_file_count": 557,
+  "public_payload_file_count": 446,
+  "note": "Source hashes describe original artifacts. Public hashes describe the path-normalized curated files. Embedded historical hashes may identify original records. Original source package is unchanged. Native checkpoints, host logs and private materials are omitted.",
+  "files": [
+    {
+      "path": "campaign/REPRODUCE.txt",
+      "source_sha256": "7b869ea9309acc83fdd3cf4231c5685ffe568710f6b351d2c991180eb866f753",
+      "public_sha256": "cec95f176d85a36fb8ac67f876dede7137fd8a0a297ae428a59b188b3858a4d9",
+      "path_normalized": true
+    },
+    {
+      "path": "campaign/ToyCar_Report_EN.pdf",
+      "source_sha256": "4b6917830f470f9f2ead8db7219cd883602419330fe0316f1fdf6d6f2688d542",
+      "public_sha256": "4b6917830f470f9f2ead8db7219cd883602419330fe0316f1fdf6d6f2688d542",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/UPSTREAM_LICENSE.md",
+      "source_sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "public_sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/analysis/aggregate_metrics.csv",
+      "source_sha256": "e8c49053a1f42581de3048a361187539bbd7a85f4463f743e3f3dabfd091cbce",
+      "public_sha256": "e8c49053a1f42581de3048a361187539bbd7a85f4463f743e3f3dabfd091cbce",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/analysis/aggregate_metrics.json",
+      "source_sha256": "2bbd05b01b4fc95e075833e2630388a2f94a062e1aee6095cd40a90e03f08acc",
+      "public_sha256": "2bbd05b01b4fc95e075833e2630388a2f94a062e1aee6095cd40a90e03f08acc",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/analysis/all_seed_condition_metrics.csv",
+      "source_sha256": "ff90244de705f9e02d25c55cc337d0a5c6ad0d794666c8ba58c0fa393b046784",
+      "public_sha256": "ff90244de705f9e02d25c55cc337d0a5c6ad0d794666c8ba58c0fa393b046784",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/analysis/analysis_protocol.json",
+      "source_sha256": "adc4889d447d5ee22f51ffe9ee0cfc99430883d2d23b6d6296f5bf81434c4a83",
+      "public_sha256": "adc4889d447d5ee22f51ffe9ee0cfc99430883d2d23b6d6296f5bf81434c4a83",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/analysis/calibration_sensitivity.csv",
+      "source_sha256": "403ea33c39cd24f9af7f78a5be65f2cfb392bae5dc8574dfed531770e1426761",
+      "public_sha256": "403ea33c39cd24f9af7f78a5be65f2cfb392bae5dc8574dfed531770e1426761",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/analysis/calibration_sensitivity.png",
+      "source_sha256": "a7cf1d237a5bb2c86eb2ead3a0fe25582a7d919f6bdf8b54fe951d6f8d090379",
+      "public_sha256": "a7cf1d237a5bb2c86eb2ead3a0fe25582a7d919f6bdf8b54fe951d6f8d090379",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/analysis/campaign_index.json",
+      "source_sha256": "7698f7abcfda3a861239e814e758414fc2396ffc5eb4459153f34494f37ff023",
+      "public_sha256": "7698f7abcfda3a861239e814e758414fc2396ffc5eb4459153f34494f37ff023",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/analysis/campaign_results.png",
+      "source_sha256": "d9ca5bcac84200c6d42c11c791edb51cd2e252069c11883974132fd3b29a2f0f",
+      "public_sha256": "d9ca5bcac84200c6d42c11c791edb51cd2e252069c11883974132fd3b29a2f0f",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/analysis/campaign_results.svg",
+      "source_sha256": "c5bb81ca1931625a339c09bd10cbb4feab8a52622f76b83e202724b53d539dd8",
+      "public_sha256": "c5bb81ca1931625a339c09bd10cbb4feab8a52622f76b83e202724b53d539dd8",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/analysis/integer_interface_revision_comparison.csv",
+      "source_sha256": "444876682b5fead85b0f1e724d154ea38263adcd4cf802f938484b08bb066c3f",
+      "public_sha256": "444876682b5fead85b0f1e724d154ea38263adcd4cf802f938484b08bb066c3f",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/analysis/paired_conditional_intervals.csv",
+      "source_sha256": "a0a4f819a3d4d847babbb217d2d0d21b2b95f55447e49b02e9503262e5113ba9",
+      "public_sha256": "a0a4f819a3d4d847babbb217d2d0d21b2b95f55447e49b02e9503262e5113ba9",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/analysis/per_training_seed.csv",
+      "source_sha256": "d53afe5f10e662776080db069219568e99f3c209d6597e33ff924112bbc10b54",
+      "public_sha256": "d53afe5f10e662776080db069219568e99f3c209d6597e33ff924112bbc10b54",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/analysis/report_figures/main_results.png",
+      "source_sha256": "aab886337e33ab6e56187fcfcb1f1a4a078b389246875794fffb378caa885bc9",
+      "public_sha256": "aab886337e33ab6e56187fcfcb1f1a4a078b389246875794fffb378caa885bc9",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/analysis/report_metadata.json",
+      "source_sha256": "c0fd200f5401c12721fa736fe3e0f161666edd9e4e8c82636f5ec7d86b5a2e85",
+      "public_sha256": "c0fd200f5401c12721fa736fe3e0f161666edd9e4e8c82636f5ec7d86b5a2e85",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/analysis/summary.json",
+      "source_sha256": "578ba8ba0339dca80473e902534cc60e4921343b18b9517f512430ec80dd69b3",
+      "public_sha256": "578ba8ba0339dca80473e902534cc60e4921343b18b9517f512430ec80dd69b3",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/controls/20261125_mac-a_pretrained_development_01/comparison.json",
+      "source_sha256": "1cc67d790f672578cebccaea593c3543d436bea7a23bed5f3334fcf417aeeb17",
+      "public_sha256": "1cc67d790f672578cebccaea593c3543d436bea7a23bed5f3334fcf417aeeb17",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/controls/20261125_mac-a_pretrained_development_01/development_roc.png",
+      "source_sha256": "389727b97dd3eb142a9a0f026a9e4547e8294e77fe7f2d7d47661872b1b0c8c0",
+      "public_sha256": "389727b97dd3eb142a9a0f026a9e4547e8294e77fe7f2d7d47661872b1b0c8c0",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/controls/20261125_mac-a_pretrained_development_01/development_roc.svg",
+      "source_sha256": "c125985e784722b74a85e58d7f0764fba6883c177fcf52bd5dcd210e16ce5ec5",
+      "public_sha256": "c125985e784722b74a85e58d7f0764fba6883c177fcf52bd5dcd210e16ce5ec5",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/controls/20261125_mac-a_pretrained_development_01/metadata.json",
+      "source_sha256": "636d97e2838957b775a82cc77f5f5c8150ed584a633c6fe616b24ae5097bf8f0",
+      "public_sha256": "636d97e2838957b775a82cc77f5f5c8150ed584a633c6fe616b24ae5097bf8f0",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/controls/20261125_mac-a_pretrained_development_01/metrics.csv",
+      "source_sha256": "d7b1215bdb9f47e5e7355810bca7616deb7539b91d47704bd7c43511f54c1020",
+      "public_sha256": "d7b1215bdb9f47e5e7355810bca7616deb7539b91d47704bd7c43511f54c1020",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/controls/20261125_mac-a_pretrained_development_01/metrics.json",
+      "source_sha256": "870e32398386b65c8ffce08c1590e2c25970703599b5eac01980c3b193d4eb27",
+      "public_sha256": "870e32398386b65c8ffce08c1590e2c25970703599b5eac01980c3b193d4eb27",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/controls/20261125_mac-a_pretrained_development_01/plot_provenance.json",
+      "source_sha256": "81420674024b2da8c45f5f68fd4e23ffa53998378bc9d7d9734ab6d408d137fd",
+      "public_sha256": "81420674024b2da8c45f5f68fd4e23ffa53998378bc9d7d9734ab6d408d137fd",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/controls/20261125_mac-a_pretrained_development_01/predictions.csv",
+      "source_sha256": "c1982bf9292c78c43191c21857bbbf9fa68ef19e8c9d08fcddf9fe36cb41311f",
+      "public_sha256": "c1982bf9292c78c43191c21857bbbf9fa68ef19e8c9d08fcddf9fe36cb41311f",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/controls/20261125_mac-a_pretrained_development_01/reference_score_differences.csv",
+      "source_sha256": "e8699ab8844f6219609214cf5f1427997c77db6ad993290aeef9f426ad55a6d6",
+      "public_sha256": "e8699ab8844f6219609214cf5f1427997c77db6ad993290aeef9f426ad55a6d6",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/controls/20261125_mac-a_retrained_development_s17_01/development_roc.png",
+      "source_sha256": "5dd5b0339c859318bd8d25e975343987bc8ba3cee47634dc1f3ebf8e645b0cb7",
+      "public_sha256": "5dd5b0339c859318bd8d25e975343987bc8ba3cee47634dc1f3ebf8e645b0cb7",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/controls/20261125_mac-a_retrained_development_s17_01/development_roc.svg",
+      "source_sha256": "25ead698b38527e9f29c3c1c07ec5cc3c2d08e48b53fe6a6cf8902c90dd13529",
+      "public_sha256": "25ead698b38527e9f29c3c1c07ec5cc3c2d08e48b53fe6a6cf8902c90dd13529",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/controls/20261125_mac-a_retrained_development_s17_01/metadata.json",
+      "source_sha256": "e6795e96f87c6a9f128c6ead17af083eed973682ac11565a28a995ba524ceab4",
+      "public_sha256": "e6795e96f87c6a9f128c6ead17af083eed973682ac11565a28a995ba524ceab4",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/controls/20261125_mac-a_retrained_development_s17_01/metrics.csv",
+      "source_sha256": "93fc3f68c206fbc3c7ecc095625d6ea31bb863f5b8a6d31be855263cef8ff720",
+      "public_sha256": "93fc3f68c206fbc3c7ecc095625d6ea31bb863f5b8a6d31be855263cef8ff720",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/controls/20261125_mac-a_retrained_development_s17_01/metrics.json",
+      "source_sha256": "217d6cb9fad64fa49604ec408eb608b49e9ce15e50558137b2c94bb1ded003a1",
+      "public_sha256": "217d6cb9fad64fa49604ec408eb608b49e9ce15e50558137b2c94bb1ded003a1",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/controls/20261125_mac-a_retrained_development_s17_01/plot_provenance.json",
+      "source_sha256": "035e65445f4c07c805c870227018c2ecad629861af7c2fef63fc38a406747f72",
+      "public_sha256": "035e65445f4c07c805c870227018c2ecad629861af7c2fef63fc38a406747f72",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/controls/20261125_mac-a_retrained_development_s17_01/predictions.csv",
+      "source_sha256": "d7d7b99f8d24dfc805fd944b12e424afa2af5032040c5b443a0399459fa516c7",
+      "public_sha256": "d7d7b99f8d24dfc805fd944b12e424afa2af5032040c5b443a0399459fa516c7",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/controls/20261125_mac-a_retrained_development_s18_01/metadata.json",
+      "source_sha256": "25c4fe239d050ad5e0d14fe72820095201f5b69693bc1aff089c8118ede8638c",
+      "public_sha256": "25c4fe239d050ad5e0d14fe72820095201f5b69693bc1aff089c8118ede8638c",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/controls/20261125_mac-a_retrained_development_s18_01/metrics.csv",
+      "source_sha256": "093fa65621a5c63647c0851bd46f314c1cd6cf443f00efeb3924510697c091c5",
+      "public_sha256": "093fa65621a5c63647c0851bd46f314c1cd6cf443f00efeb3924510697c091c5",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/controls/20261125_mac-a_retrained_development_s18_01/metrics.json",
+      "source_sha256": "1e9c1f286604ebe7a19af044d367bade6aa7755c1cd321ff2673bc5db88b4fc5",
+      "public_sha256": "1e9c1f286604ebe7a19af044d367bade6aa7755c1cd321ff2673bc5db88b4fc5",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/controls/20261125_mac-a_retrained_development_s18_01/predictions.csv",
+      "source_sha256": "c0eb7365f5022184c98558fb8fa7415b40a7a45cb7f5b3b3bd765c54ba0e411a",
+      "public_sha256": "c0eb7365f5022184c98558fb8fa7415b40a7a45cb7f5b3b3bd765c54ba0e411a",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/controls/20261125_mac-a_retrained_development_s19_01/metadata.json",
+      "source_sha256": "f1e88987eb499d303064f66c5d7a70b8aabdab51f239f25fa3d36a075b7d4e60",
+      "public_sha256": "f1e88987eb499d303064f66c5d7a70b8aabdab51f239f25fa3d36a075b7d4e60",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/controls/20261125_mac-a_retrained_development_s19_01/metrics.csv",
+      "source_sha256": "d1038136eb68ca358f07dceb2077458069138617f32405f226f74d40796dbd8e",
+      "public_sha256": "d1038136eb68ca358f07dceb2077458069138617f32405f226f74d40796dbd8e",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/controls/20261125_mac-a_retrained_development_s19_01/metrics.json",
+      "source_sha256": "5e17666df391ed6d70fb08826884b4ca18810679ed669fcd946ec146634bbee7",
+      "public_sha256": "5e17666df391ed6d70fb08826884b4ca18810679ed669fcd946ec146634bbee7",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/controls/20261125_mac-a_retrained_development_s19_01/predictions.csv",
+      "source_sha256": "f4d1b69ae2aebb40e93ae51e33cdac9fe608677757c8a57d1d3256bb86db96ca",
+      "public_sha256": "f4d1b69ae2aebb40e93ae51e33cdac9fe608677757c8a57d1d3256bb86db96ca",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/data_provenance/development_archive_manifest.json",
+      "source_sha256": "7c76880102ae34b50805064ebb6953f0ae922f4aadcec555b43c5a58e36fade7",
+      "public_sha256": "7c76880102ae34b50805064ebb6953f0ae922f4aadcec555b43c5a58e36fade7",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/data_provenance/development_test_manifest.json",
+      "source_sha256": "73817e1bfe78de923f08d95f58da44741081f5c93cb693483a784494131aa58a",
+      "public_sha256": "73817e1bfe78de923f08d95f58da44741081f5c93cb693483a784494131aa58a",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/data_provenance/feature_cache_metadata.json",
+      "source_sha256": "9358730dd8a9fc2099a35a4d57273709815c5391b5400ba8eddb1ebbcdb5aa24",
+      "public_sha256": "9358730dd8a9fc2099a35a4d57273709815c5391b5400ba8eddb1ebbcdb5aa24",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/data_provenance/full_training_archives.json",
+      "source_sha256": "5a5239611d1f98815319247dd4b67674a1e9f83b6f4e2685bd9046efd8a2f9e0",
+      "public_sha256": "5a5239611d1f98815319247dd4b67674a1e9f83b6f4e2685bd9046efd8a2f9e0",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/data_provenance/full_training_manifest.json",
+      "source_sha256": "a93dc6cb5c0a7dca6674f0c19aad42a49228bf1487c6877902b9d47607aeee43",
+      "public_sha256": "a93dc6cb5c0a7dca6674f0c19aad42a49228bf1487c6877902b9d47607aeee43",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/data_provenance/recording_identity_audit_followup.json",
+      "source_sha256": "619a24af17aacbc17634d540ae025fc0c66aaee272baaf8f1586a7119ea5a6bd",
+      "public_sha256": "619a24af17aacbc17634d540ae025fc0c66aaee272baaf8f1586a7119ea5a6bd",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/data_provenance/split_integrity_audit.json",
+      "source_sha256": "6520a370ef72beb3ed7a6be1e9ead217cf66961ae95a9fb0bc4701082fa5fed4",
+      "public_sha256": "6520a370ef72beb3ed7a6be1e9ead217cf66961ae95a9fb0bc4701082fa5fed4",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/data_provenance/zenodo_3678171.json",
+      "source_sha256": "2bca5ba9e92cd0480a724e65680d0502f4b4d24f65388152168a117cb3752d24",
+      "public_sha256": "2bca5ba9e92cd0480a724e65680d0502f4b4d24f65388152168a117cb3752d24",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/data_provenance/zenodo_3727685.json",
+      "source_sha256": "5aebd2ecf5e49352b129cd84f98122580e5ab61aecd5705eb449e20256b579cd",
+      "public_sha256": "5aebd2ecf5e49352b129cd84f98122580e5ab61aecd5705eb449e20256b579cd",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_calibration_sensitivity_s17_c17202612_01/metadata.json",
+      "source_sha256": "4b25f40b83947a27a24e0deac7acc20d81b4647cd0190b1ac04c4ebf88ffd111",
+      "public_sha256": "4b25f40b83947a27a24e0deac7acc20d81b4647cd0190b1ac04c4ebf88ffd111",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_calibration_sensitivity_s17_c17202612_01/metrics.csv",
+      "source_sha256": "428655a5d8297963e8b3f76b5568ff5430671aed925a2926e2629f4ec911229e",
+      "public_sha256": "428655a5d8297963e8b3f76b5568ff5430671aed925a2926e2629f4ec911229e",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_calibration_sensitivity_s17_c17202612_01/metrics.json",
+      "source_sha256": "eeabee771c2a03466a6ebf0c44eed620652f061a87fa5f1c8bcdab31fc303859",
+      "public_sha256": "eeabee771c2a03466a6ebf0c44eed620652f061a87fa5f1c8bcdab31fc303859",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_calibration_sensitivity_s17_c17202612_01/noise_audit.csv",
+      "source_sha256": "88e21f1970fd4667f7bc85787bede00aa44969fd4dfad0b3de255d2ef8b67129",
+      "public_sha256": "88e21f1970fd4667f7bc85787bede00aa44969fd4dfad0b3de255d2ef8b67129",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_calibration_sensitivity_s17_c17202612_01/predictions.csv",
+      "source_sha256": "a0e1ef5084b050c934de61456d196499b22751b7852df8781cb38491efabe2a1",
+      "public_sha256": "a0e1ef5084b050c934de61456d196499b22751b7852df8781cb38491efabe2a1",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_calibration_sensitivity_s17_c17202612_01/protocol.json",
+      "source_sha256": "a07f3d8a3a285f374f8e899eea82e980d3f4fac65e1021d4a0e4b03728be9edb",
+      "public_sha256": "a07f3d8a3a285f374f8e899eea82e980d3f4fac65e1021d4a0e4b03728be9edb",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_calibration_sensitivity_s17_c17202613_01/metadata.json",
+      "source_sha256": "bdd48485bafc0d2edc150f6d53f7d357c25fafbed111b137d00a9e98ce508f64",
+      "public_sha256": "bdd48485bafc0d2edc150f6d53f7d357c25fafbed111b137d00a9e98ce508f64",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_calibration_sensitivity_s17_c17202613_01/metrics.csv",
+      "source_sha256": "f30ca0a5f1aeb27ff892ed5ce69be568793093af1a5bfea88d04a149b29862ec",
+      "public_sha256": "f30ca0a5f1aeb27ff892ed5ce69be568793093af1a5bfea88d04a149b29862ec",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_calibration_sensitivity_s17_c17202613_01/metrics.json",
+      "source_sha256": "6ca1709a1ec51aafbfbeadc41acec2a225b9db379e01533564290f68de542aa1",
+      "public_sha256": "6ca1709a1ec51aafbfbeadc41acec2a225b9db379e01533564290f68de542aa1",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_calibration_sensitivity_s17_c17202613_01/noise_audit.csv",
+      "source_sha256": "88e21f1970fd4667f7bc85787bede00aa44969fd4dfad0b3de255d2ef8b67129",
+      "public_sha256": "88e21f1970fd4667f7bc85787bede00aa44969fd4dfad0b3de255d2ef8b67129",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_calibration_sensitivity_s17_c17202613_01/predictions.csv",
+      "source_sha256": "f482815bb78459bf74e7506877540536aa91156bbb0a381167ca5d9c0935bd15",
+      "public_sha256": "f482815bb78459bf74e7506877540536aa91156bbb0a381167ca5d9c0935bd15",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_calibration_sensitivity_s17_c17202613_01/protocol.json",
+      "source_sha256": "60372933c6fa2fd69e3354891172986d45096ba3be7440db26def9f01991c1a2",
+      "public_sha256": "60372933c6fa2fd69e3354891172986d45096ba3be7440db26def9f01991c1a2",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_paired_noise_s17_01/absolute_metrics_with_ci.json",
+      "source_sha256": "c91f830da35672239806f02a503ba70ff5eaa4975bcc738281766a9ba876900f",
+      "public_sha256": "c91f830da35672239806f02a503ba70ff5eaa4975bcc738281766a9ba876900f",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_paired_noise_s17_01/analysis_protocol.json",
+      "source_sha256": "04f5a2c05d4565c1878c31e86d042ba12bf704f9c6821ddc4f54bb6b449caeb8",
+      "public_sha256": "04f5a2c05d4565c1878c31e86d042ba12bf704f9c6821ddc4f54bb6b449caeb8",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_paired_noise_s17_01/analysis_summary.json",
+      "source_sha256": "b5d1e59a8add7ece9b733965a233b4d6d8cbeec0c228166bf9e4db93919a3862",
+      "public_sha256": "b5d1e59a8add7ece9b733965a233b4d6d8cbeec0c228166bf9e4db93919a3862",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_paired_noise_s17_01/bootstrap_differences.csv",
+      "source_sha256": "e138c91dac6de106d25fed6806aaf4b0fe11e5503d4b09c6f9c5768d0216149e",
+      "public_sha256": "e138c91dac6de106d25fed6806aaf4b0fe11e5503d4b09c6f9c5768d0216149e",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_paired_noise_s17_01/input_saturation.json",
+      "source_sha256": "02b7f46ce42da743a5db37091e6874db05c75f0fd0ca5c5b352fae9020d5733c",
+      "public_sha256": "02b7f46ce42da743a5db37091e6874db05c75f0fd0ca5c5b352fae9020d5733c",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_paired_noise_s17_01/keras_vs_paired_fp32.csv",
+      "source_sha256": "d0f23c0d29f7ca98e79f6408077e0de5422ef253a214bb55202a85c12c0da154",
+      "public_sha256": "d0f23c0d29f7ca98e79f6408077e0de5422ef253a214bb55202a85c12c0da154",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_paired_noise_s17_01/metadata.json",
+      "source_sha256": "ac12d1a64d17587afe915d06af40b2c79ab0b606f4520b900daeb1ffe543f98e",
+      "public_sha256": "ac12d1a64d17587afe915d06af40b2c79ab0b606f4520b900daeb1ffe543f98e",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_paired_noise_s17_01/metrics.csv",
+      "source_sha256": "d9061055dbccddb496db2f088a318297ba165cb73b85a53040f20b5a2823c661",
+      "public_sha256": "d9061055dbccddb496db2f088a318297ba165cb73b85a53040f20b5a2823c661",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_paired_noise_s17_01/metrics.json",
+      "source_sha256": "493d52d157d0d9d5d28febcc133b2e2eed0d0cee04a4b9704c58d86053807673",
+      "public_sha256": "493d52d157d0d9d5d28febcc133b2e2eed0d0cee04a4b9704c58d86053807673",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_paired_noise_s17_01/noise_audit.csv",
+      "source_sha256": "d97cb1fb9835f65063ddf3acbd0a2a14749352b5ba087a82c538d62ce3ccf22a",
+      "public_sha256": "d97cb1fb9835f65063ddf3acbd0a2a14749352b5ba087a82c538d62ce3ccf22a",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_paired_noise_s17_01/noise_summary.json",
+      "source_sha256": "5224a821d9dffe9a422ac19eb7b4d856277838a088969e3941e46657f8875e87",
+      "public_sha256": "5224a821d9dffe9a422ac19eb7b4d856277838a088969e3941e46657f8875e87",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_paired_noise_s17_01/predictions.csv",
+      "source_sha256": "4d0846c701e11814212664b833ba6d7b00ce943d750a7d16692b67e4ee2302cd",
+      "public_sha256": "4d0846c701e11814212664b833ba6d7b00ce943d750a7d16692b67e4ee2302cd",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_paired_noise_s17_01/protocol.json",
+      "source_sha256": "9133df43c0df08ed9577b04086f0ff7500a3661678d5f1d857b8e537778afdc0",
+      "public_sha256": "9133df43c0df08ed9577b04086f0ff7500a3661678d5f1d857b8e537778afdc0",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_paired_noise_s17_n20261126_01/metadata.json",
+      "source_sha256": "0e4824b1aa0a99bcef433f8998f0695d933388861eed2d78c109f82ab157f967",
+      "public_sha256": "0e4824b1aa0a99bcef433f8998f0695d933388861eed2d78c109f82ab157f967",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_paired_noise_s17_n20261126_01/metrics.csv",
+      "source_sha256": "44b7dbb615fe734f95e1c057e0e9c6dff0b24f51574286dad4dd822be80fa915",
+      "public_sha256": "44b7dbb615fe734f95e1c057e0e9c6dff0b24f51574286dad4dd822be80fa915",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_paired_noise_s17_n20261126_01/metrics.json",
+      "source_sha256": "8695cd0247046efaf9b8235d16e71f069d3bd0a87c1ee68f9cadd66daefc9798",
+      "public_sha256": "8695cd0247046efaf9b8235d16e71f069d3bd0a87c1ee68f9cadd66daefc9798",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_paired_noise_s17_n20261126_01/noise_audit.csv",
+      "source_sha256": "631a52875de5f7ccaded4036f52b7a404454a6337148355238defd9f38d93dae",
+      "public_sha256": "631a52875de5f7ccaded4036f52b7a404454a6337148355238defd9f38d93dae",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_paired_noise_s17_n20261126_01/predictions.csv",
+      "source_sha256": "e372885c83e825cf63335a8d5b04c24ba5fafd8f7b2c4f9d723fad7199a3949a",
+      "public_sha256": "e372885c83e825cf63335a8d5b04c24ba5fafd8f7b2c4f9d723fad7199a3949a",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_paired_noise_s17_n20261126_01/protocol.json",
+      "source_sha256": "bbe10b505995c2148b6abb3b8a959f3460445d0712d3812d68ca730ac93e6f32",
+      "public_sha256": "bbe10b505995c2148b6abb3b8a959f3460445d0712d3812d68ca730ac93e6f32",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_paired_noise_s17_n20261127_01/metadata.json",
+      "source_sha256": "78ce7c34e7d02d6adb1893ad7756d3edfddfdd23ab456c1d7f0166e14e5a67dc",
+      "public_sha256": "78ce7c34e7d02d6adb1893ad7756d3edfddfdd23ab456c1d7f0166e14e5a67dc",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_paired_noise_s17_n20261127_01/metrics.csv",
+      "source_sha256": "5e04af4cdc2a89026df59ba761f654898e95a85d7c27287e25549c315207506f",
+      "public_sha256": "5e04af4cdc2a89026df59ba761f654898e95a85d7c27287e25549c315207506f",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_paired_noise_s17_n20261127_01/metrics.json",
+      "source_sha256": "bad94229518754b10da183e6af6b590109bc3b718a71ae70047cf73dfe61189c",
+      "public_sha256": "bad94229518754b10da183e6af6b590109bc3b718a71ae70047cf73dfe61189c",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_paired_noise_s17_n20261127_01/noise_audit.csv",
+      "source_sha256": "263a6caafd7382b3a50bd3ed56a9822c9e1538260d9a830ab78622ff2215debd",
+      "public_sha256": "263a6caafd7382b3a50bd3ed56a9822c9e1538260d9a830ab78622ff2215debd",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_paired_noise_s17_n20261127_01/predictions.csv",
+      "source_sha256": "f63adb170f6a87324d4b6383aaa28248c368d385dc30f832149c7a23e4fe830e",
+      "public_sha256": "f63adb170f6a87324d4b6383aaa28248c368d385dc30f832149c7a23e4fe830e",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/20261125_mac-a_paired_noise_s17_n20261127_01/protocol.json",
+      "source_sha256": "e7abcb3b4f51ec5416691d176b197d27126f9165d54f0543f41a7e89d9fb8d04",
+      "public_sha256": "e7abcb3b4f51ec5416691d176b197d27126f9165d54f0543f41a7e89d9fb8d04",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/legacy_integer_v1/README.txt",
+      "source_sha256": "37340f9ffca55266e27c20114335ea649d030e56175cf02b6d6fc86227c78479",
+      "public_sha256": "37340f9ffca55266e27c20114335ea649d030e56175cf02b6d6fc86227c78479",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/models_and_training/20261125_mac-a_full_train_s17_03/configuration.json",
+      "source_sha256": "14cc44646b4bc88362965182a0e6ad64938a1844d17e5e5d1f1e8896f24e1420",
+      "public_sha256": "14cc44646b4bc88362965182a0e6ad64938a1844d17e5e5d1f1e8896f24e1420",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/models_and_training/20261125_mac-a_full_train_s17_03/progress.json",
+      "source_sha256": "05e736328dea100ddb05b5525709fd8e6c990cc4025ea63efeda552c0353df55",
+      "public_sha256": "05e736328dea100ddb05b5525709fd8e6c990cc4025ea63efeda552c0353df55",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/models_and_training/20261125_mac-a_full_train_s17_03/trained_from_scratch.h5",
+      "source_sha256": "00984d0932a38ed5aff9c56a4912ea0638942b6e2e8e64dd366c8edd08553d92",
+      "public_sha256": "00984d0932a38ed5aff9c56a4912ea0638942b6e2e8e64dd366c8edd08553d92",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/models_and_training/20261125_mac-a_full_train_s17_03/training_curves.png",
+      "source_sha256": "b5ea76f99313eecac6e7475b7e71d2c1e2a164be1afe363b65cebe6f9b3d4b41",
+      "public_sha256": "b5ea76f99313eecac6e7475b7e71d2c1e2a164be1afe363b65cebe6f9b3d4b41",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/models_and_training/20261125_mac-a_full_train_s17_03/training_curves.svg",
+      "source_sha256": "a93187cea2edf29b167b5a5ecd7c6d185d2571e5ff3f2b1892319d4f2f0729a5",
+      "public_sha256": "a93187cea2edf29b167b5a5ecd7c6d185d2571e5ff3f2b1892319d4f2f0729a5",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/models_and_training/20261125_mac-a_full_train_s18_01/configuration.json",
+      "source_sha256": "e5d3b50bc532c2cc61e9e8af93931626c577ee779e15396eb4e75b9724810cb1",
+      "public_sha256": "e5d3b50bc532c2cc61e9e8af93931626c577ee779e15396eb4e75b9724810cb1",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/models_and_training/20261125_mac-a_full_train_s18_01/progress.json",
+      "source_sha256": "d1eb74c298863692bc9960a854f30d355a4f5483c0b853343014298e3384ba14",
+      "public_sha256": "d1eb74c298863692bc9960a854f30d355a4f5483c0b853343014298e3384ba14",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/models_and_training/20261125_mac-a_full_train_s18_01/trained_from_scratch.h5",
+      "source_sha256": "8bf307211d5d213ea34dd2b241f18ef493bbb0ebc0496032b7cd6491ef2f50ad",
+      "public_sha256": "8bf307211d5d213ea34dd2b241f18ef493bbb0ebc0496032b7cd6491ef2f50ad",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/models_and_training/20261125_mac-a_full_train_s18_01/training_curves.png",
+      "source_sha256": "2b0eda40e5d8f22ec098296080b565685d940ca3b05c5c3107f71db941e5c693",
+      "public_sha256": "2b0eda40e5d8f22ec098296080b565685d940ca3b05c5c3107f71db941e5c693",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/models_and_training/20261125_mac-a_full_train_s18_01/training_curves.svg",
+      "source_sha256": "a9f955a2ab5ef8618ced2fc622e7f3694635ed747486cf45c1527cb6df3d687b",
+      "public_sha256": "a9f955a2ab5ef8618ced2fc622e7f3694635ed747486cf45c1527cb6df3d687b",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/models_and_training/20261125_mac-a_full_train_s19_01/configuration.json",
+      "source_sha256": "892738b42d9ebe2030fb26eb2033502b2f471482747d555e3a98827046856af0",
+      "public_sha256": "892738b42d9ebe2030fb26eb2033502b2f471482747d555e3a98827046856af0",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/models_and_training/20261125_mac-a_full_train_s19_01/progress.json",
+      "source_sha256": "9bd284dd594aface154427f164f80214f6bf074da5c9c5db04aa9cd9846c964e",
+      "public_sha256": "9bd284dd594aface154427f164f80214f6bf074da5c9c5db04aa9cd9846c964e",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/models_and_training/20261125_mac-a_full_train_s19_01/trained_from_scratch.h5",
+      "source_sha256": "62d6e57556416de8b758731b8bc62a0621739d39d7b8ef1a5d4b01777298929c",
+      "public_sha256": "62d6e57556416de8b758731b8bc62a0621739d39d7b8ef1a5d4b01777298929c",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/models_and_training/20261125_mac-a_full_train_s19_01/training_curves.png",
+      "source_sha256": "71bb73049de7f2e6639982f2f344e4026f22d49c7a159bf66547700f5f1f3c1c",
+      "public_sha256": "71bb73049de7f2e6639982f2f344e4026f22d49c7a159bf66547700f5f1f3c1c",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/models_and_training/20261125_mac-a_full_train_s19_01/training_curves.svg",
+      "source_sha256": "4db110aad864512fbf2dfbddcbb5d91a4d10601f049ac4a838b0ba64ba857c39",
+      "public_sha256": "4db110aad864512fbf2dfbddcbb5d91a4d10601f049ac4a838b0ba64ba857c39",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/README.txt",
+      "source_sha256": "0cd0460b3bf6f26982a244da4d70c6d6cb7d97bea510d06930557f265eea9d48",
+      "public_sha256": "0cd0460b3bf6f26982a244da4d70c6d6cb7d97bea510d06930557f265eea9d48",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/environment/mac-compat-lock.txt",
+      "source_sha256": "f897862acd6831b8a0a3e8c619198191de171ee6eafba42a800772cb34995d33",
+      "public_sha256": "f897862acd6831b8a0a3e8c619198191de171ee6eafba42a800772cb34995d33",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/environment/protocol-followup-statistics-v1.json",
+      "source_sha256": "1ea6cda7874a447b5fa2ea3be93e742a3a8bd2ef36dbbe66d7247bc5f4e737aa",
+      "public_sha256": "1ea6cda7874a447b5fa2ea3be93e742a3a8bd2ef36dbbe66d7247bc5f4e737aa",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/environment/protocol-full-compact-v3.json",
+      "source_sha256": "1374aa9e8dd027645beb94c382df05f92fb138772897df5c6b0b52b0cefa0b75",
+      "public_sha256": "1374aa9e8dd027645beb94c382df05f92fb138772897df5c6b0b52b0cefa0b75",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/environment/protocol-full-streamed-v1.json",
+      "source_sha256": "6162c6964542e02f34830bcd8d9a8a2eb960f538eea8ae7c14008d6970e66c4d",
+      "public_sha256": "6162c6964542e02f34830bcd8d9a8a2eb960f538eea8ae7c14008d6970e66c4d",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/environment/protocol-integer-interface-v2.json",
+      "source_sha256": "7ecf5886e77b98bd99468dd5bcf6b8a73459392aef326050abbb41ad973f0b26",
+      "public_sha256": "7ecf5886e77b98bd99468dd5bcf6b8a73459392aef326050abbb41ad973f0b26",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/environment/protocol-mac-only-followup-v1.json",
+      "source_sha256": "b94b53d1ed69a15b03e8912acc0575adbc2a2e777967e7becee4e8ffbda4e4d2",
+      "public_sha256": "b94b53d1ed69a15b03e8912acc0575adbc2a2e777967e7becee4e8ffbda4e4d2",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/environment/protocol-paired-analysis-v1.json",
+      "source_sha256": "71b12265cb658cee2e5475bc44089946ea9f856ca6af25ab1c515cea4f3f8872",
+      "public_sha256": "71b12265cb658cee2e5475bc44089946ea9f856ca6af25ab1c515cea4f3f8872",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/environment/protocol-preflight.json",
+      "source_sha256": "604329732075d6b17674f6f156c8b8fa833c210630da930da27f7a02b5064307",
+      "public_sha256": "604329732075d6b17674f6f156c8b8fa833c210630da930da27f7a02b5064307",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/environment/report-references.json",
+      "source_sha256": "11ce78efc6db220791eee9b2026baaeac8c649e5333ac13e85254cb9ddbc31ff",
+      "public_sha256": "11ce78efc6db220791eee9b2026baaeac8c649e5333ac13e85254cb9ddbc31ff",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/environment/requirements-mac-compat.txt",
+      "source_sha256": "3c2c9a2a667afff9bd309ead6af2252a1daa57ea4bf61612652d4d1cf19191c9",
+      "public_sha256": "3c2c9a2a667afff9bd309ead6af2252a1daa57ea4bf61612652d4d1cf19191c9",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/environment/trained-models-directory.json",
+      "source_sha256": "ea4a70ea7c90946bc4b57919f943bcbe23f6c2df1ea47616787cee616369dc61",
+      "public_sha256": "ea4a70ea7c90946bc4b57919f943bcbe23f6c2df1ea47616787cee616369dc61",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/environment/training-record-3727685.json",
+      "source_sha256": "9a5c68e1de73450d90bf74095f4ceddaeed078665f2561316a56f7f519e60fd8",
+      "public_sha256": "9a5c68e1de73450d90bf74095f4ceddaeed078665f2561316a56f7f519e60fd8",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/analyze_paired.py",
+      "source_sha256": "350580f5d30ecb8107afc0b75f52196afd76148fbb8934d6b1546f0b9af351d3",
+      "public_sha256": "350580f5d30ecb8107afc0b75f52196afd76148fbb8934d6b1546f0b9af351d3",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/audit_high_precision.py",
+      "source_sha256": "9985ccee501ce8da4e1e9081a5c684d646ea2c8763920c111d4ecba942ca3eec",
+      "public_sha256": "9985ccee501ce8da4e1e9081a5c684d646ea2c8763920c111d4ecba942ca3eec",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/benchmark_paired.py",
+      "source_sha256": "470aa83a4177b37e54eb9850a2b5d90aec33a5f221bd9e4db57fd81fa1f5b772",
+      "public_sha256": "470aa83a4177b37e54eb9850a2b5d90aec33a5f221bd9e4db57fd81fa1f5b772",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/build_campaign_report.py",
+      "source_sha256": "8484765ecb4cb1a9985784af7e3ac36ec73d459e15e61797d17e47c0dd152b1a",
+      "public_sha256": "8484765ecb4cb1a9985784af7e3ac36ec73d459e15e61797d17e47c0dd152b1a",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/build_training_cache.py",
+      "source_sha256": "ee27e66aabfcfde812e98191895a15cfcac1031733f079680b7f9a289f6cf2fa",
+      "public_sha256": "ee27e66aabfcfde812e98191895a15cfcac1031733f079680b7f9a289f6cf2fa",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/check_float_conversion.py",
+      "source_sha256": "751e58f4ad81b5e5354d00fc8f7b8c6d4b59b157c72be5229b7482ac38e8c73f",
+      "public_sha256": "751e58f4ad81b5e5354d00fc8f7b8c6d4b59b157c72be5229b7482ac38e8c73f",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/check_retrained_conversion.py",
+      "source_sha256": "605be006f150b67b64d9591ad638e574533d1295d807b554dbab82d48ccca880",
+      "public_sha256": "605be006f150b67b64d9591ad638e574533d1295d807b554dbab82d48ccca880",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/continue_after_data.py",
+      "source_sha256": "786e4bc58e5bdbd01d62ef37a3b0a2337652d7fc2cc11b1cafcf8864b0609772",
+      "public_sha256": "786e4bc58e5bdbd01d62ef37a3b0a2337652d7fc2cc11b1cafcf8864b0609772",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/convert_paired_diagnostic.py",
+      "source_sha256": "7d98ffefdded848db55976c7a7e6e5f0c2a24497ae68d6dabbe3f877092e3d0c",
+      "public_sha256": "7d98ffefdded848db55976c7a7e6e5f0c2a24497ae68d6dabbe3f877092e3d0c",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/diagnose_folding_precision.py",
+      "source_sha256": "7e1509d732e47df13e27063c04e8b46e27056545e0ee4aabee2f057009d6d6a2",
+      "public_sha256": "7e1509d732e47df13e27063c04e8b46e27056545e0ee4aabee2f057009d6d6a2",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/diagnose_retrained_precision.py",
+      "source_sha256": "2e086a8b4b7dbb5a0e79cd9229b0a4703b58a8879b26ba88e25b46f2f5b62b41",
+      "public_sha256": "2e086a8b4b7dbb5a0e79cd9229b0a4703b58a8879b26ba88e25b46f2f5b62b41",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/evaluate_paired.py",
+      "source_sha256": "68869ca5fb82edf12340fc39ecb537d849bae4500495b9259eda2470eb063873",
+      "public_sha256": "68869ca5fb82edf12340fc39ecb537d849bae4500495b9259eda2470eb063873",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/evaluate_pretrained.py",
+      "source_sha256": "6a64fb10b5f0b6da4a1738f337a4dc5969a6271253f319f8f7381dc0f26d988a",
+      "public_sha256": "6a64fb10b5f0b6da4a1738f337a4dc5969a6271253f319f8f7381dc0f26d988a",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/evaluate_retrained.py",
+      "source_sha256": "5bb5b53822aee0461c10fe203899777681af181ade30092984256987626fd46b",
+      "public_sha256": "5bb5b53822aee0461c10fe203899777681af181ade30092984256987626fd46b",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/fetch_smoke_audio.py",
+      "source_sha256": "cf449d3671e5eb4523139b66769b6749375fd8f4889fef8d98c1bd5a3f933c53",
+      "public_sha256": "cf449d3671e5eb4523139b66769b6749375fd8f4889fef8d98c1bd5a3f933c53",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/fetch_verified_models.py",
+      "source_sha256": "d3258e326d73dd4243562f4265dacb3c96ddee54c6b3cbdff1bfcfa6486cde7d",
+      "public_sha256": "d3258e326d73dd4243562f4265dacb3c96ddee54c6b3cbdff1bfcfa6486cde7d",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/legacy_seed_compat.py",
+      "source_sha256": "09dbb55ae5121043e83052da4ebc5bc8ecc4a786f53cec4e4123fbcddf32dab9",
+      "public_sha256": "09dbb55ae5121043e83052da4ebc5bc8ecc4a786f53cec4e4123fbcddf32dab9",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/metrics_core.py",
+      "source_sha256": "ce3e26f782a88a696290e770fc1f51dccfe37a52219dbf11feed1267a7144329",
+      "public_sha256": "ce3e26f782a88a696290e770fc1f51dccfe37a52219dbf11feed1267a7144329",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/paired_core.py",
+      "source_sha256": "8cb0d345a40c34cf637cff581307f0d8be56c336fbba3c0ab8d8c3724d7c4ebc",
+      "public_sha256": "8cb0d345a40c34cf637cff581307f0d8be56c336fbba3c0ab8d8c3724d7c4ebc",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/plot_pretrained_results.py",
+      "source_sha256": "fd94f90427c9d6714874a2ab3064e1642c306de210683576076f89133eab2777",
+      "public_sha256": "fd94f90427c9d6714874a2ab3064e1642c306de210683576076f89133eab2777",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/plot_report_figures.py",
+      "source_sha256": "96ccd16776aaaa0fb74d9699964204688ca6be5f8741b938698ef412aeb29f4c",
+      "public_sha256": "96ccd16776aaaa0fb74d9699964204688ca6be5f8741b938698ef412aeb29f4c",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/plot_training_curves.py",
+      "source_sha256": "0f32adf167c9deaeaba8713fb4cbee7cda6672275f808784130c25f1b0f0e5fe",
+      "public_sha256": "0f32adf167c9deaeaba8713fb4cbee7cda6672275f808784130c25f1b0f0e5fe",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/prepare_development_data.py",
+      "source_sha256": "fe7f9e5e212387037eeb6d1266ba35c296f4146bea2b1c79dbb2be334580188d",
+      "public_sha256": "fe7f9e5e212387037eeb6d1266ba35c296f4146bea2b1c79dbb2be334580188d",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/progress_snapshot.py",
+      "source_sha256": "1adda34a94c9959dd237f5ffcfba7d1262c237ca8294a7b175c0d8a64e03aa7d",
+      "public_sha256": "1adda34a94c9959dd237f5ffcfba7d1262c237ca8294a7b175c0d8a64e03aa7d",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/qualify_float_scores.py",
+      "source_sha256": "629571f960ea940c4bb9c343bf765bb1d7f799ab65ffb01f606383da46371180",
+      "public_sha256": "629571f960ea940c4bb9c343bf765bb1d7f799ab65ffb01f606383da46371180",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/replay_seed17_integer_v2.py",
+      "source_sha256": "a7b4d5bf3f2f25fa2e08f5c076c5084c2442b907208985c7e81da2538eade493",
+      "public_sha256": "a7b4d5bf3f2f25fa2e08f5c076c5084c2442b907208985c7e81da2538eade493",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/resident_core.py",
+      "source_sha256": "a5d1cef699229f701bf1d5f9bed898d27e866fea2dd38e2847c03a8e70793627",
+      "public_sha256": "a5d1cef699229f701bf1d5f9bed898d27e866fea2dd38e2847c03a8e70793627",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/review_campaign.py",
+      "source_sha256": "90228bc4850991f891026574a1fced2e2f1e4f8fbe0dc47fea47475db25fe3b0",
+      "public_sha256": "90228bc4850991f891026574a1fced2e2f1e4f8fbe0dc47fea47475db25fe3b0",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/review_result_package.py",
+      "source_sha256": "91705ca8872a7cb96de959f9073bc3b44b07c978546bb0a16afcad806707b296",
+      "public_sha256": "91705ca8872a7cb96de959f9073bc3b44b07c978546bb0a16afcad806707b296",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/run_mac_followup.py",
+      "source_sha256": "bd5e50e4fa001dec134e860b2bfca795f6e4cc6e071724b0bdb871fcaa928b9e",
+      "public_sha256": "bd5e50e4fa001dec134e860b2bfca795f6e4cc6e071724b0bdb871fcaa928b9e",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/smoke_pretrained.py",
+      "source_sha256": "b9723357bcad30028e612b1dd789d7c677a65dd539097974e1c6210e8afeedac",
+      "public_sha256": "b9723357bcad30028e612b1dd789d7c677a65dd539097974e1c6210e8afeedac",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/streaming_core.py",
+      "source_sha256": "145b54f05309591cfe0d9ab1c5de334e38d0dc5538db37f892d98a0672a4de50",
+      "public_sha256": "145b54f05309591cfe0d9ab1c5de334e38d0dc5538db37f892d98a0672a4de50",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/summarize_campaign.py",
+      "source_sha256": "cb34fc13c07e7b90a769af4fa98c88526e05e34e82bddaec614010797f002e80",
+      "public_sha256": "cb34fc13c07e7b90a769af4fa98c88526e05e34e82bddaec614010797f002e80",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/test_legacy_seed_compat.py",
+      "source_sha256": "b2c644c10d0b4a095723a07c4ebeb2db398b3c33e805328f61a3b720babff8ee",
+      "public_sha256": "b2c644c10d0b4a095723a07c4ebeb2db398b3c33e805328f61a3b720babff8ee",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/test_metrics.py",
+      "source_sha256": "7902e2ba4612681047bbf46b735ea99e3af4caeb311a05c11f7e0c6ae79e7b69",
+      "public_sha256": "7902e2ba4612681047bbf46b735ea99e3af4caeb311a05c11f7e0c6ae79e7b69",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/test_paired_core.py",
+      "source_sha256": "cbf8a5057419d03987c09a2b47212c578534af57cf58b0d60eab864b10f2f29c",
+      "public_sha256": "cbf8a5057419d03987c09a2b47212c578534af57cf58b0d60eab864b10f2f29c",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/train_full_streamed.py",
+      "source_sha256": "60afc119e62c6e73d9076e3deffdc103edc7c7e8fdf17acfe587157ebc32c3e3",
+      "public_sha256": "60afc119e62c6e73d9076e3deffdc103edc7c7e8fdf17acfe587157ebc32c3e3",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/train_pilot.py",
+      "source_sha256": "f16267a586639a19e892f73fd19b066834f118b55953068428a49d5ac78a80ae",
+      "public_sha256": "f16267a586639a19e892f73fd19b066834f118b55953068428a49d5ac78a80ae",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/validate_resident.py",
+      "source_sha256": "4cf422b04de4a2ff0425e653f02875a7f6503aceadc1938c25e7d9d3a5969dcb",
+      "public_sha256": "4cf422b04de4a2ff0425e653f02875a7f6503aceadc1938c25e7d9d3a5969dcb",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/validate_streaming.py",
+      "source_sha256": "590c4a93558b876c34b5523e41c70a487819b35700bdb1163eca6d63e4fd7ead",
+      "public_sha256": "590c4a93558b876c34b5523e41c70a487819b35700bdb1163eca6d63e4fd7ead",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/project/scripts/verify_integer_runtime.py",
+      "source_sha256": "7d54145cfd5eeeedb6dcf6adbd576c8387b7663ea70dcb956753c0285010235a",
+      "public_sha256": "7d54145cfd5eeeedb6dcf6adbd576c8387b7663ea70dcb956753c0285010235a",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/reference_models/README.txt",
+      "source_sha256": "e5f57e522ff68dd6a13d82cb20cf379814c9adf651f4b7e4ee2d0649f2ddd84d",
+      "public_sha256": "e5f57e522ff68dd6a13d82cb20cf379814c9adf651f4b7e4ee2d0649f2ddd84d",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/reference_models/ad01.h5",
+      "source_sha256": "651a62de1b7facd68d1269373992a2d09ffd28e6a816935d4834fcc558bde512",
+      "public_sha256": "651a62de1b7facd68d1269373992a2d09ffd28e6a816935d4834fcc558bde512",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/reference_models/ad01.h5.md5",
+      "source_sha256": "f1c1d82a8cd5011ee01f7e7d10c917466e96fad1363fe08633e8e28d53088feb",
+      "public_sha256": "f1c1d82a8cd5011ee01f7e7d10c917466e96fad1363fe08633e8e28d53088feb",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/reference_models/manifest.json",
+      "source_sha256": "a4e11d59be946318311da4c01bd46c7392618416af7c14e17ba6b6ffa9362413",
+      "public_sha256": "a4e11d59be946318311da4c01bd46c7392618416af7c14e17ba6b6ffa9362413",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/reference_source/UPSTREAM_PROVENANCE.json",
+      "source_sha256": "7cc9a7707ded6175aacce4a8a75d0117f8b900f8491148ac49850f8340a44d05",
+      "public_sha256": "7cc9a7707ded6175aacce4a8a75d0117f8b900f8491148ac49850f8340a44d05",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/reference_source/anomaly_detection/00_train.py",
+      "source_sha256": "8c3b50c012a95e33eb77c15c501182ce325a06810a53f03dcbc5dd31b600ead9",
+      "public_sha256": "8c3b50c012a95e33eb77c15c501182ce325a06810a53f03dcbc5dd31b600ead9",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/reference_source/anomaly_detection/01_test.py",
+      "source_sha256": "d5cab6e459f94aa33fa571e1ed415f49ba813f4f74bc40e1c882d01552f53bc8",
+      "public_sha256": "d5cab6e459f94aa33fa571e1ed415f49ba813f4f74bc40e1c882d01552f53bc8",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/reference_source/anomaly_detection/02_convert.py",
+      "source_sha256": "1c09b3361c6526f3dc969e26afa5aadd8bc11430251bf30d69dc951658959ac9",
+      "public_sha256": "1c09b3361c6526f3dc969e26afa5aadd8bc11430251bf30d69dc951658959ac9",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/reference_source/anomaly_detection/03_tflite_test.py",
+      "source_sha256": "dba082e38c1c8ecec4abab6f234dce88db5447e0a56e1fb4132edff409c385af",
+      "public_sha256": "dba082e38c1c8ecec4abab6f234dce88db5447e0a56e1fb4132edff409c385af",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/reference_source/anomaly_detection/README.md",
+      "source_sha256": "ef6e1ce27920e801bed8a74625baeffc74d11f95505bf3ba4ae0804811b7efd4",
+      "public_sha256": "ef6e1ce27920e801bed8a74625baeffc74d11f95505bf3ba4ae0804811b7efd4",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/reference_source/anomaly_detection/baseline.yaml",
+      "source_sha256": "6c346f4e997252bdda1241ba304d9cfd7cfbc18f3a3b92146d8124513c94bff0",
+      "public_sha256": "6c346f4e997252bdda1241ba304d9cfd7cfbc18f3a3b92146d8124513c94bff0",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/reference_source/anomaly_detection/calibration.txt",
+      "source_sha256": "f6b2a371295165c1b977aa6289d93bba7b50f2c1161267886426f0280a58dd3f",
+      "public_sha256": "f6b2a371295165c1b977aa6289d93bba7b50f2c1161267886426f0280a58dd3f",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/reference_source/anomaly_detection/common.py",
+      "source_sha256": "061f809bb231f41549acbbfec6573e056e456c9f8644c309c13026481e768d72",
+      "public_sha256": "061f809bb231f41549acbbfec6573e056e456c9f8644c309c13026481e768d72",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/reference_source/anomaly_detection/convert_dataset.py",
+      "source_sha256": "3df28c0957e820c1138bc7b37649365be6f6045da323cafedecebc4292a5d0d2",
+      "public_sha256": "3df28c0957e820c1138bc7b37649365be6f6045da323cafedecebc4292a5d0d2",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/reference_source/anomaly_detection/convert_to_tflite.sh",
+      "source_sha256": "8e4cfdcda650f567d0a0d46b28b6aad7a0ff2c79a3543beb9ce3fd2e18d4ea6a",
+      "public_sha256": "8e4cfdcda650f567d0a0d46b28b6aad7a0ff2c79a3543beb9ce3fd2e18d4ea6a",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/reference_source/anomaly_detection/eval_functions_eembc.py",
+      "source_sha256": "64be48b7cfe4ca1157f01227f3122ee1760c8c5509c6875cacaab8ff931b22d1",
+      "public_sha256": "64be48b7cfe4ca1157f01227f3122ee1760c8c5509c6875cacaab8ff931b22d1",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/reference_source/anomaly_detection/get_dataset.sh",
+      "source_sha256": "487b1b264d6de0c140be5a16eb74f29747ff1a3622afbe8a88403f26eb2a87a0",
+      "public_sha256": "487b1b264d6de0c140be5a16eb74f29747ff1a3622afbe8a88403f26eb2a87a0",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/reference_source/anomaly_detection/keras_model.py",
+      "source_sha256": "261eb19019522a0aed6bde1a9528165e0cb69395625b4073544a30878b8563a4",
+      "public_sha256": "261eb19019522a0aed6bde1a9528165e0cb69395625b4073544a30878b8563a4",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/reference_source/anomaly_detection/prepare_training_env.sh",
+      "source_sha256": "80310557458d3122eadf985f2d0323bc0be99ec7a9268e9d041b27bbefe66e4c",
+      "public_sha256": "80310557458d3122eadf985f2d0323bc0be99ec7a9268e9d041b27bbefe66e4c",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/reference_source/anomaly_detection/requirements.txt",
+      "source_sha256": "f5c447dcd191f184abb3fdaded7f17cd1b8658c83a6e1abe5eee3bc4a927d3fb",
+      "public_sha256": "f5c447dcd191f184abb3fdaded7f17cd1b8658c83a6e1abe5eee3bc4a927d3fb",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/reference_source/anomaly_detection/train.sh",
+      "source_sha256": "b191931446e7c4a05b4a382b62f14a24d29781fb353cd722ef30cbab79621949",
+      "public_sha256": "b191931446e7c4a05b4a382b62f14a24d29781fb353cd722ef30cbab79621949",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s17_c17202612_02/metadata.json",
+      "source_sha256": "892ff608df93de9bcc3f37370c18fb79b8f8e1a2080dada21130f873b8327f53",
+      "public_sha256": "892ff608df93de9bcc3f37370c18fb79b8f8e1a2080dada21130f873b8327f53",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s17_c17202612_02/metrics.csv",
+      "source_sha256": "9ea3baa02c9f4044c52433906ec450d9bb7417554d119bd42be2425213141495",
+      "public_sha256": "9ea3baa02c9f4044c52433906ec450d9bb7417554d119bd42be2425213141495",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s17_c17202612_02/metrics.json",
+      "source_sha256": "8b3da7e88ccbf83aa5d3b7af0d3d0390e905a8711c8a36258eb1920faf277758",
+      "public_sha256": "8b3da7e88ccbf83aa5d3b7af0d3d0390e905a8711c8a36258eb1920faf277758",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s17_c17202612_02/noise_audit.csv",
+      "source_sha256": "88e21f1970fd4667f7bc85787bede00aa44969fd4dfad0b3de255d2ef8b67129",
+      "public_sha256": "88e21f1970fd4667f7bc85787bede00aa44969fd4dfad0b3de255d2ef8b67129",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s17_c17202612_02/predictions.csv",
+      "source_sha256": "0753fd14d024bf3db0f604e0499be52c1b1206afad852628c2d0811951768e9e",
+      "public_sha256": "0753fd14d024bf3db0f604e0499be52c1b1206afad852628c2d0811951768e9e",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s17_c17202612_02/protocol.json",
+      "source_sha256": "9a3249e7493b43dabc238385daf9cce498f9b9377ae7c8c3971a22f4e17a24ce",
+      "public_sha256": "9a3249e7493b43dabc238385daf9cce498f9b9377ae7c8c3971a22f4e17a24ce",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s17_c17202613_02/metadata.json",
+      "source_sha256": "43c6c6a345b89d7d16b97b3105edd01696401b75eeaad8b5406c8db28e4ad001",
+      "public_sha256": "43c6c6a345b89d7d16b97b3105edd01696401b75eeaad8b5406c8db28e4ad001",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s17_c17202613_02/metrics.csv",
+      "source_sha256": "ced832c7af6287c82ceabc8671d70b626c07a37703822ee049295535fa75705a",
+      "public_sha256": "ced832c7af6287c82ceabc8671d70b626c07a37703822ee049295535fa75705a",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s17_c17202613_02/metrics.json",
+      "source_sha256": "3363f65b6946d99a7accfc8caede21615963116ee273909fe28a30ec9d6c8ac8",
+      "public_sha256": "3363f65b6946d99a7accfc8caede21615963116ee273909fe28a30ec9d6c8ac8",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s17_c17202613_02/noise_audit.csv",
+      "source_sha256": "88e21f1970fd4667f7bc85787bede00aa44969fd4dfad0b3de255d2ef8b67129",
+      "public_sha256": "88e21f1970fd4667f7bc85787bede00aa44969fd4dfad0b3de255d2ef8b67129",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s17_c17202613_02/predictions.csv",
+      "source_sha256": "5c911e90ce15e9ebb012336caf24d09c7b8defb57850e2428152f31cf0ac1666",
+      "public_sha256": "5c911e90ce15e9ebb012336caf24d09c7b8defb57850e2428152f31cf0ac1666",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s17_c17202613_02/protocol.json",
+      "source_sha256": "44c7e59893e6037b1997975e68268ea20f06db6350fec2cded40c5deaf885859",
+      "public_sha256": "44c7e59893e6037b1997975e68268ea20f06db6350fec2cded40c5deaf885859",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s18_c17202612_01/metadata.json",
+      "source_sha256": "b52f3a4ed582bf52ae7c758beb6d06b5daf9fdadeebda10cd1d28748b7d3866f",
+      "public_sha256": "b52f3a4ed582bf52ae7c758beb6d06b5daf9fdadeebda10cd1d28748b7d3866f",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s18_c17202612_01/metrics.csv",
+      "source_sha256": "ec6936686d3166465654c1292f125e6452c9a66916926226ccd7148ff2ba2818",
+      "public_sha256": "ec6936686d3166465654c1292f125e6452c9a66916926226ccd7148ff2ba2818",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s18_c17202612_01/metrics.json",
+      "source_sha256": "bae5134555e5b5e41f707ecfc668afe6fc8f8707c667541bb96744f2a68663fb",
+      "public_sha256": "bae5134555e5b5e41f707ecfc668afe6fc8f8707c667541bb96744f2a68663fb",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s18_c17202612_01/noise_audit.csv",
+      "source_sha256": "88e21f1970fd4667f7bc85787bede00aa44969fd4dfad0b3de255d2ef8b67129",
+      "public_sha256": "88e21f1970fd4667f7bc85787bede00aa44969fd4dfad0b3de255d2ef8b67129",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s18_c17202612_01/predictions.csv",
+      "source_sha256": "a89521f866ee595186627adbcfa52f62c3e8ecd82fe4266f8b043be8f6ccb2a9",
+      "public_sha256": "a89521f866ee595186627adbcfa52f62c3e8ecd82fe4266f8b043be8f6ccb2a9",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s18_c17202612_01/protocol.json",
+      "source_sha256": "507a7a693f5356d944c1f740ebd14efdc99de3cb6dc45cad367e4f14ffaccefd",
+      "public_sha256": "507a7a693f5356d944c1f740ebd14efdc99de3cb6dc45cad367e4f14ffaccefd",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s18_c17202613_01/metadata.json",
+      "source_sha256": "07d1623dfd276b1b55e15870c4ec3701371f85b15a962d44c9f5f8a39608a459",
+      "public_sha256": "07d1623dfd276b1b55e15870c4ec3701371f85b15a962d44c9f5f8a39608a459",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s18_c17202613_01/metrics.csv",
+      "source_sha256": "5a6a39f767b80a84b477b4ffcf7514a875b0d8210cf298f894944a6f5877d14d",
+      "public_sha256": "5a6a39f767b80a84b477b4ffcf7514a875b0d8210cf298f894944a6f5877d14d",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s18_c17202613_01/metrics.json",
+      "source_sha256": "68cbaf129b31519809f86345802699512a475eec59c320b81740eac8f79bd883",
+      "public_sha256": "68cbaf129b31519809f86345802699512a475eec59c320b81740eac8f79bd883",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s18_c17202613_01/noise_audit.csv",
+      "source_sha256": "88e21f1970fd4667f7bc85787bede00aa44969fd4dfad0b3de255d2ef8b67129",
+      "public_sha256": "88e21f1970fd4667f7bc85787bede00aa44969fd4dfad0b3de255d2ef8b67129",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s18_c17202613_01/predictions.csv",
+      "source_sha256": "d494cccf415a5aa5e2d182f348fc97934a86356454b0fb74324dba512ea665ba",
+      "public_sha256": "d494cccf415a5aa5e2d182f348fc97934a86356454b0fb74324dba512ea665ba",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s18_c17202613_01/protocol.json",
+      "source_sha256": "83c3e3b1c64acc3d4211542d3cf2386516443e4b44a1c3ebe35db5c139088138",
+      "public_sha256": "83c3e3b1c64acc3d4211542d3cf2386516443e4b44a1c3ebe35db5c139088138",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s19_c17202612_01/metadata.json",
+      "source_sha256": "40d63d83cfb8bd6b7a2762b86cccd8a5e2509e520892f6da33fb64c3d8f73072",
+      "public_sha256": "40d63d83cfb8bd6b7a2762b86cccd8a5e2509e520892f6da33fb64c3d8f73072",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s19_c17202612_01/metrics.csv",
+      "source_sha256": "aed9395e30503f8ce8fa4faa1b9958c8d6e9f237656fe8ecac4f2be14687f584",
+      "public_sha256": "aed9395e30503f8ce8fa4faa1b9958c8d6e9f237656fe8ecac4f2be14687f584",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s19_c17202612_01/metrics.json",
+      "source_sha256": "945e7185d574cd9071e69afd5c70624f72024fc5dea2ded012482b0ed668741f",
+      "public_sha256": "945e7185d574cd9071e69afd5c70624f72024fc5dea2ded012482b0ed668741f",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s19_c17202612_01/noise_audit.csv",
+      "source_sha256": "88e21f1970fd4667f7bc85787bede00aa44969fd4dfad0b3de255d2ef8b67129",
+      "public_sha256": "88e21f1970fd4667f7bc85787bede00aa44969fd4dfad0b3de255d2ef8b67129",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s19_c17202612_01/predictions.csv",
+      "source_sha256": "b350ccc7193deedc94aa008ea01a96a805abbd597ef69a67aae651b9b37459d2",
+      "public_sha256": "b350ccc7193deedc94aa008ea01a96a805abbd597ef69a67aae651b9b37459d2",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s19_c17202612_01/protocol.json",
+      "source_sha256": "a2840df5534d3c6cd2d9b07bb97d6785d1116b20b0fe99bdbfb49198dac47b35",
+      "public_sha256": "a2840df5534d3c6cd2d9b07bb97d6785d1116b20b0fe99bdbfb49198dac47b35",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s19_c17202613_01/metadata.json",
+      "source_sha256": "a56b64fef7d048f38b1249778b916ccd704c977a1d9c056a628f89e1caaae24f",
+      "public_sha256": "a56b64fef7d048f38b1249778b916ccd704c977a1d9c056a628f89e1caaae24f",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s19_c17202613_01/metrics.csv",
+      "source_sha256": "5155f77dceb65f1ea48e83fc3605ec19142885e1f7acef3364d403fd900ce361",
+      "public_sha256": "5155f77dceb65f1ea48e83fc3605ec19142885e1f7acef3364d403fd900ce361",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s19_c17202613_01/metrics.json",
+      "source_sha256": "f0ea2a0c1c504f8906b6f6d873671c07acf6f55a77035888ad380645a3651dd7",
+      "public_sha256": "f0ea2a0c1c504f8906b6f6d873671c07acf6f55a77035888ad380645a3651dd7",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s19_c17202613_01/noise_audit.csv",
+      "source_sha256": "88e21f1970fd4667f7bc85787bede00aa44969fd4dfad0b3de255d2ef8b67129",
+      "public_sha256": "88e21f1970fd4667f7bc85787bede00aa44969fd4dfad0b3de255d2ef8b67129",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s19_c17202613_01/predictions.csv",
+      "source_sha256": "44810a9eee93bd8f217b64c22c2fb4e500c1f49579d33a7037b4fef0b45be503",
+      "public_sha256": "44810a9eee93bd8f217b64c22c2fb4e500c1f49579d33a7037b4fef0b45be503",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_calibration_sensitivity_s19_c17202613_01/protocol.json",
+      "source_sha256": "4e76156d66b9afcba066afa5c5fbe38733570fcec65d5cc05a5e879b227cce7c",
+      "public_sha256": "4e76156d66b9afcba066afa5c5fbe38733570fcec65d5cc05a5e879b227cce7c",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_float_score_audit_s17_01/per_recording.csv",
+      "source_sha256": "6013356586e3108cf66d4d7a0440e16a351b127e823da1fe8242a92fcfe6b487",
+      "public_sha256": "6013356586e3108cf66d4d7a0440e16a351b127e823da1fe8242a92fcfe6b487",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_float_score_audit_s17_01/progress.json",
+      "source_sha256": "1f258766c1504f49b02bb621f87ea336968c8d77b1349a2d28e146556e8cea4f",
+      "public_sha256": "1f258766c1504f49b02bb621f87ea336968c8d77b1349a2d28e146556e8cea4f",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_float_score_audit_s17_01/protocol.json",
+      "source_sha256": "95a8f2b24679473beeac3aa933d61938ade6332c23e1bbe16feee4578e2b7b0f",
+      "public_sha256": "95a8f2b24679473beeac3aa933d61938ade6332c23e1bbe16feee4578e2b7b0f",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_float_score_audit_s17_01/summary.json",
+      "source_sha256": "4b82f26a7237d640fd8fe6c3bbc6972adfc765b3414bf882c60e3af67b5f16a7",
+      "public_sha256": "4b82f26a7237d640fd8fe6c3bbc6972adfc765b3414bf882c60e3af67b5f16a7",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_float_score_audit_s18_01/per_recording.csv",
+      "source_sha256": "a0a7d59ed86581ae48d7b652e4c8759ee027ad06c3fb3ec50d0224a4cb8f298a",
+      "public_sha256": "a0a7d59ed86581ae48d7b652e4c8759ee027ad06c3fb3ec50d0224a4cb8f298a",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_float_score_audit_s18_01/progress.json",
+      "source_sha256": "8b66f80e0c1ad13a06e88a9ec8a625475a82211a3d6397cc6555a8e2a633b710",
+      "public_sha256": "8b66f80e0c1ad13a06e88a9ec8a625475a82211a3d6397cc6555a8e2a633b710",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_float_score_audit_s18_01/protocol.json",
+      "source_sha256": "09a66a7b418b5c640ebb92fb7960066aefd52a947f6ad0a36d44a4c8d75a1bf6",
+      "public_sha256": "09a66a7b418b5c640ebb92fb7960066aefd52a947f6ad0a36d44a4c8d75a1bf6",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_float_score_audit_s18_01/summary.json",
+      "source_sha256": "728e3a50936645af0930473bf449ceb8b26655e5b1f2def28b85fbd623b28157",
+      "public_sha256": "728e3a50936645af0930473bf449ceb8b26655e5b1f2def28b85fbd623b28157",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_float_score_audit_s19_01/per_recording.csv",
+      "source_sha256": "1687ba92d03c2a21513513c157611cbef65298ae64da30c7464c762f4500fdc9",
+      "public_sha256": "1687ba92d03c2a21513513c157611cbef65298ae64da30c7464c762f4500fdc9",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_float_score_audit_s19_01/progress.json",
+      "source_sha256": "2ca6794e97b40d30e5c588e761222bb1f33cff561d6da6f970b6609b6843e574",
+      "public_sha256": "2ca6794e97b40d30e5c588e761222bb1f33cff561d6da6f970b6609b6843e574",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_float_score_audit_s19_01/protocol.json",
+      "source_sha256": "ec662658c76688a412a8f6432ca65dbb92bace06511637fd0d25c0d7597626cf",
+      "public_sha256": "ec662658c76688a412a8f6432ca65dbb92bace06511637fd0d25c0d7597626cf",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_float_score_audit_s19_01/summary.json",
+      "source_sha256": "619101f39cab8ead0ddd2fa930dff7571b237a62a6ca5dd7131b56d11fe56bfa",
+      "public_sha256": "619101f39cab8ead0ddd2fa930dff7571b237a62a6ca5dd7131b56d11fe56bfa",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_high_precision_audit_s17_01/per_recording.csv",
+      "source_sha256": "1a5ae45be22c9f7eb6611b88abdca1abacf98700403afbc0bcc95fa530929cea",
+      "public_sha256": "1a5ae45be22c9f7eb6611b88abdca1abacf98700403afbc0bcc95fa530929cea",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_high_precision_audit_s17_01/progress.json",
+      "source_sha256": "113fa628c53970774ba520efbcec4f0305f5168586cfe56ed18aa05294bb794f",
+      "public_sha256": "113fa628c53970774ba520efbcec4f0305f5168586cfe56ed18aa05294bb794f",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_high_precision_audit_s17_01/protocol.json",
+      "source_sha256": "93723b92380147119329b337d49ba7f2388c881b8c194bd27726d8417ff2fb1d",
+      "public_sha256": "93723b92380147119329b337d49ba7f2388c881b8c194bd27726d8417ff2fb1d",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_high_precision_audit_s17_01/summary.json",
+      "source_sha256": "ed69190dbbed81da167e00e4c3f0e31893ad0e02ce327a9c43eef108c777747c",
+      "public_sha256": "ed69190dbbed81da167e00e4c3f0e31893ad0e02ce327a9c43eef108c777747c",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_high_precision_audit_s18_01/per_recording.csv",
+      "source_sha256": "ef31a560ad2c74dc25549e20ad668effb6ac0c140232f5ffd2cc6f71079b6ba0",
+      "public_sha256": "ef31a560ad2c74dc25549e20ad668effb6ac0c140232f5ffd2cc6f71079b6ba0",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_high_precision_audit_s18_01/progress.json",
+      "source_sha256": "e2722ca2cd553ff355c8edcf6b4ea94658315d65790e37c4930edfba9206158c",
+      "public_sha256": "e2722ca2cd553ff355c8edcf6b4ea94658315d65790e37c4930edfba9206158c",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_high_precision_audit_s18_01/protocol.json",
+      "source_sha256": "f4d3ca3ba727cc6d8caedebdde9d2517466b26cbfdf5d57e14d1fc1ae83cef81",
+      "public_sha256": "f4d3ca3ba727cc6d8caedebdde9d2517466b26cbfdf5d57e14d1fc1ae83cef81",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_high_precision_audit_s18_01/summary.json",
+      "source_sha256": "44befdc4c80ab381baabd64f149bfc6a218917f427b68541baf20f9080768484",
+      "public_sha256": "44befdc4c80ab381baabd64f149bfc6a218917f427b68541baf20f9080768484",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_high_precision_audit_s19_01/per_recording.csv",
+      "source_sha256": "1ba16bb9f724b05dabf36c05c85b1d63094c7dc5a5324c0f5cdefb5c3115ff13",
+      "public_sha256": "1ba16bb9f724b05dabf36c05c85b1d63094c7dc5a5324c0f5cdefb5c3115ff13",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_high_precision_audit_s19_01/progress.json",
+      "source_sha256": "0340cbedaac71673701451a79d60790f55ddca8800bf4262fc2b4df4c1bbdfa7",
+      "public_sha256": "0340cbedaac71673701451a79d60790f55ddca8800bf4262fc2b4df4c1bbdfa7",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_high_precision_audit_s19_01/protocol.json",
+      "source_sha256": "56b3345d4963e6f36ba9ec3fc5e92ce08edb91e812a46231a80f5ae4d2f6c79e",
+      "public_sha256": "56b3345d4963e6f36ba9ec3fc5e92ce08edb91e812a46231a80f5ae4d2f6c79e",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_high_precision_audit_s19_01/summary.json",
+      "source_sha256": "0ec1485dac13e075f5a7f9aab7a0732c39e2db42c3f0e91d61fdc54527f3ad58",
+      "public_sha256": "0ec1485dac13e075f5a7f9aab7a0732c39e2db42c3f0e91d61fdc54527f3ad58",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s17_01/calibration_manifest.json",
+      "source_sha256": "ff65ca9f17e61a617ed07bdd8e5f938d30f319cf5599e7079c6b091b63460656",
+      "public_sha256": "ff65ca9f17e61a617ed07bdd8e5f938d30f319cf5599e7079c6b091b63460656",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s17_01/fp32_graph_signature.json",
+      "source_sha256": "c43fd387eff43dd7c3e102fc446bbbff2d07c51e7658458ffb73c49d4c7ed1c5",
+      "public_sha256": "c43fd387eff43dd7c3e102fc446bbbff2d07c51e7658458ffb73c49d4c7ed1c5",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s17_01/paired_folded_model.h5",
+      "source_sha256": "28a30229c0a961bf022e31549200ecd145366ffed6773cde158cd87e5964f6b2",
+      "public_sha256": "28a30229c0a961bf022e31549200ecd145366ffed6773cde158cd87e5964f6b2",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s17_01/paired_fp32.tflite",
+      "source_sha256": "2f5e351db7949ccc01fb61a7b026ddc012408bc71cc2d1f5afa89798652b623d",
+      "public_sha256": "2f5e351db7949ccc01fb61a7b026ddc012408bc71cc2d1f5afa89798652b623d",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s17_01/paired_int8.tflite",
+      "source_sha256": "7ed4687aaa1a34d496da7b9ad32006bad3b096c68b928fa58d40d502748b3cb3",
+      "public_sha256": "7ed4687aaa1a34d496da7b9ad32006bad3b096c68b928fa58d40d502748b3cb3",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s17_01/protocol.json",
+      "source_sha256": "bf99b9fd1f8b886437a1edfbf3951c91999b4f71ad50d9759d03a0533314dd6e",
+      "public_sha256": "bf99b9fd1f8b886437a1edfbf3951c91999b4f71ad50d9759d03a0533314dd6e",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s17_01/runtime_benchmark.json",
+      "source_sha256": "0d68fa5b06dbc0284ddce66269e629183b22824a3e750f5d0266061429867291",
+      "public_sha256": "0d68fa5b06dbc0284ddce66269e629183b22824a3e750f5d0266061429867291",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s17_01/runtime_benchmark_protocol.json",
+      "source_sha256": "e9e1cf1a2b6bee5c7d95e507026c3dfcc2314077d4d053ac4043027fec727123",
+      "public_sha256": "e9e1cf1a2b6bee5c7d95e507026c3dfcc2314077d4d053ac4043027fec727123",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s17_01/runtime_benchmark_protocol_runtimev2.json",
+      "source_sha256": "bc1088f38c64d759283a51ae391da3eb6127b103935ec61a65a06b0a733e6d7a",
+      "public_sha256": "bc1088f38c64d759283a51ae391da3eb6127b103935ec61a65a06b0a733e6d7a",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s17_01/runtime_benchmark_runtimev2.json",
+      "source_sha256": "25b991e2c13f366f57d8dd04f6a446f359322de0e3b3973d87b6a3c1eab63821",
+      "public_sha256": "25b991e2c13f366f57d8dd04f6a446f359322de0e3b3973d87b6a3c1eab63821",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s17_01/runtime_timing_samples_ns.json",
+      "source_sha256": "04593e2d94957fe80b33b09208b3f906657f3f375e5e9dbb0d6086d1b44262a8",
+      "public_sha256": "04593e2d94957fe80b33b09208b3f906657f3f375e5e9dbb0d6086d1b44262a8",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s17_01/runtime_timing_samples_ns_runtimev2.json",
+      "source_sha256": "8839a905b8fa26ab101f10852eea1dddb160163269d8abb2ec68f00b7a0e65de",
+      "public_sha256": "8839a905b8fa26ab101f10852eea1dddb160163269d8abb2ec68f00b7a0e65de",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s17_01/summary.json",
+      "source_sha256": "e4a3967b07d41a3390f7f76a4d7fabf3c038490ea97acbafaaaed543e27eaf19",
+      "public_sha256": "e4a3967b07d41a3390f7f76a4d7fabf3c038490ea97acbafaaaed543e27eaf19",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s17_c17202612_01/calibration_manifest.json",
+      "source_sha256": "fbd4b0a895267d93a8a0151df8c40117464cf9bfe0151112697b573216123e7c",
+      "public_sha256": "fbd4b0a895267d93a8a0151df8c40117464cf9bfe0151112697b573216123e7c",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s17_c17202612_01/fp32_graph_signature.json",
+      "source_sha256": "c43fd387eff43dd7c3e102fc446bbbff2d07c51e7658458ffb73c49d4c7ed1c5",
+      "public_sha256": "c43fd387eff43dd7c3e102fc446bbbff2d07c51e7658458ffb73c49d4c7ed1c5",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s17_c17202612_01/paired_folded_model.h5",
+      "source_sha256": "28a30229c0a961bf022e31549200ecd145366ffed6773cde158cd87e5964f6b2",
+      "public_sha256": "28a30229c0a961bf022e31549200ecd145366ffed6773cde158cd87e5964f6b2",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s17_c17202612_01/paired_fp32.tflite",
+      "source_sha256": "2f5e351db7949ccc01fb61a7b026ddc012408bc71cc2d1f5afa89798652b623d",
+      "public_sha256": "2f5e351db7949ccc01fb61a7b026ddc012408bc71cc2d1f5afa89798652b623d",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s17_c17202612_01/paired_int8.tflite",
+      "source_sha256": "f5b017ff55429fa889eb93304f9862547828d1dc8bb769da85ab1261b97e0530",
+      "public_sha256": "f5b017ff55429fa889eb93304f9862547828d1dc8bb769da85ab1261b97e0530",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s17_c17202612_01/protocol.json",
+      "source_sha256": "db4ef801f97dee6abad6a98d5f4b206570c9298e025c571254b89cbfa64316c3",
+      "public_sha256": "db4ef801f97dee6abad6a98d5f4b206570c9298e025c571254b89cbfa64316c3",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s17_c17202612_01/summary.json",
+      "source_sha256": "39f65b929f31f2562c75bc8f80d71c44194f7069e8e5e4476ce018b01a1152d8",
+      "public_sha256": "39f65b929f31f2562c75bc8f80d71c44194f7069e8e5e4476ce018b01a1152d8",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s17_c17202613_01/calibration_manifest.json",
+      "source_sha256": "92b3641e54baebbe935bf4c932905ccd711f3cb6d686d4c1e711256b4be51007",
+      "public_sha256": "92b3641e54baebbe935bf4c932905ccd711f3cb6d686d4c1e711256b4be51007",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s17_c17202613_01/fp32_graph_signature.json",
+      "source_sha256": "c43fd387eff43dd7c3e102fc446bbbff2d07c51e7658458ffb73c49d4c7ed1c5",
+      "public_sha256": "c43fd387eff43dd7c3e102fc446bbbff2d07c51e7658458ffb73c49d4c7ed1c5",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s17_c17202613_01/paired_folded_model.h5",
+      "source_sha256": "28a30229c0a961bf022e31549200ecd145366ffed6773cde158cd87e5964f6b2",
+      "public_sha256": "28a30229c0a961bf022e31549200ecd145366ffed6773cde158cd87e5964f6b2",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s17_c17202613_01/paired_fp32.tflite",
+      "source_sha256": "2f5e351db7949ccc01fb61a7b026ddc012408bc71cc2d1f5afa89798652b623d",
+      "public_sha256": "2f5e351db7949ccc01fb61a7b026ddc012408bc71cc2d1f5afa89798652b623d",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s17_c17202613_01/paired_int8.tflite",
+      "source_sha256": "bb1fb8dbdac366927cb2a0cfcf5c41c6baf973652c5db92d2ae6a3528c950ab5",
+      "public_sha256": "bb1fb8dbdac366927cb2a0cfcf5c41c6baf973652c5db92d2ae6a3528c950ab5",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s17_c17202613_01/protocol.json",
+      "source_sha256": "d3b3592d4bd3fafaef67cf774e4a08b19d1ecbbb7e65645e1e623cf073537943",
+      "public_sha256": "d3b3592d4bd3fafaef67cf774e4a08b19d1ecbbb7e65645e1e623cf073537943",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s17_c17202613_01/summary.json",
+      "source_sha256": "caac3c9393f27950441384a975ce3ab697615aceec9f945cbd0bf8de1b36dd53",
+      "public_sha256": "caac3c9393f27950441384a975ce3ab697615aceec9f945cbd0bf8de1b36dd53",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s18_01/calibration_manifest.json",
+      "source_sha256": "ff65ca9f17e61a617ed07bdd8e5f938d30f319cf5599e7079c6b091b63460656",
+      "public_sha256": "ff65ca9f17e61a617ed07bdd8e5f938d30f319cf5599e7079c6b091b63460656",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s18_01/fp32_graph_signature.json",
+      "source_sha256": "c706f6cd196af75ce3c9667087490cde487b8059769e782443eef1bffc8f2e74",
+      "public_sha256": "c706f6cd196af75ce3c9667087490cde487b8059769e782443eef1bffc8f2e74",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s18_01/paired_folded_model.h5",
+      "source_sha256": "4fb8e06b9229408b795a810b1c7aa7b5ace1199ef8d83b6bd3af2cce81213dd8",
+      "public_sha256": "4fb8e06b9229408b795a810b1c7aa7b5ace1199ef8d83b6bd3af2cce81213dd8",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s18_01/paired_fp32.tflite",
+      "source_sha256": "a40b00be66e804b19cc14116bf1efcc5ea11945ee622d844c5110069c82ed650",
+      "public_sha256": "a40b00be66e804b19cc14116bf1efcc5ea11945ee622d844c5110069c82ed650",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s18_01/paired_int8.tflite",
+      "source_sha256": "38ec1322d33ce3e1c2e8151e8ecf73bee51d3a861855e457e698de6b92d58af1",
+      "public_sha256": "38ec1322d33ce3e1c2e8151e8ecf73bee51d3a861855e457e698de6b92d58af1",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s18_01/protocol.json",
+      "source_sha256": "e05379d12fcbd582112f8c788074711b0fbb54b10730f55447170fcf46d08d5c",
+      "public_sha256": "e05379d12fcbd582112f8c788074711b0fbb54b10730f55447170fcf46d08d5c",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s18_01/runtime_benchmark.json",
+      "source_sha256": "d55151a9787e9c641e1dfa7c44baf12d8dd17e520624e9d68b40cfd20ba6d5f5",
+      "public_sha256": "d55151a9787e9c641e1dfa7c44baf12d8dd17e520624e9d68b40cfd20ba6d5f5",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s18_01/runtime_benchmark_protocol.json",
+      "source_sha256": "bc1088f38c64d759283a51ae391da3eb6127b103935ec61a65a06b0a733e6d7a",
+      "public_sha256": "bc1088f38c64d759283a51ae391da3eb6127b103935ec61a65a06b0a733e6d7a",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s18_01/runtime_timing_samples_ns.json",
+      "source_sha256": "effad9763dbda8ff4ea9b87303a103f37af12a40cefa6d4a566fd6812b809ca5",
+      "public_sha256": "effad9763dbda8ff4ea9b87303a103f37af12a40cefa6d4a566fd6812b809ca5",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s18_01/summary.json",
+      "source_sha256": "0582a1f9608d73331da5bdc22ab35ebe4597251ccaa692dd0afd581d927346a4",
+      "public_sha256": "0582a1f9608d73331da5bdc22ab35ebe4597251ccaa692dd0afd581d927346a4",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s18_c17202612_01/calibration_manifest.json",
+      "source_sha256": "fbd4b0a895267d93a8a0151df8c40117464cf9bfe0151112697b573216123e7c",
+      "public_sha256": "fbd4b0a895267d93a8a0151df8c40117464cf9bfe0151112697b573216123e7c",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s18_c17202612_01/fp32_graph_signature.json",
+      "source_sha256": "c706f6cd196af75ce3c9667087490cde487b8059769e782443eef1bffc8f2e74",
+      "public_sha256": "c706f6cd196af75ce3c9667087490cde487b8059769e782443eef1bffc8f2e74",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s18_c17202612_01/paired_folded_model.h5",
+      "source_sha256": "4fb8e06b9229408b795a810b1c7aa7b5ace1199ef8d83b6bd3af2cce81213dd8",
+      "public_sha256": "4fb8e06b9229408b795a810b1c7aa7b5ace1199ef8d83b6bd3af2cce81213dd8",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s18_c17202612_01/paired_fp32.tflite",
+      "source_sha256": "a40b00be66e804b19cc14116bf1efcc5ea11945ee622d844c5110069c82ed650",
+      "public_sha256": "a40b00be66e804b19cc14116bf1efcc5ea11945ee622d844c5110069c82ed650",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s18_c17202612_01/paired_int8.tflite",
+      "source_sha256": "06591c7e5542052a87addea926e132afe9e3022a40980cef59b3ef1882071171",
+      "public_sha256": "06591c7e5542052a87addea926e132afe9e3022a40980cef59b3ef1882071171",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s18_c17202612_01/protocol.json",
+      "source_sha256": "9b6b72e15e434eb7bbf474f0445c2ab2615dae8d2cb6973191c8dd5de9c9dd03",
+      "public_sha256": "9b6b72e15e434eb7bbf474f0445c2ab2615dae8d2cb6973191c8dd5de9c9dd03",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s18_c17202612_01/summary.json",
+      "source_sha256": "f317c5b96f2c32f864377719560d6ea4b6af535b97fde960fa4727f272fdb8ab",
+      "public_sha256": "f317c5b96f2c32f864377719560d6ea4b6af535b97fde960fa4727f272fdb8ab",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s18_c17202613_01/calibration_manifest.json",
+      "source_sha256": "92b3641e54baebbe935bf4c932905ccd711f3cb6d686d4c1e711256b4be51007",
+      "public_sha256": "92b3641e54baebbe935bf4c932905ccd711f3cb6d686d4c1e711256b4be51007",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s18_c17202613_01/fp32_graph_signature.json",
+      "source_sha256": "c706f6cd196af75ce3c9667087490cde487b8059769e782443eef1bffc8f2e74",
+      "public_sha256": "c706f6cd196af75ce3c9667087490cde487b8059769e782443eef1bffc8f2e74",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s18_c17202613_01/paired_folded_model.h5",
+      "source_sha256": "4fb8e06b9229408b795a810b1c7aa7b5ace1199ef8d83b6bd3af2cce81213dd8",
+      "public_sha256": "4fb8e06b9229408b795a810b1c7aa7b5ace1199ef8d83b6bd3af2cce81213dd8",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s18_c17202613_01/paired_fp32.tflite",
+      "source_sha256": "a40b00be66e804b19cc14116bf1efcc5ea11945ee622d844c5110069c82ed650",
+      "public_sha256": "a40b00be66e804b19cc14116bf1efcc5ea11945ee622d844c5110069c82ed650",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s18_c17202613_01/paired_int8.tflite",
+      "source_sha256": "f4fcd04dbcc6cb273779e04b5eb56c530e35af0122597406c17c72d3410bc671",
+      "public_sha256": "f4fcd04dbcc6cb273779e04b5eb56c530e35af0122597406c17c72d3410bc671",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s18_c17202613_01/protocol.json",
+      "source_sha256": "f1f2f85e9a4020dcd403bda8d33d74e8a675ad5e83064ef0781f7cd613087a73",
+      "public_sha256": "f1f2f85e9a4020dcd403bda8d33d74e8a675ad5e83064ef0781f7cd613087a73",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s18_c17202613_01/summary.json",
+      "source_sha256": "a7349ef29c714f0261a5ffcbe1f7974246a46e662e757a8c0bc3766f881aa09d",
+      "public_sha256": "a7349ef29c714f0261a5ffcbe1f7974246a46e662e757a8c0bc3766f881aa09d",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s19_01/calibration_manifest.json",
+      "source_sha256": "ff65ca9f17e61a617ed07bdd8e5f938d30f319cf5599e7079c6b091b63460656",
+      "public_sha256": "ff65ca9f17e61a617ed07bdd8e5f938d30f319cf5599e7079c6b091b63460656",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s19_01/fp32_graph_signature.json",
+      "source_sha256": "7fa6c6ae36b52e0d65b49ac3d5d2645096958c8723dfb687519ddda8ea1fbad9",
+      "public_sha256": "7fa6c6ae36b52e0d65b49ac3d5d2645096958c8723dfb687519ddda8ea1fbad9",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s19_01/paired_folded_model.h5",
+      "source_sha256": "4067bfbca04ce951d66c30f746ff702b54fa4c2dbfdeb1a3edbd39a17406fe68",
+      "public_sha256": "4067bfbca04ce951d66c30f746ff702b54fa4c2dbfdeb1a3edbd39a17406fe68",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s19_01/paired_fp32.tflite",
+      "source_sha256": "5e1b3fcad13577b0dbf5768fa51122d75d53ee4aa60250a60d020f5db003ee40",
+      "public_sha256": "5e1b3fcad13577b0dbf5768fa51122d75d53ee4aa60250a60d020f5db003ee40",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s19_01/paired_int8.tflite",
+      "source_sha256": "f03ddb4e3ad11781a65a55ab4c128cc269f1228fd44000976ebaca0f17347670",
+      "public_sha256": "f03ddb4e3ad11781a65a55ab4c128cc269f1228fd44000976ebaca0f17347670",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s19_01/protocol.json",
+      "source_sha256": "1df5a328d4acdfd675d7f9c57d6ce8e5f622f534ed1d499b2bb175406540c62f",
+      "public_sha256": "1df5a328d4acdfd675d7f9c57d6ce8e5f622f534ed1d499b2bb175406540c62f",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s19_01/runtime_benchmark.json",
+      "source_sha256": "9be2d3af936016375e4c598324cf31d948d495aa4f7d5adf42b676c52590975a",
+      "public_sha256": "9be2d3af936016375e4c598324cf31d948d495aa4f7d5adf42b676c52590975a",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s19_01/runtime_benchmark_protocol.json",
+      "source_sha256": "bc1088f38c64d759283a51ae391da3eb6127b103935ec61a65a06b0a733e6d7a",
+      "public_sha256": "bc1088f38c64d759283a51ae391da3eb6127b103935ec61a65a06b0a733e6d7a",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s19_01/runtime_timing_samples_ns.json",
+      "source_sha256": "2cfdee42c72e8dd0cbcfe901dc1904ddb2fb2c7920f32b21757a69773044575d",
+      "public_sha256": "2cfdee42c72e8dd0cbcfe901dc1904ddb2fb2c7920f32b21757a69773044575d",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s19_01/summary.json",
+      "source_sha256": "4146f118a436570162b0840de3dbf5ccc9550719ec3d77914691f20398416d1b",
+      "public_sha256": "4146f118a436570162b0840de3dbf5ccc9550719ec3d77914691f20398416d1b",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s19_c17202612_01/calibration_manifest.json",
+      "source_sha256": "fbd4b0a895267d93a8a0151df8c40117464cf9bfe0151112697b573216123e7c",
+      "public_sha256": "fbd4b0a895267d93a8a0151df8c40117464cf9bfe0151112697b573216123e7c",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s19_c17202612_01/fp32_graph_signature.json",
+      "source_sha256": "7fa6c6ae36b52e0d65b49ac3d5d2645096958c8723dfb687519ddda8ea1fbad9",
+      "public_sha256": "7fa6c6ae36b52e0d65b49ac3d5d2645096958c8723dfb687519ddda8ea1fbad9",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s19_c17202612_01/paired_folded_model.h5",
+      "source_sha256": "4067bfbca04ce951d66c30f746ff702b54fa4c2dbfdeb1a3edbd39a17406fe68",
+      "public_sha256": "4067bfbca04ce951d66c30f746ff702b54fa4c2dbfdeb1a3edbd39a17406fe68",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s19_c17202612_01/paired_fp32.tflite",
+      "source_sha256": "5e1b3fcad13577b0dbf5768fa51122d75d53ee4aa60250a60d020f5db003ee40",
+      "public_sha256": "5e1b3fcad13577b0dbf5768fa51122d75d53ee4aa60250a60d020f5db003ee40",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s19_c17202612_01/paired_int8.tflite",
+      "source_sha256": "90bec598e9f798f155bcf3583ffad14437a0c5676ffab229ef76cb2862f51e63",
+      "public_sha256": "90bec598e9f798f155bcf3583ffad14437a0c5676ffab229ef76cb2862f51e63",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s19_c17202612_01/protocol.json",
+      "source_sha256": "f095f799b0b569f377a6ce0f5a13389fcfcf59af2fb0a954ae74de94bdf3d5e1",
+      "public_sha256": "f095f799b0b569f377a6ce0f5a13389fcfcf59af2fb0a954ae74de94bdf3d5e1",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s19_c17202612_01/summary.json",
+      "source_sha256": "81a73f9da1c20b1540cc63aa4a3c79c981ed767150e6059e6e35eae0a4f1e03b",
+      "public_sha256": "81a73f9da1c20b1540cc63aa4a3c79c981ed767150e6059e6e35eae0a4f1e03b",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s19_c17202613_01/calibration_manifest.json",
+      "source_sha256": "92b3641e54baebbe935bf4c932905ccd711f3cb6d686d4c1e711256b4be51007",
+      "public_sha256": "92b3641e54baebbe935bf4c932905ccd711f3cb6d686d4c1e711256b4be51007",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s19_c17202613_01/fp32_graph_signature.json",
+      "source_sha256": "7fa6c6ae36b52e0d65b49ac3d5d2645096958c8723dfb687519ddda8ea1fbad9",
+      "public_sha256": "7fa6c6ae36b52e0d65b49ac3d5d2645096958c8723dfb687519ddda8ea1fbad9",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s19_c17202613_01/paired_folded_model.h5",
+      "source_sha256": "4067bfbca04ce951d66c30f746ff702b54fa4c2dbfdeb1a3edbd39a17406fe68",
+      "public_sha256": "4067bfbca04ce951d66c30f746ff702b54fa4c2dbfdeb1a3edbd39a17406fe68",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s19_c17202613_01/paired_fp32.tflite",
+      "source_sha256": "5e1b3fcad13577b0dbf5768fa51122d75d53ee4aa60250a60d020f5db003ee40",
+      "public_sha256": "5e1b3fcad13577b0dbf5768fa51122d75d53ee4aa60250a60d020f5db003ee40",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s19_c17202613_01/paired_int8.tflite",
+      "source_sha256": "0d1fc0fef0cc5113b5daf6471b9893f5d67aac45f6e1b36886467f676732e41b",
+      "public_sha256": "0d1fc0fef0cc5113b5daf6471b9893f5d67aac45f6e1b36886467f676732e41b",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s19_c17202613_01/protocol.json",
+      "source_sha256": "1c94df8fe54abb045f583a146b2fbd4f3e2aec27c5eca794921cf1fabc01d533",
+      "public_sha256": "1c94df8fe54abb045f583a146b2fbd4f3e2aec27c5eca794921cf1fabc01d533",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_conversion_s19_c17202613_01/summary.json",
+      "source_sha256": "55bb5c198631817103d8d7e3c5748ff2c4d67bc700663ce6c6648e162b64ef80",
+      "public_sha256": "55bb5c198631817103d8d7e3c5748ff2c4d67bc700663ce6c6648e162b64ef80",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s17_02/absolute_metrics_with_ci.json",
+      "source_sha256": "9879659de4452343649b003e1b1a7248b192a11803b8c5d29cde8a1102b6b431",
+      "public_sha256": "9879659de4452343649b003e1b1a7248b192a11803b8c5d29cde8a1102b6b431",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s17_02/analysis_protocol.json",
+      "source_sha256": "82a0433833392931e89bf5b0e908fb1c3e7e4ae70b23df07559e7a16e1b3b6f9",
+      "public_sha256": "82a0433833392931e89bf5b0e908fb1c3e7e4ae70b23df07559e7a16e1b3b6f9",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s17_02/analysis_summary.json",
+      "source_sha256": "e518c4c806306ed7b0ddb0fd9abd733d0a058ae9ed39aa36591ac6c4930fa268",
+      "public_sha256": "e518c4c806306ed7b0ddb0fd9abd733d0a058ae9ed39aa36591ac6c4930fa268",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s17_02/bootstrap_differences.csv",
+      "source_sha256": "57813c36375f1b08a220efeef980c2f9e74a7ef6caa594d10e98caa208f2ce4e",
+      "public_sha256": "57813c36375f1b08a220efeef980c2f9e74a7ef6caa594d10e98caa208f2ce4e",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s17_02/input_saturation.json",
+      "source_sha256": "4cc12ee2ed4857463f84af5d95b067c4e7447245f425b780976de1e8f8df811a",
+      "public_sha256": "4cc12ee2ed4857463f84af5d95b067c4e7447245f425b780976de1e8f8df811a",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s17_02/keras_vs_paired_fp32.csv",
+      "source_sha256": "d0f23c0d29f7ca98e79f6408077e0de5422ef253a214bb55202a85c12c0da154",
+      "public_sha256": "d0f23c0d29f7ca98e79f6408077e0de5422ef253a214bb55202a85c12c0da154",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s17_02/metadata.json",
+      "source_sha256": "09ab351846b6fb5831145f6c0b0483a7f1544dafc850bcda4303ba99f1554d98",
+      "public_sha256": "09ab351846b6fb5831145f6c0b0483a7f1544dafc850bcda4303ba99f1554d98",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s17_02/metrics.csv",
+      "source_sha256": "a607b172f0278f20b6e233a320143e116660363e003f4d427b5c463e132a4796",
+      "public_sha256": "a607b172f0278f20b6e233a320143e116660363e003f4d427b5c463e132a4796",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s17_02/metrics.json",
+      "source_sha256": "e5c8802b6f4cac2658004b03b9cf8d065602df3ff64605c5fd0fda3f57e7aaf1",
+      "public_sha256": "e5c8802b6f4cac2658004b03b9cf8d065602df3ff64605c5fd0fda3f57e7aaf1",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s17_02/noise_audit.csv",
+      "source_sha256": "d97cb1fb9835f65063ddf3acbd0a2a14749352b5ba087a82c538d62ce3ccf22a",
+      "public_sha256": "d97cb1fb9835f65063ddf3acbd0a2a14749352b5ba087a82c538d62ce3ccf22a",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s17_02/noise_summary.json",
+      "source_sha256": "5224a821d9dffe9a422ac19eb7b4d856277838a088969e3941e46657f8875e87",
+      "public_sha256": "5224a821d9dffe9a422ac19eb7b4d856277838a088969e3941e46657f8875e87",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s17_02/paired_noise_results.png",
+      "source_sha256": "f74513fc8ab32d05aa7ac550d298572a2264a7d3e3bd26989d955923a286f500",
+      "public_sha256": "f74513fc8ab32d05aa7ac550d298572a2264a7d3e3bd26989d955923a286f500",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s17_02/paired_noise_results.svg",
+      "source_sha256": "6a24137b59a6cfb65320e76c6477f91e421852dd0882a70884577aada1590878",
+      "public_sha256": "6a24137b59a6cfb65320e76c6477f91e421852dd0882a70884577aada1590878",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s17_02/predictions.csv",
+      "source_sha256": "f001dc9c6020e3e9b2132b79e1c65dee9b39d4fbbfb46d778ae81c5702fa8aea",
+      "public_sha256": "f001dc9c6020e3e9b2132b79e1c65dee9b39d4fbbfb46d778ae81c5702fa8aea",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s17_02/protocol.json",
+      "source_sha256": "6ef6ea393b3f34b4ce39fbde6e592092c51c828b0854692caf56ca175d74f507",
+      "public_sha256": "6ef6ea393b3f34b4ce39fbde6e592092c51c828b0854692caf56ca175d74f507",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s17_n20261126_02/metadata.json",
+      "source_sha256": "47acbb8f0e2d5da1ebef420ed7fce416be826fe30aad8e68416dd2386391cc29",
+      "public_sha256": "47acbb8f0e2d5da1ebef420ed7fce416be826fe30aad8e68416dd2386391cc29",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s17_n20261126_02/metrics.csv",
+      "source_sha256": "04739b2016731b2997d43ace87628b73500e3e7fcccb88e3360d48ecab3df441",
+      "public_sha256": "04739b2016731b2997d43ace87628b73500e3e7fcccb88e3360d48ecab3df441",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s17_n20261126_02/metrics.json",
+      "source_sha256": "f51c3ce4455c430b184eb8c9e0918141f7c65949da11ccafa7c42387a4ff2f3d",
+      "public_sha256": "f51c3ce4455c430b184eb8c9e0918141f7c65949da11ccafa7c42387a4ff2f3d",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s17_n20261126_02/noise_audit.csv",
+      "source_sha256": "631a52875de5f7ccaded4036f52b7a404454a6337148355238defd9f38d93dae",
+      "public_sha256": "631a52875de5f7ccaded4036f52b7a404454a6337148355238defd9f38d93dae",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s17_n20261126_02/predictions.csv",
+      "source_sha256": "0cba5a913ab967a709c1d8c56834ee6ac0275cce62585a46b552066aa1c9a92e",
+      "public_sha256": "0cba5a913ab967a709c1d8c56834ee6ac0275cce62585a46b552066aa1c9a92e",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s17_n20261126_02/protocol.json",
+      "source_sha256": "0a5a76813e25e80878a64a517c4cd12e63aeafba45dd724a8392c390dc13bf69",
+      "public_sha256": "0a5a76813e25e80878a64a517c4cd12e63aeafba45dd724a8392c390dc13bf69",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s17_n20261127_02/metadata.json",
+      "source_sha256": "93cf12cbcaec40ba48c4f268c335b09bf197e3b9a10658a05b3622ebd8816963",
+      "public_sha256": "93cf12cbcaec40ba48c4f268c335b09bf197e3b9a10658a05b3622ebd8816963",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s17_n20261127_02/metrics.csv",
+      "source_sha256": "f2a36218e1ab919d766560c8defadc93c758b174beb84a46893fc5872300b5f5",
+      "public_sha256": "f2a36218e1ab919d766560c8defadc93c758b174beb84a46893fc5872300b5f5",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s17_n20261127_02/metrics.json",
+      "source_sha256": "7fd2d146445966c53aef07edae5509ec8b695157d9bcfd6546e2430d0256c544",
+      "public_sha256": "7fd2d146445966c53aef07edae5509ec8b695157d9bcfd6546e2430d0256c544",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s17_n20261127_02/noise_audit.csv",
+      "source_sha256": "263a6caafd7382b3a50bd3ed56a9822c9e1538260d9a830ab78622ff2215debd",
+      "public_sha256": "263a6caafd7382b3a50bd3ed56a9822c9e1538260d9a830ab78622ff2215debd",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s17_n20261127_02/predictions.csv",
+      "source_sha256": "5a179a25982f3a0c703a03e72c4d568ea4d7f41f727e38d22ea6b7111eebbe53",
+      "public_sha256": "5a179a25982f3a0c703a03e72c4d568ea4d7f41f727e38d22ea6b7111eebbe53",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s17_n20261127_02/protocol.json",
+      "source_sha256": "8cccf2fddaaae5796c131d8e53892cf8ee89f6d391e9a7f8dd0bbb0288390d09",
+      "public_sha256": "8cccf2fddaaae5796c131d8e53892cf8ee89f6d391e9a7f8dd0bbb0288390d09",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s18_01/absolute_metrics_with_ci.json",
+      "source_sha256": "53224997a6c65113a610ef54e40d9e579c280aff9d626e338c8155cd161aee64",
+      "public_sha256": "53224997a6c65113a610ef54e40d9e579c280aff9d626e338c8155cd161aee64",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s18_01/analysis_protocol.json",
+      "source_sha256": "82a0433833392931e89bf5b0e908fb1c3e7e4ae70b23df07559e7a16e1b3b6f9",
+      "public_sha256": "82a0433833392931e89bf5b0e908fb1c3e7e4ae70b23df07559e7a16e1b3b6f9",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s18_01/analysis_summary.json",
+      "source_sha256": "437e713388cb708f15f9431fecfaa33f6881a9cbcfec354ac38e4ba42bc4a64c",
+      "public_sha256": "437e713388cb708f15f9431fecfaa33f6881a9cbcfec354ac38e4ba42bc4a64c",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s18_01/bootstrap_differences.csv",
+      "source_sha256": "5dd12c632e712d55bfb199d686af4c0b0e1fdac7dbacff2c15bcd7cb3a3ea11f",
+      "public_sha256": "5dd12c632e712d55bfb199d686af4c0b0e1fdac7dbacff2c15bcd7cb3a3ea11f",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s18_01/input_saturation.json",
+      "source_sha256": "4cc12ee2ed4857463f84af5d95b067c4e7447245f425b780976de1e8f8df811a",
+      "public_sha256": "4cc12ee2ed4857463f84af5d95b067c4e7447245f425b780976de1e8f8df811a",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s18_01/keras_vs_paired_fp32.csv",
+      "source_sha256": "f1a6ce324e1adbddfea9d34b113923758f6c417070a2dfdaf4f0266b9ce44594",
+      "public_sha256": "f1a6ce324e1adbddfea9d34b113923758f6c417070a2dfdaf4f0266b9ce44594",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s18_01/metadata.json",
+      "source_sha256": "e773a1cfa6c7e4fe8c87c2c643ee1f07b957946a64ef97ec68aa52cdae98679a",
+      "public_sha256": "e773a1cfa6c7e4fe8c87c2c643ee1f07b957946a64ef97ec68aa52cdae98679a",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s18_01/metrics.csv",
+      "source_sha256": "542bf3b13ebf539e0870a21336efbb18691dfa4ac8c1f4aaf463c4d7f61c6070",
+      "public_sha256": "542bf3b13ebf539e0870a21336efbb18691dfa4ac8c1f4aaf463c4d7f61c6070",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s18_01/metrics.json",
+      "source_sha256": "1e2cdf0cfd6decfd4937f0d02e144564eff70a37c5f73c8fea0ca300ba41e183",
+      "public_sha256": "1e2cdf0cfd6decfd4937f0d02e144564eff70a37c5f73c8fea0ca300ba41e183",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s18_01/noise_audit.csv",
+      "source_sha256": "d97cb1fb9835f65063ddf3acbd0a2a14749352b5ba087a82c538d62ce3ccf22a",
+      "public_sha256": "d97cb1fb9835f65063ddf3acbd0a2a14749352b5ba087a82c538d62ce3ccf22a",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s18_01/noise_summary.json",
+      "source_sha256": "5224a821d9dffe9a422ac19eb7b4d856277838a088969e3941e46657f8875e87",
+      "public_sha256": "5224a821d9dffe9a422ac19eb7b4d856277838a088969e3941e46657f8875e87",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s18_01/paired_noise_results.png",
+      "source_sha256": "2dd34ac87853670b8861ac111cd0b7a2b29e9c5f61fc170f1646dff7c59049ee",
+      "public_sha256": "2dd34ac87853670b8861ac111cd0b7a2b29e9c5f61fc170f1646dff7c59049ee",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s18_01/paired_noise_results.svg",
+      "source_sha256": "5723bc8cd362ebb5061b49f9c5eb9b4fb9161723e8f8ab71b9f8ca3e2286f033",
+      "public_sha256": "5723bc8cd362ebb5061b49f9c5eb9b4fb9161723e8f8ab71b9f8ca3e2286f033",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s18_01/predictions.csv",
+      "source_sha256": "105825849f7cac028dfeb669bb98d34774d453532df3c068324180b8b3ad5f68",
+      "public_sha256": "105825849f7cac028dfeb669bb98d34774d453532df3c068324180b8b3ad5f68",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s18_01/protocol.json",
+      "source_sha256": "f256a2c25f48959e035ffe507a710d8e3189a4ff5cdd4ae4b507f907a08856e5",
+      "public_sha256": "f256a2c25f48959e035ffe507a710d8e3189a4ff5cdd4ae4b507f907a08856e5",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s18_n20261126_01/metadata.json",
+      "source_sha256": "670eb5b51a92a9e27530b44dc4ed95a2dd2f3aa6ca6157fc10393894752b8d57",
+      "public_sha256": "670eb5b51a92a9e27530b44dc4ed95a2dd2f3aa6ca6157fc10393894752b8d57",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s18_n20261126_01/metrics.csv",
+      "source_sha256": "e0127385cb74ba082d2c02ebe06d5da6509608cd7457ca16986d0b0370aecefc",
+      "public_sha256": "e0127385cb74ba082d2c02ebe06d5da6509608cd7457ca16986d0b0370aecefc",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s18_n20261126_01/metrics.json",
+      "source_sha256": "59b07ffb4a97737f1a40cd96db4e619d2cccf2d655f40fb17c0a25dd6ac40b73",
+      "public_sha256": "59b07ffb4a97737f1a40cd96db4e619d2cccf2d655f40fb17c0a25dd6ac40b73",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s18_n20261126_01/noise_audit.csv",
+      "source_sha256": "631a52875de5f7ccaded4036f52b7a404454a6337148355238defd9f38d93dae",
+      "public_sha256": "631a52875de5f7ccaded4036f52b7a404454a6337148355238defd9f38d93dae",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s18_n20261126_01/predictions.csv",
+      "source_sha256": "fb454613e244a78f2e2d8ac6ebc3a8b963526176fa7144e54fa957778ebe7764",
+      "public_sha256": "fb454613e244a78f2e2d8ac6ebc3a8b963526176fa7144e54fa957778ebe7764",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s18_n20261126_01/protocol.json",
+      "source_sha256": "b8e67e90e60ccbd195dc3010d8a1210c5ec16e8d95b767325326b971ba12722d",
+      "public_sha256": "b8e67e90e60ccbd195dc3010d8a1210c5ec16e8d95b767325326b971ba12722d",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s18_n20261127_01/metadata.json",
+      "source_sha256": "5e64f4577d3ba45e1a678e8e01c0a5316346032671e0755c233adad85d74b526",
+      "public_sha256": "5e64f4577d3ba45e1a678e8e01c0a5316346032671e0755c233adad85d74b526",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s18_n20261127_01/metrics.csv",
+      "source_sha256": "6406d2106a1747aa33993cbbd2c4cffb6a3227e68669ab7bde5d5d1357ac4fbd",
+      "public_sha256": "6406d2106a1747aa33993cbbd2c4cffb6a3227e68669ab7bde5d5d1357ac4fbd",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s18_n20261127_01/metrics.json",
+      "source_sha256": "c40f2a77348b5956554af49d685b647b14ddb66537ecb016816afbfe1a7c6063",
+      "public_sha256": "c40f2a77348b5956554af49d685b647b14ddb66537ecb016816afbfe1a7c6063",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s18_n20261127_01/noise_audit.csv",
+      "source_sha256": "263a6caafd7382b3a50bd3ed56a9822c9e1538260d9a830ab78622ff2215debd",
+      "public_sha256": "263a6caafd7382b3a50bd3ed56a9822c9e1538260d9a830ab78622ff2215debd",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s18_n20261127_01/predictions.csv",
+      "source_sha256": "12f6d97bb7f4842fe5fbfd2ba94cfe3e506136fe913dee0cc6376499501717a9",
+      "public_sha256": "12f6d97bb7f4842fe5fbfd2ba94cfe3e506136fe913dee0cc6376499501717a9",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s18_n20261127_01/protocol.json",
+      "source_sha256": "b376587d3ba293917cec41fd4e99fe64689a00c57233fbc12e8380d8c8c0cded",
+      "public_sha256": "b376587d3ba293917cec41fd4e99fe64689a00c57233fbc12e8380d8c8c0cded",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s19_01/absolute_metrics_with_ci.json",
+      "source_sha256": "af029d88497ff177aa9469ea70ccd0b40ea0cb7379811e858abfadc4bbddb23e",
+      "public_sha256": "af029d88497ff177aa9469ea70ccd0b40ea0cb7379811e858abfadc4bbddb23e",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s19_01/analysis_protocol.json",
+      "source_sha256": "82a0433833392931e89bf5b0e908fb1c3e7e4ae70b23df07559e7a16e1b3b6f9",
+      "public_sha256": "82a0433833392931e89bf5b0e908fb1c3e7e4ae70b23df07559e7a16e1b3b6f9",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s19_01/analysis_summary.json",
+      "source_sha256": "19555d01e29e2618890fbcedc62dd790f16f2075f56199fedd42b48cc1e8c3f0",
+      "public_sha256": "19555d01e29e2618890fbcedc62dd790f16f2075f56199fedd42b48cc1e8c3f0",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s19_01/bootstrap_differences.csv",
+      "source_sha256": "7bd6dff3869f98ea29e3c81de552ed917872c2dd17360176a8b587a609b72346",
+      "public_sha256": "7bd6dff3869f98ea29e3c81de552ed917872c2dd17360176a8b587a609b72346",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s19_01/input_saturation.json",
+      "source_sha256": "4cc12ee2ed4857463f84af5d95b067c4e7447245f425b780976de1e8f8df811a",
+      "public_sha256": "4cc12ee2ed4857463f84af5d95b067c4e7447245f425b780976de1e8f8df811a",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s19_01/keras_vs_paired_fp32.csv",
+      "source_sha256": "88bdfa1c6c5b17b29424bbe4edae686fb34734f6a704444b60512a6d7cb42243",
+      "public_sha256": "88bdfa1c6c5b17b29424bbe4edae686fb34734f6a704444b60512a6d7cb42243",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s19_01/metadata.json",
+      "source_sha256": "a8ca457f911ae1ec555db96dc33957aafec4044dd77acb2d2e4b7b1048fa3ca8",
+      "public_sha256": "a8ca457f911ae1ec555db96dc33957aafec4044dd77acb2d2e4b7b1048fa3ca8",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s19_01/metrics.csv",
+      "source_sha256": "bb36d58836a37dcfee3a54806682a122eccb6972f7e42c3f55c2c3eb9771691c",
+      "public_sha256": "bb36d58836a37dcfee3a54806682a122eccb6972f7e42c3f55c2c3eb9771691c",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s19_01/metrics.json",
+      "source_sha256": "c451d0220fb01251dfc981c253da68442524ff3ec1df21ad65309725fca80d27",
+      "public_sha256": "c451d0220fb01251dfc981c253da68442524ff3ec1df21ad65309725fca80d27",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s19_01/noise_audit.csv",
+      "source_sha256": "d97cb1fb9835f65063ddf3acbd0a2a14749352b5ba087a82c538d62ce3ccf22a",
+      "public_sha256": "d97cb1fb9835f65063ddf3acbd0a2a14749352b5ba087a82c538d62ce3ccf22a",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s19_01/noise_summary.json",
+      "source_sha256": "5224a821d9dffe9a422ac19eb7b4d856277838a088969e3941e46657f8875e87",
+      "public_sha256": "5224a821d9dffe9a422ac19eb7b4d856277838a088969e3941e46657f8875e87",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s19_01/paired_noise_results.png",
+      "source_sha256": "1368373adc7599c45bfe6a1e490359642a8ce995bc68a8595e1d7e97817c3f4b",
+      "public_sha256": "1368373adc7599c45bfe6a1e490359642a8ce995bc68a8595e1d7e97817c3f4b",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s19_01/paired_noise_results.svg",
+      "source_sha256": "61dc285517004a933295bbddd57c473bc91cc7861127f70ce7fd9bb99dfefb18",
+      "public_sha256": "61dc285517004a933295bbddd57c473bc91cc7861127f70ce7fd9bb99dfefb18",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s19_01/predictions.csv",
+      "source_sha256": "470f97a1a603ad759eaf40f61357cc2d20a1a59b3969480a42a1042d44939dd7",
+      "public_sha256": "470f97a1a603ad759eaf40f61357cc2d20a1a59b3969480a42a1042d44939dd7",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s19_01/protocol.json",
+      "source_sha256": "473511b34153f2913657b7628083198e216bee3297db47f8f2f43828553bf617",
+      "public_sha256": "473511b34153f2913657b7628083198e216bee3297db47f8f2f43828553bf617",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s19_n20261126_01/metadata.json",
+      "source_sha256": "7e23e8c633d60e5c12c333a790ffb47b2ea592a59c95600eed6982f414791fe4",
+      "public_sha256": "7e23e8c633d60e5c12c333a790ffb47b2ea592a59c95600eed6982f414791fe4",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s19_n20261126_01/metrics.csv",
+      "source_sha256": "e47851ef8cca41936bae592301a07ce64a5e8073170ee9500145ddd5799bcdf7",
+      "public_sha256": "e47851ef8cca41936bae592301a07ce64a5e8073170ee9500145ddd5799bcdf7",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s19_n20261126_01/metrics.json",
+      "source_sha256": "3dcdb972cfa917fd343c02ff5039df7d13b8677bfc7db58448cfdaf7b22a0569",
+      "public_sha256": "3dcdb972cfa917fd343c02ff5039df7d13b8677bfc7db58448cfdaf7b22a0569",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s19_n20261126_01/noise_audit.csv",
+      "source_sha256": "631a52875de5f7ccaded4036f52b7a404454a6337148355238defd9f38d93dae",
+      "public_sha256": "631a52875de5f7ccaded4036f52b7a404454a6337148355238defd9f38d93dae",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s19_n20261126_01/predictions.csv",
+      "source_sha256": "c74a729ec9b319c9d39c8ddde9e6163494d1c4081ba70004a8678814718d2c88",
+      "public_sha256": "c74a729ec9b319c9d39c8ddde9e6163494d1c4081ba70004a8678814718d2c88",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s19_n20261126_01/protocol.json",
+      "source_sha256": "7fbacee188db6313c60b9fac816fa4473b144aef5a88f3bb2b66396b2ac93922",
+      "public_sha256": "7fbacee188db6313c60b9fac816fa4473b144aef5a88f3bb2b66396b2ac93922",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s19_n20261127_01/metadata.json",
+      "source_sha256": "2bfa1d8e78c90c13ecbaa14e1e2df255428de4aea50d6ce4921a53401dfc2911",
+      "public_sha256": "2bfa1d8e78c90c13ecbaa14e1e2df255428de4aea50d6ce4921a53401dfc2911",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s19_n20261127_01/metrics.csv",
+      "source_sha256": "bc5f6499ecc9f5288e6b85374403af109b78e19d37dedcb7799a7cf69343263b",
+      "public_sha256": "bc5f6499ecc9f5288e6b85374403af109b78e19d37dedcb7799a7cf69343263b",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s19_n20261127_01/metrics.json",
+      "source_sha256": "ff719dcac91a296c5fecdac8fdca4fde04e7f79e90af8a4bf2be84e8c7ac6792",
+      "public_sha256": "ff719dcac91a296c5fecdac8fdca4fde04e7f79e90af8a4bf2be84e8c7ac6792",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s19_n20261127_01/noise_audit.csv",
+      "source_sha256": "263a6caafd7382b3a50bd3ed56a9822c9e1538260d9a830ab78622ff2215debd",
+      "public_sha256": "263a6caafd7382b3a50bd3ed56a9822c9e1538260d9a830ab78622ff2215debd",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s19_n20261127_01/predictions.csv",
+      "source_sha256": "efef5448143375f3d87457e5654b60a6b7b010f8275999cce2ea796465c2e9c9",
+      "public_sha256": "efef5448143375f3d87457e5654b60a6b7b010f8275999cce2ea796465c2e9c9",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_paired_noise_s19_n20261127_01/protocol.json",
+      "source_sha256": "b207cf422c5808262a13c5f2490be9b764eecc0de67081785a6e3275ac5b39f7",
+      "public_sha256": "b207cf422c5808262a13c5f2490be9b764eecc0de67081785a6e3275ac5b39f7",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_precision_outliers_s17_01/per_recording.json",
+      "source_sha256": "fbfef9893a6281b249634e46af678a83c4d455a11bb627d51d826dc26a2d26e6",
+      "public_sha256": "fbfef9893a6281b249634e46af678a83c4d455a11bb627d51d826dc26a2d26e6",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_precision_outliers_s17_01/probe_manifest.json",
+      "source_sha256": "24e8f6b079112d72b30aa941bb094609bd151a0d760672bce65645330f3031f2",
+      "public_sha256": "24e8f6b079112d72b30aa941bb094609bd151a0d760672bce65645330f3031f2",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_precision_outliers_s17_01/summary.json",
+      "source_sha256": "a280721d87ee3d76865e7b12848ae1abcf708a5bb6871180fa0bcb35d7227ee7",
+      "public_sha256": "a280721d87ee3d76865e7b12848ae1abcf708a5bb6871180fa0bcb35d7227ee7",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_float_gate_s17_01/corrected_float64_coefficients_cast_fp32.tflite",
+      "source_sha256": "911971bdeaa46577c2cfbd321f0f04bf558c67d3b9dafccc0bdd33c4e659e56b",
+      "public_sha256": "911971bdeaa46577c2cfbd321f0f04bf558c67d3b9dafccc0bdd33c4e659e56b",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_float_gate_s17_01/corrected_fp32_fold.tflite",
+      "source_sha256": "56f444622bacc2656b358d8a4f0d0ac155a343f278abc1d571a6ccc3ca366707",
+      "public_sha256": "56f444622bacc2656b358d8a4f0d0ac155a343f278abc1d571a6ccc3ca366707",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_float_gate_s17_01/direct_keras_converter.tflite",
+      "source_sha256": "7481a6500bb027e4970e6d38ef2e1f258cf37a100df67d56753fb6b1456fa382",
+      "public_sha256": "7481a6500bb027e4970e6d38ef2e1f258cf37a100df67d56753fb6b1456fa382",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_float_gate_s17_01/per_recording_diagnostics.json",
+      "source_sha256": "015410e682b9081a185f7a8b3e00a6edb850a1033ce09898f30e0bb5065c94b9",
+      "public_sha256": "015410e682b9081a185f7a8b3e00a6edb850a1033ce09898f30e0bb5065c94b9",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_float_gate_s17_01/probe_manifest.json",
+      "source_sha256": "1314a28bf93ca52fbcb5624d95bf2e6c5793729c4de6a4901c7663c65a112b16",
+      "public_sha256": "1314a28bf93ca52fbcb5624d95bf2e6c5793729c4de6a4901c7663c65a112b16",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_float_gate_s17_01/protocol.json",
+      "source_sha256": "8fd3a1434fbbea4c6736ac6552864e1790f6a3e2282f1d56affdab757026a14f",
+      "public_sha256": "8fd3a1434fbbea4c6736ac6552864e1790f6a3e2282f1d56affdab757026a14f",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_float_gate_s17_01/summary.json",
+      "source_sha256": "d26dbaa6073cbe6ab4840b9334274a0c8570f8c14424551f9eaa9b1229a2e0de",
+      "public_sha256": "d26dbaa6073cbe6ab4840b9334274a0c8570f8c14424551f9eaa9b1229a2e0de",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_float_gate_s17_01/upstream_omits_bias.tflite",
+      "source_sha256": "6f087db2b4ecd62b3802f7d9cb53cc980ae5b13ee45fb9ef84426cd76d682354",
+      "public_sha256": "6f087db2b4ecd62b3802f7d9cb53cc980ae5b13ee45fb9ef84426cd76d682354",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_float_gate_s18_01/corrected_float64_coefficients_cast_fp32.tflite",
+      "source_sha256": "31f705711ce345d59c4ca57169ca3bd9412e510a2a018704193dd33362a7142f",
+      "public_sha256": "31f705711ce345d59c4ca57169ca3bd9412e510a2a018704193dd33362a7142f",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_float_gate_s18_01/corrected_fp32_fold.tflite",
+      "source_sha256": "b38a5899379c460fbe9c184539fb08e57558cf51d0353a13a1c3e4055982d648",
+      "public_sha256": "b38a5899379c460fbe9c184539fb08e57558cf51d0353a13a1c3e4055982d648",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_float_gate_s18_01/direct_keras_converter.tflite",
+      "source_sha256": "d5f34570e92927a47df0ef94dd3e59a2d5bbefd662606a9abb3d0830c9adc0d0",
+      "public_sha256": "d5f34570e92927a47df0ef94dd3e59a2d5bbefd662606a9abb3d0830c9adc0d0",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_float_gate_s18_01/per_recording_diagnostics.json",
+      "source_sha256": "eb7e6e15bdd7ca072ec6063cd726bd29d3c7114270b84c090de9baf6835e3a69",
+      "public_sha256": "eb7e6e15bdd7ca072ec6063cd726bd29d3c7114270b84c090de9baf6835e3a69",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_float_gate_s18_01/probe_manifest.json",
+      "source_sha256": "1314a28bf93ca52fbcb5624d95bf2e6c5793729c4de6a4901c7663c65a112b16",
+      "public_sha256": "1314a28bf93ca52fbcb5624d95bf2e6c5793729c4de6a4901c7663c65a112b16",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_float_gate_s18_01/protocol.json",
+      "source_sha256": "a24e3f11ff93af79ff66e7de0da36535e4f1244eac2f18eb99cd3dfe3ada1088",
+      "public_sha256": "a24e3f11ff93af79ff66e7de0da36535e4f1244eac2f18eb99cd3dfe3ada1088",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_float_gate_s18_01/summary.json",
+      "source_sha256": "8eabd783446886b1657ba4884ecdb37ec1439abc619b6aab983486feb29adf7c",
+      "public_sha256": "8eabd783446886b1657ba4884ecdb37ec1439abc619b6aab983486feb29adf7c",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_float_gate_s18_01/upstream_omits_bias.tflite",
+      "source_sha256": "9827764d3b790041cc27d6e587b9a30c4f3b987e9cc8dec3a0cc76b5d9d0dd6b",
+      "public_sha256": "9827764d3b790041cc27d6e587b9a30c4f3b987e9cc8dec3a0cc76b5d9d0dd6b",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_float_gate_s19_01/corrected_float64_coefficients_cast_fp32.tflite",
+      "source_sha256": "f79a7f2672fbd79bc94f5fddf3b181a2a6034018b7391dc669c2df9c49573fde",
+      "public_sha256": "f79a7f2672fbd79bc94f5fddf3b181a2a6034018b7391dc669c2df9c49573fde",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_float_gate_s19_01/corrected_fp32_fold.tflite",
+      "source_sha256": "9f2f83a58ba189d7782437fb6a6eee846e0256951fb9859f0849315e1d242446",
+      "public_sha256": "9f2f83a58ba189d7782437fb6a6eee846e0256951fb9859f0849315e1d242446",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_float_gate_s19_01/direct_keras_converter.tflite",
+      "source_sha256": "e795b2e837bc1ad92a88a1c563dd21cd0c68f92ae65525dce9452bd6d6f3e605",
+      "public_sha256": "e795b2e837bc1ad92a88a1c563dd21cd0c68f92ae65525dce9452bd6d6f3e605",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_float_gate_s19_01/per_recording_diagnostics.json",
+      "source_sha256": "15ffc2c851173f30cd82872cf5737cee55086ef09a42152a07397fc2aa95c8f3",
+      "public_sha256": "15ffc2c851173f30cd82872cf5737cee55086ef09a42152a07397fc2aa95c8f3",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_float_gate_s19_01/probe_manifest.json",
+      "source_sha256": "1314a28bf93ca52fbcb5624d95bf2e6c5793729c4de6a4901c7663c65a112b16",
+      "public_sha256": "1314a28bf93ca52fbcb5624d95bf2e6c5793729c4de6a4901c7663c65a112b16",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_float_gate_s19_01/protocol.json",
+      "source_sha256": "05d45e0fb325d8b2fbfdf8cb5f660c566f13ddad50f4caf6d1cf4ee8d1f7c32d",
+      "public_sha256": "05d45e0fb325d8b2fbfdf8cb5f660c566f13ddad50f4caf6d1cf4ee8d1f7c32d",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_float_gate_s19_01/summary.json",
+      "source_sha256": "d0814af3d2601de1e20abb4ba701fd87b96cc5c0d3b9c687198ac38e7457069e",
+      "public_sha256": "d0814af3d2601de1e20abb4ba701fd87b96cc5c0d3b9c687198ac38e7457069e",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_float_gate_s19_01/upstream_omits_bias.tflite",
+      "source_sha256": "951724fe908cab1e16a72b9d1e912417091027f12fd36b17b9c5d972cd76283b",
+      "public_sha256": "951724fe908cab1e16a72b9d1e912417091027f12fd36b17b9c5d972cd76283b",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_precision_s17_01/per_recording.json",
+      "source_sha256": "b51be32dc772d58b1c9046530e9a14a645ba3571ae6dd3ae2db1c976e13fbd94",
+      "public_sha256": "b51be32dc772d58b1c9046530e9a14a645ba3571ae6dd3ae2db1c976e13fbd94",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_precision_s17_01/summary.json",
+      "source_sha256": "ae0f4e3209d614728869a890884684287a8be81f2a71b702dda99a9ed5d54f61",
+      "public_sha256": "ae0f4e3209d614728869a890884684287a8be81f2a71b702dda99a9ed5d54f61",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_precision_s18_01/per_recording.json",
+      "source_sha256": "2693899f2ff897cb92490ef5880260246525e4c42889914650086a3a994b5941",
+      "public_sha256": "2693899f2ff897cb92490ef5880260246525e4c42889914650086a3a994b5941",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_precision_s18_01/probe_manifest.json",
+      "source_sha256": "1314a28bf93ca52fbcb5624d95bf2e6c5793729c4de6a4901c7663c65a112b16",
+      "public_sha256": "1314a28bf93ca52fbcb5624d95bf2e6c5793729c4de6a4901c7663c65a112b16",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_precision_s18_01/summary.json",
+      "source_sha256": "b67f72edd032d61b7fbfa99230cde55fb985cbb3ee07cfa09f1a180f5f8d493c",
+      "public_sha256": "b67f72edd032d61b7fbfa99230cde55fb985cbb3ee07cfa09f1a180f5f8d493c",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_precision_s19_01/per_recording.json",
+      "source_sha256": "d15dc11f12cd123e623b7035553b79d9b3c7bb752f98017621eb331a08ccd6e8",
+      "public_sha256": "d15dc11f12cd123e623b7035553b79d9b3c7bb752f98017621eb331a08ccd6e8",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_precision_s19_01/probe_manifest.json",
+      "source_sha256": "1314a28bf93ca52fbcb5624d95bf2e6c5793729c4de6a4901c7663c65a112b16",
+      "public_sha256": "1314a28bf93ca52fbcb5624d95bf2e6c5793729c4de6a4901c7663c65a112b16",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261125_mac-a_retrained_precision_s19_01/summary.json",
+      "source_sha256": "c1695062017fa0c98f44ceda37269391fe35a1f29b393dd1736137aacbd61c4a",
+      "public_sha256": "c1695062017fa0c98f44ceda37269391fe35a1f29b393dd1736137aacbd61c4a",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261126_mac-a_integer_runtime_oracle_01/source_provenance.json",
+      "source_sha256": "a0c2fe0e17fde8348bfc81e6ff94971930cc0f6a61c2e13a18a9395114100df9",
+      "public_sha256": "a0c2fe0e17fde8348bfc81e6ff94971930cc0f6a61c2e13a18a9395114100df9",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261126_mac-a_integer_runtime_oracle_01/source_snapshot/paired_core.py",
+      "source_sha256": "81e9d9d8854e9fc752806fc2fb8501beb11ea326af499abdaa94ab9bde312705",
+      "public_sha256": "81e9d9d8854e9fc752806fc2fb8501beb11ea326af499abdaa94ab9bde312705",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261126_mac-a_integer_runtime_oracle_01/source_snapshot/verify_integer_runtime.py",
+      "source_sha256": "7d54145cfd5eeeedb6dcf6adbd576c8387b7663ea70dcb956753c0285010235a",
+      "public_sha256": "7d54145cfd5eeeedb6dcf6adbd576c8387b7663ea70dcb956753c0285010235a",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261126_mac-a_integer_runtime_oracle_01/summary.json",
+      "source_sha256": "0e55343c87b54171eb988a3b3aad2c737513adb23db612eb80bf17323609d7be",
+      "public_sha256": "0e55343c87b54171eb988a3b3aad2c737513adb23db612eb80bf17323609d7be",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/results/20261126_mac-a_integer_runtime_oracle_02/summary.json",
+      "source_sha256": "669f712dc89e5490f6e7b592de367a990b3dcb596da90ff8525c2a9e0208fde3",
+      "public_sha256": "669f712dc89e5490f6e7b592de367a990b3dcb596da90ff8525c2a9e0208fde3",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/training_continuations/20261125_mac-a_full_train_s17_01/configuration.json",
+      "source_sha256": "004314e44f3c25e7c6ab52c895c5dc167ff15bdb5ae00f84bcc6ae6f670b9f7c",
+      "public_sha256": "004314e44f3c25e7c6ab52c895c5dc167ff15bdb5ae00f84bcc6ae6f670b9f7c",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/training_continuations/20261125_mac-a_full_train_s17_01/progress.json",
+      "source_sha256": "3bca96e07446829e0a91797d3a4d3ae1d760d7d8325604b09ea11a907d95f836",
+      "public_sha256": "3bca96e07446829e0a91797d3a4d3ae1d760d7d8325604b09ea11a907d95f836",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/training_continuations/20261125_mac-a_full_train_s17_01/source_snapshot/train_full_streamed.py",
+      "source_sha256": "0335b7d644dcd4d90abdbe58ed8c4f333dd4f9645ced7f4de4a1cc59e87d2ccb",
+      "public_sha256": "0335b7d644dcd4d90abdbe58ed8c4f333dd4f9645ced7f4de4a1cc59e87d2ccb",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/training_continuations/20261125_mac-a_full_train_s17_02/configuration.json",
+      "source_sha256": "25e7e8de7cf23c8708ef0088d69a44b281ffff78dbb786268e3f994ff0d5885e",
+      "public_sha256": "25e7e8de7cf23c8708ef0088d69a44b281ffff78dbb786268e3f994ff0d5885e",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/training_continuations/20261125_mac-a_full_train_s17_02/progress.json",
+      "source_sha256": "342d69f11f25aa7cb75059f4b1b681b8b2b1ad1186274d57559bdee3123b0ad6",
+      "public_sha256": "342d69f11f25aa7cb75059f4b1b681b8b2b1ad1186274d57559bdee3123b0ad6",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/training_continuations/20261125_mac-a_full_train_s17_02/source_snapshot/resident_core.py",
+      "source_sha256": "95539234be4a5391b623782b1d18619ed3aa43db380c3e8536da346ab0ce4a4c",
+      "public_sha256": "95539234be4a5391b623782b1d18619ed3aa43db380c3e8536da346ab0ce4a4c",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/training_continuations/20261125_mac-a_full_train_s17_02/source_snapshot/train_full_streamed.py",
+      "source_sha256": "712dd98165b13b5d8d1c3386fe4c851695f1576ab5285745ddcae329df0dd312",
+      "public_sha256": "712dd98165b13b5d8d1c3386fe4c851695f1576ab5285745ddcae329df0dd312",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/validation/20261125_mac-a_resident_validation_01/validation_results.json",
+      "source_sha256": "0acc8cc39166a0977c3ae8e48048240feba7731636043b9b58ae12e1dc85c383",
+      "public_sha256": "0acc8cc39166a0977c3ae8e48048240feba7731636043b9b58ae12e1dc85c383",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/validation/20261125_mac-a_resident_validation_02/validation_results.json",
+      "source_sha256": "210eaab59e45afc0b2f95af60f1a4a6f511d2d596f9fc617355f8abed4777109",
+      "public_sha256": "210eaab59e45afc0b2f95af60f1a4a6f511d2d596f9fc617355f8abed4777109",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/validation/20261125_mac-a_stream_validation_03/validation_results.json",
+      "source_sha256": "b6dd863b9b8a566d4fafa443eb5e7502a62da4d6bfbc8a7bcdcf013af76b0776",
+      "public_sha256": "b6dd863b9b8a566d4fafa443eb5e7502a62da4d6bfbc8a7bcdcf013af76b0776",
+      "path_normalized": false
+    },
+    {
+      "path": "campaign/verify_campaign.py",
+      "source_sha256": "90228bc4850991f891026574a1fced2e2f1e4f8fbe0dc47fea47475db25fe3b0",
+      "public_sha256": "90228bc4850991f891026574a1fced2e2f1e4f8fbe0dc47fea47475db25fe3b0",
+      "path_normalized": false
+    }
+  ],
+  "exclusions": [
+    {
+      "path": "Code.bundle",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "MAC_A_latest_status.json",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "MANIFEST_SHA256.json",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "Report_visual_review.json",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "application_summary_EN.txt",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "controls/20261125_mac-a_pretrained_development_01/baseline.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "controls/20261125_mac-a_retrained_development_s17_01/baseline.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "controls/20261125_mac-a_retrained_development_s18_01/baseline.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "controls/20261125_mac-a_retrained_development_s19_01/baseline.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "coordination/MAC_reply_to_WIN_B.txt",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "coordination/WIN_B_payload_import_verification.json",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "coordination/WIN_B_received_receipt.txt",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-calibration-eval-s17-c17202612.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-calibration-eval-s17-c17202613.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-calibration-eval-s18-c17202612.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-calibration-eval-s18-c17202613.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-calibration-eval-s19-c17202612.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-calibration-eval-s19-c17202613.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-conversion-s17-c17202612.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-conversion-s17-c17202613.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-conversion-s18-c17202612.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-conversion-s18-c17202613.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-conversion-s18.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-conversion-s19-c17202612.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-conversion-s19-c17202613.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-conversion-s19.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-driver.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-final-aggregate.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-final-high-precision-s18.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-final-high-precision-s19.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-final-render.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-final-report.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-final-runtime-s17-v2.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-finalizer-before-integer-v2.json",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-finalizer-state.json",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-finalizer.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-float-s18.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-float-s19.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-full-train-s18-01.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-full-train-s19-01.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-high-precision-audit-s17.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-integer-runtime-oracle-v2.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-integer-runtime-oracle.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-integer-v2-replay-state.json",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-integer-v2-replay.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-integer-v2-unit-checks.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-keras-eval-s18.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-keras-eval-s19.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-matrix-s18.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-matrix-s19.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-noise-s17-n20261126.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-noise-s17-n20261127.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-noise-s18-n20261126.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-noise-s18-n20261127.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-noise-s19-n20261126.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-noise-s19-n20261127.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-paired-bootstrap-s18.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-paired-bootstrap-s19.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-precision-outliers-s17.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-precision-s18.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-precision-s19.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-report-final-edit-20261129.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-runtime-s18.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-runtime-s19.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-score-audit-s18.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-score-audit-s19.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-training-curves-s18.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-training-curves-s19.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-unit-checks.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-v2-bootstrap.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-v2-calibration-17202612.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-v2-calibration-17202613.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-v2-main.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-v2-noise-20261126.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-v2-noise-20261127.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "logs/step5-workflow-state.json",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "models_and_training/20261125_mac-a_full_train_s17_03/checkpoints/checkpoint",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "models_and_training/20261125_mac-a_full_train_s17_03/checkpoints/ckpt-100.data-00000-of-00001",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "models_and_training/20261125_mac-a_full_train_s17_03/checkpoints/ckpt-100.index",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "models_and_training/20261125_mac-a_full_train_s17_03/checkpoints/ckpt-99.data-00000-of-00001",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "models_and_training/20261125_mac-a_full_train_s17_03/checkpoints/ckpt-99.index",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "models_and_training/20261125_mac-a_full_train_s18_01/checkpoints/checkpoint",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "models_and_training/20261125_mac-a_full_train_s18_01/checkpoints/ckpt-100.data-00000-of-00001",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "models_and_training/20261125_mac-a_full_train_s18_01/checkpoints/ckpt-100.index",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "models_and_training/20261125_mac-a_full_train_s18_01/checkpoints/ckpt-99.data-00000-of-00001",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "models_and_training/20261125_mac-a_full_train_s18_01/checkpoints/ckpt-99.index",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "models_and_training/20261125_mac-a_full_train_s19_01/checkpoints/checkpoint",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "models_and_training/20261125_mac-a_full_train_s19_01/checkpoints/ckpt-100.data-00000-of-00001",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "models_and_training/20261125_mac-a_full_train_s19_01/checkpoints/ckpt-100.index",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "models_and_training/20261125_mac-a_full_train_s19_01/checkpoints/ckpt-99.data-00000-of-00001",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "models_and_training/20261125_mac-a_full_train_s19_01/checkpoints/ckpt-99.index",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "packaging/export_final_campaign.py",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "project/scripts/finalize_mac_campaign.py",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "results/20261125_mac-a_calibration_sensitivity_s17_c17202612_02/baseline.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "results/20261125_mac-a_calibration_sensitivity_s17_c17202613_02/baseline.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "results/20261125_mac-a_calibration_sensitivity_s18_c17202612_01/baseline.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "results/20261125_mac-a_calibration_sensitivity_s18_c17202613_01/baseline.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "results/20261125_mac-a_calibration_sensitivity_s19_c17202612_01/baseline.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "results/20261125_mac-a_calibration_sensitivity_s19_c17202613_01/baseline.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "results/20261125_mac-a_paired_noise_s17_02/baseline.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "results/20261125_mac-a_paired_noise_s17_n20261126_02/baseline.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "results/20261125_mac-a_paired_noise_s17_n20261127_02/baseline.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "results/20261125_mac-a_paired_noise_s18_01/baseline.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "results/20261125_mac-a_paired_noise_s18_n20261126_01/baseline.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "results/20261125_mac-a_paired_noise_s18_n20261127_01/baseline.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "results/20261125_mac-a_paired_noise_s19_01/baseline.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "results/20261125_mac-a_paired_noise_s19_n20261126_01/baseline.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "results/20261125_mac-a_paired_noise_s19_n20261127_01/baseline.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "results/20261125_mac-a_retrained_float_gate_s17_01/baseline.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "results/20261125_mac-a_retrained_float_gate_s18_01/baseline.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "results/20261125_mac-a_retrained_float_gate_s19_01/baseline.log",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    },
+    {
+      "path": "你现在需要做什么.txt",
+      "reason": "private coordination, packaging/history, host logs, local-only orchestration, or redundant native checkpoints"
+    }
+  ]
+}

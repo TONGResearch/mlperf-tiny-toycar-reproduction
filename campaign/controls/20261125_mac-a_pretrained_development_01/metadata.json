@@ -1,0 +1,33 @@
+{
+  "run_id": "20261125_mac-a_pretrained_development_01",
+  "scope": "complete_development_pretrained_evaluation",
+  "upstream_commit": "4addd0fa08d216e20637637874e084895f289da4",
+  "source_checkout": "sparse_anomaly_detection_and_evaluation_datasets",
+  "source_common_sha256": "061f809bb231f41549acbbfec6573e056e456c9f8644c309c13026481e768d72",
+  "script_sha256": "6a64fb10b5f0b6da4a1738f337a4dc5969a6271253f319f8f7381dc0f26d988a",
+  "manifest_sha256": "73817e1bfe78de923f08d95f58da44741081f5c93cb693483a784494131aa58a",
+  "model_sha256": "651a62de1b7facd68d1269373992a2d09ffd28e6a816935d4834fcc558bde512",
+  "started_at": "2026-11-25T18:59:56.902480+08:00",
+  "environment": {
+    "tensorflow": "2.16.2",
+    "tf-keras": "2.16.0",
+    "numpy": "1.26.4",
+    "librosa": "0.10.2.post1",
+    "scikit-learn": "1.5.2"
+  },
+  "threads": 1,
+  "device": "Apple M2 CPU",
+  "training_performed": false,
+  "compatibility_migration": true,
+  "original_dependency_environment_recreated": false,
+  "n_planned": 2459,
+  "n_failed": 0,
+  "features_expected_shape": [
+    196,
+    640
+  ],
+  "ended_at": "2026-11-25T19:00:25.619913+08:00",
+  "elapsed_seconds": 28.713291958003538,
+  "status": "completed",
+  "metric_crosscheck": "passed"
+}

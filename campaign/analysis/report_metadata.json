@@ -1,0 +1,10 @@
+{
+  "pdf_path": "tmp/pdfs/ToyCar_Report_EN.pdf",
+  "pages": 6,
+  "generated_at": "2026-11-29T16:54:47.462901+08:00",
+  "text_checks_passed": true,
+  "visual_review_required": false,
+  "visual_review_completed": true,
+  "reviewed_pdf_sha256": "4b6917830f470f9f2ead8db7219cd883602419330fe0316f1fdf6d6f2688d542",
+  "reviewed_pages": 6
+}

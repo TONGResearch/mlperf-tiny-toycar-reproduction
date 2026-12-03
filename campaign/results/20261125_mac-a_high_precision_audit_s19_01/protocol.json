@@ -1,0 +1,21 @@
+{
+  "reference": "original_Keras_architecture_Float64_arithmetic_on_exact_trained_FP32_weights_and_exact_model_inputs",
+  "comparison": "corrected_fp32_tflite_default_XNNPACK_one_thread",
+  "reference_selection": "after_17_training_diagnostics_show_Keras_FP32_batch196_itself_exceeds_output_L2_guard_against_FP64",
+  "not_original_preregistration": true,
+  "old_failed_gates_preserved": true,
+  "task_and_output_numeric_limits": "unchanged_from_training_informed_qualification",
+  "limits": {
+    "max_absolute_recording_score_error": 0.001,
+    "max_relative_recording_score_error": 0.0001,
+    "max_relative_output_l2_error": 1e-05,
+    "max_float64_algebra_error": 1e-08
+  },
+  "n_train": 6300,
+  "n_validation": 700,
+  "n_test": 0,
+  "no_weight_data_or_model_selection": true,
+  "model_sha256": "62d6e57556416de8b758731b8bc62a0621739d39d7b8ef1a5d4b01777298929c",
+  "source_float_run": "20261125_mac-a_retrained_float_gate_s19_01",
+  "script_sha256": "9985ccee501ce8da4e1e9081a5c684d646ea2c8763920c111d4ecba942ca3eec"
+}

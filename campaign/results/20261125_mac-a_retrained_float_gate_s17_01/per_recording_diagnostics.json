@@ -1,0 +1,884 @@
+[
+  {
+    "recording_id": "normal_id_01_00000000.wav",
+    "machine_id": "01",
+    "keras_score": 9.967760252829347,
+    "variants": {
+      "upstream_omits_bias": {
+        "max_abs_error": 4.125173568725586,
+        "mean_abs_error": 0.5797576752412299,
+        "elements_outside_bound": 125395,
+        "strict_pass": false,
+        "recording_score": 10.565614569758662,
+        "recording_score_abs_difference": 0.5978543169293147
+      },
+      "corrected_fp32_fold": {
+        "max_abs_error": 0.0005340576171875,
+        "mean_abs_error": 1.0260500308430317e-05,
+        "elements_outside_bound": 41,
+        "strict_pass": false,
+        "recording_score": 9.967760838326901,
+        "recording_score_abs_difference": 5.854975544394847e-07
+      },
+      "corrected_float64_coefficients_cast_fp32": {
+        "max_abs_error": 0.00061798095703125,
+        "mean_abs_error": 1.0139516635550832e-05,
+        "elements_outside_bound": 45,
+        "strict_pass": false,
+        "recording_score": 9.967760303516728,
+        "recording_score_abs_difference": 5.068738140323603e-08
+      },
+      "upstream_omits_bias_tflite": {
+        "max_abs_error": 4.125156402587891,
+        "mean_abs_error": 0.5797581705985215,
+        "elements_outside_bound": 125395,
+        "strict_pass": false,
+        "recording_score": 10.56561493543856,
+        "recording_score_abs_difference": 0.5978546826092135
+      },
+      "corrected_fp32_fold_tflite": {
+        "max_abs_error": 0.0007801055908203125,
+        "mean_abs_error": 1.2148411205627633e-05,
+        "elements_outside_bound": 198,
+        "strict_pass": false,
+        "recording_score": 9.967760013730397,
+        "recording_score_abs_difference": 2.390989504164054e-07
+      },
+      "corrected_float64_coefficients_cast_fp32_tflite": {
+        "max_abs_error": 0.0006504058837890625,
+        "mean_abs_error": 1.1966781446006986e-05,
+        "elements_outside_bound": 147,
+        "strict_pass": false,
+        "recording_score": 9.967759349409352,
+        "recording_score_abs_difference": 9.034199948132482e-07
+      },
+      "direct_keras_converter_tflite": {
+        "max_abs_error": 0.0011234283447265625,
+        "mean_abs_error": 1.242461249621927e-05,
+        "elements_outside_bound": 286,
+        "strict_pass": false,
+        "recording_score": 9.967760134140812,
+        "recording_score_abs_difference": 1.1868853455609951e-07
+      }
+    }
+  },
+  {
+    "recording_id": "normal_id_01_00000500.wav",
+    "machine_id": "01",
+    "keras_score": 9.873638758829896,
+    "variants": {
+      "upstream_omits_bias": {
+        "max_abs_error": 1.5584526062011719,
+        "mean_abs_error": 0.2389865074712101,
+        "elements_outside_bound": 125367,
+        "strict_pass": false,
+        "recording_score": 10.134158453624401,
+        "recording_score_abs_difference": 0.260519694794505
+      },
+      "corrected_fp32_fold": {
+        "max_abs_error": 0.0002460479736328125,
+        "mean_abs_error": 5.120697980081396e-06,
+        "elements_outside_bound": 0,
+        "strict_pass": true,
+        "recording_score": 9.873639176045213,
+        "recording_score_abs_difference": 4.1721531651717214e-07
+      },
+      "corrected_float64_coefficients_cast_fp32": {
+        "max_abs_error": 0.0001735687255859375,
+        "mean_abs_error": 5.077101511177512e-06,
+        "elements_outside_bound": 0,
+        "strict_pass": true,
+        "recording_score": 9.873638772476315,
+        "recording_score_abs_difference": 1.3646419105839414e-08
+      },
+      "upstream_omits_bias_tflite": {
+        "max_abs_error": 1.5584220886230469,
+        "mean_abs_error": 0.23898616072119508,
+        "elements_outside_bound": 125368,
+        "strict_pass": false,
+        "recording_score": 10.134157946712103,
+        "recording_score_abs_difference": 0.2605191878822062
+      },
+      "corrected_fp32_fold_tflite": {
+        "max_abs_error": 0.000850677490234375,
+        "mean_abs_error": 7.02933567500084e-06,
+        "elements_outside_bound": 145,
+        "strict_pass": false,
+        "recording_score": 9.873638992632056,
+        "recording_score_abs_difference": 2.3380215985469022e-07
+      },
+      "corrected_float64_coefficients_cast_fp32_tflite": {
+        "max_abs_error": 0.0009479522705078125,
+        "mean_abs_error": 7.19830229859419e-06,
+        "elements_outside_bound": 163,
+        "strict_pass": false,
+        "recording_score": 9.873638298565787,
+        "recording_score_abs_difference": 4.6026410949195906e-07
+      },
+      "direct_keras_converter_tflite": {
+        "max_abs_error": 0.000858306884765625,
+        "mean_abs_error": 6.963258813496451e-06,
+        "elements_outside_bound": 144,
+        "strict_pass": false,
+        "recording_score": 9.873638082987657,
+        "recording_score_abs_difference": 6.75842239061808e-07
+      }
+    }
+  },
+  {
+    "recording_id": "normal_id_02_00000000.wav",
+    "machine_id": "02",
+    "keras_score": 9.734502140253197,
+    "variants": {
+      "upstream_omits_bias": {
+        "max_abs_error": 4.938427448272705,
+        "mean_abs_error": 0.3687849855042129,
+        "elements_outside_bound": 125334,
+        "strict_pass": false,
+        "recording_score": 10.05630889682051,
+        "recording_score_abs_difference": 0.32180675656731417
+      },
+      "corrected_fp32_fold": {
+        "max_abs_error": 0.0008401870727539062,
+        "mean_abs_error": 1.1903014894080709e-05,
+        "elements_outside_bound": 235,
+        "strict_pass": false,
+        "recording_score": 9.734506742076587,
+        "recording_score_abs_difference": 4.60182338990478e-06
+      },
+      "corrected_float64_coefficients_cast_fp32": {
+        "max_abs_error": 0.0011606216430664062,
+        "mean_abs_error": 1.1855487982571429e-05,
+        "elements_outside_bound": 198,
+        "strict_pass": false,
+        "recording_score": 9.734505942938434,
+        "recording_score_abs_difference": 3.802685236919956e-06
+      },
+      "upstream_omits_bias_tflite": {
+        "max_abs_error": 4.9379730224609375,
+        "mean_abs_error": 0.36878566631853665,
+        "elements_outside_bound": 125334,
+        "strict_pass": false,
+        "recording_score": 10.056311159493738,
+        "recording_score_abs_difference": 0.3218090192405416
+      },
+      "corrected_fp32_fold_tflite": {
+        "max_abs_error": 0.0009479522705078125,
+        "mean_abs_error": 1.2962993445844218e-05,
+        "elements_outside_bound": 204,
+        "strict_pass": false,
+        "recording_score": 9.734506356788307,
+        "recording_score_abs_difference": 4.2165351104017645e-06
+      },
+      "corrected_float64_coefficients_cast_fp32_tflite": {
+        "max_abs_error": 0.0008258819580078125,
+        "mean_abs_error": 1.2977786269514081e-05,
+        "elements_outside_bound": 218,
+        "strict_pass": false,
+        "recording_score": 9.734506016274665,
+        "recording_score_abs_difference": 3.876021468229851e-06
+      },
+      "direct_keras_converter_tflite": {
+        "max_abs_error": 0.0009403228759765625,
+        "mean_abs_error": 1.3014013292172885e-05,
+        "elements_outside_bound": 219,
+        "strict_pass": false,
+        "recording_score": 9.734506068418096,
+        "recording_score_abs_difference": 3.928164899136277e-06
+      }
+    }
+  },
+  {
+    "recording_id": "normal_id_02_00000500.wav",
+    "machine_id": "02",
+    "keras_score": 10.124758807266101,
+    "variants": {
+      "upstream_omits_bias": {
+        "max_abs_error": 3.8994884490966797,
+        "mean_abs_error": 0.4671611734371922,
+        "elements_outside_bound": 125362,
+        "strict_pass": false,
+        "recording_score": 10.575750671499769,
+        "recording_score_abs_difference": 0.4509918642336679
+      },
+      "corrected_fp32_fold": {
+        "max_abs_error": 0.0007762908935546875,
+        "mean_abs_error": 9.110031948824014e-06,
+        "elements_outside_bound": 105,
+        "strict_pass": false,
+        "recording_score": 10.124761078439237,
+        "recording_score_abs_difference": 2.2711731357816234e-06
+      },
+      "corrected_float64_coefficients_cast_fp32": {
+        "max_abs_error": 0.0006875991821289062,
+        "mean_abs_error": 8.950134316383271e-06,
+        "elements_outside_bound": 96,
+        "strict_pass": false,
+        "recording_score": 10.124761577759557,
+        "recording_score_abs_difference": 2.7704934559835692e-06
+      },
+      "upstream_omits_bias_tflite": {
+        "max_abs_error": 3.899526596069336,
+        "mean_abs_error": 0.46715993301411946,
+        "elements_outside_bound": 125364,
+        "strict_pass": false,
+        "recording_score": 10.575751987705695,
+        "recording_score_abs_difference": 0.45099318043959435
+      },
+      "corrected_fp32_fold_tflite": {
+        "max_abs_error": 0.0011997222900390625,
+        "mean_abs_error": 1.0109864524565637e-05,
+        "elements_outside_bound": 116,
+        "strict_pass": false,
+        "recording_score": 10.124760586022383,
+        "recording_score_abs_difference": 1.7787562818227798e-06
+      },
+      "corrected_float64_coefficients_cast_fp32_tflite": {
+        "max_abs_error": 0.0010576248168945312,
+        "mean_abs_error": 9.614855766163341e-06,
+        "elements_outside_bound": 112,
+        "strict_pass": false,
+        "recording_score": 10.124760955030956,
+        "recording_score_abs_difference": 2.1477648548540174e-06
+      },
+      "direct_keras_converter_tflite": {
+        "max_abs_error": 0.000957489013671875,
+        "mean_abs_error": 9.345039262018185e-06,
+        "elements_outside_bound": 88,
+        "strict_pass": false,
+        "recording_score": 10.124760733833089,
+        "recording_score_abs_difference": 1.92656698771998e-06
+      }
+    }
+  },
+  {
+    "recording_id": "normal_id_03_00000000.wav",
+    "machine_id": "03",
+    "keras_score": 10.585453372512584,
+    "variants": {
+      "upstream_omits_bias": {
+        "max_abs_error": 3.8851375579833984,
+        "mean_abs_error": 0.4048797299743307,
+        "elements_outside_bound": 125363,
+        "strict_pass": false,
+        "recording_score": 10.867463078162478,
+        "recording_score_abs_difference": 0.28200970564989447
+      },
+      "corrected_fp32_fold": {
+        "max_abs_error": 0.00089263916015625,
+        "mean_abs_error": 9.063737733023507e-06,
+        "elements_outside_bound": 61,
+        "strict_pass": false,
+        "recording_score": 10.585453348680208,
+        "recording_score_abs_difference": 2.38323760726189e-08
+      },
+      "corrected_float64_coefficients_cast_fp32": {
+        "max_abs_error": 0.0010137557983398438,
+        "mean_abs_error": 9.76571547133582e-06,
+        "elements_outside_bound": 118,
+        "strict_pass": false,
+        "recording_score": 10.58545302825561,
+        "recording_score_abs_difference": 3.4425697315043635e-07
+      },
+      "upstream_omits_bias_tflite": {
+        "max_abs_error": 3.8893661499023438,
+        "mean_abs_error": 0.40488103467552944,
+        "elements_outside_bound": 125365,
+        "strict_pass": false,
+        "recording_score": 10.867470251700041,
+        "recording_score_abs_difference": 0.28201687918745755
+      },
+      "corrected_fp32_fold_tflite": {
+        "max_abs_error": 0.0053958892822265625,
+        "mean_abs_error": 1.2699689488021695e-05,
+        "elements_outside_bound": 299,
+        "strict_pass": false,
+        "recording_score": 10.585458049775273,
+        "recording_score_abs_difference": 4.6772626891566915e-06
+      },
+      "corrected_float64_coefficients_cast_fp32_tflite": {
+        "max_abs_error": 0.004834175109863281,
+        "mean_abs_error": 1.2920739851435836e-05,
+        "elements_outside_bound": 318,
+        "strict_pass": false,
+        "recording_score": 10.585456745530522,
+        "recording_score_abs_difference": 3.373017937846612e-06
+      },
+      "direct_keras_converter_tflite": {
+        "max_abs_error": 0.00504302978515625,
+        "mean_abs_error": 1.3172793753293096e-05,
+        "elements_outside_bound": 361,
+        "strict_pass": false,
+        "recording_score": 10.585457306956961,
+        "recording_score_abs_difference": 3.934444377406976e-06
+      }
+    }
+  },
+  {
+    "recording_id": "normal_id_03_00000500.wav",
+    "machine_id": "03",
+    "keras_score": 9.6550804866281,
+    "variants": {
+      "upstream_omits_bias": {
+        "max_abs_error": 4.492055892944336,
+        "mean_abs_error": 0.36137673143761906,
+        "elements_outside_bound": 125328,
+        "strict_pass": false,
+        "recording_score": 9.957113377890987,
+        "recording_score_abs_difference": 0.302032891262888
+      },
+      "corrected_fp32_fold": {
+        "max_abs_error": 0.0009365081787109375,
+        "mean_abs_error": 9.961139258681511e-06,
+        "elements_outside_bound": 102,
+        "strict_pass": false,
+        "recording_score": 9.655078834799836,
+        "recording_score_abs_difference": 1.6518282635047399e-06
+      },
+      "corrected_float64_coefficients_cast_fp32": {
+        "max_abs_error": 0.0008106231689453125,
+        "mean_abs_error": 9.594370530234004e-06,
+        "elements_outside_bound": 83,
+        "strict_pass": false,
+        "recording_score": 9.655078985073937,
+        "recording_score_abs_difference": 1.5015541627860785e-06
+      },
+      "upstream_omits_bias_tflite": {
+        "max_abs_error": 4.492036819458008,
+        "mean_abs_error": 0.36137610090550804,
+        "elements_outside_bound": 125326,
+        "strict_pass": false,
+        "recording_score": 9.957110474282764,
+        "recording_score_abs_difference": 0.3020299876546648
+      },
+      "corrected_fp32_fold_tflite": {
+        "max_abs_error": 0.0009174346923828125,
+        "mean_abs_error": 1.0751966299128015e-05,
+        "elements_outside_bound": 70,
+        "strict_pass": false,
+        "recording_score": 9.655079172331146,
+        "recording_score_abs_difference": 1.3142969539359228e-06
+      },
+      "corrected_float64_coefficients_cast_fp32_tflite": {
+        "max_abs_error": 0.0006275177001953125,
+        "mean_abs_error": 1.0692150206115021e-05,
+        "elements_outside_bound": 62,
+        "strict_pass": false,
+        "recording_score": 9.655079106004676,
+        "recording_score_abs_difference": 1.3806234235858028e-06
+      },
+      "direct_keras_converter_tflite": {
+        "max_abs_error": 0.0006775856018066406,
+        "mean_abs_error": 1.0748686119248825e-05,
+        "elements_outside_bound": 65,
+        "strict_pass": false,
+        "recording_score": 9.655079312703585,
+        "recording_score_abs_difference": 1.173924514930036e-06
+      }
+    }
+  },
+  {
+    "recording_id": "normal_id_04_00000000.wav",
+    "machine_id": "04",
+    "keras_score": 9.589541542539004,
+    "variants": {
+      "upstream_omits_bias": {
+        "max_abs_error": 5.902248382568359,
+        "mean_abs_error": 0.44345827142218586,
+        "elements_outside_bound": 125360,
+        "strict_pass": false,
+        "recording_score": 10.115761596532812,
+        "recording_score_abs_difference": 0.5262200539938071
+      },
+      "corrected_fp32_fold": {
+        "max_abs_error": 0.00165557861328125,
+        "mean_abs_error": 1.1013216833222885e-05,
+        "elements_outside_bound": 244,
+        "strict_pass": false,
+        "recording_score": 9.589541431038468,
+        "recording_score_abs_difference": 1.1150053680353267e-07
+      },
+      "corrected_float64_coefficients_cast_fp32": {
+        "max_abs_error": 0.0013866424560546875,
+        "mean_abs_error": 1.0898252664019867e-05,
+        "elements_outside_bound": 232,
+        "strict_pass": false,
+        "recording_score": 9.589541224274104,
+        "recording_score_abs_difference": 3.182649006561178e-07
+      },
+      "upstream_omits_bias_tflite": {
+        "max_abs_error": 5.9011993408203125,
+        "mean_abs_error": 0.4434578316918175,
+        "elements_outside_bound": 125360,
+        "strict_pass": false,
+        "recording_score": 10.11575946070557,
+        "recording_score_abs_difference": 0.5262179181665658
+      },
+      "corrected_fp32_fold_tflite": {
+        "max_abs_error": 0.0020341873168945312,
+        "mean_abs_error": 1.1694588584407252e-05,
+        "elements_outside_bound": 219,
+        "strict_pass": false,
+        "recording_score": 9.589540267985463,
+        "recording_score_abs_difference": 1.2745535418190457e-06
+      },
+      "corrected_float64_coefficients_cast_fp32_tflite": {
+        "max_abs_error": 0.002346038818359375,
+        "mean_abs_error": 1.212483965696729e-05,
+        "elements_outside_bound": 216,
+        "strict_pass": false,
+        "recording_score": 9.589539707979743,
+        "recording_score_abs_difference": 1.8345592618373985e-06
+      },
+      "direct_keras_converter_tflite": {
+        "max_abs_error": 0.0017042160034179688,
+        "mean_abs_error": 1.1562580261759612e-05,
+        "elements_outside_bound": 202,
+        "strict_pass": false,
+        "recording_score": 9.58954050991916,
+        "recording_score_abs_difference": 1.0326198438548317e-06
+      }
+    }
+  },
+  {
+    "recording_id": "normal_id_04_00000500.wav",
+    "machine_id": "04",
+    "keras_score": 10.026509634747267,
+    "variants": {
+      "upstream_omits_bias": {
+        "max_abs_error": 4.044109344482422,
+        "mean_abs_error": 0.44258865113892804,
+        "elements_outside_bound": 125386,
+        "strict_pass": false,
+        "recording_score": 10.487309164613222,
+        "recording_score_abs_difference": 0.4607995298659553
+      },
+      "corrected_fp32_fold": {
+        "max_abs_error": 0.0010013580322265625,
+        "mean_abs_error": 1.1391016863742653e-05,
+        "elements_outside_bound": 332,
+        "strict_pass": false,
+        "recording_score": 10.02650886287744,
+        "recording_score_abs_difference": 7.718698267211721e-07
+      },
+      "corrected_float64_coefficients_cast_fp32": {
+        "max_abs_error": 0.001247406005859375,
+        "mean_abs_error": 1.1735997039216513e-05,
+        "elements_outside_bound": 432,
+        "strict_pass": false,
+        "recording_score": 10.026509595672122,
+        "recording_score_abs_difference": 3.907514489753794e-08
+      },
+      "upstream_omits_bias_tflite": {
+        "max_abs_error": 4.044088363647461,
+        "mean_abs_error": 0.4425889492167958,
+        "elements_outside_bound": 125386,
+        "strict_pass": false,
+        "recording_score": 10.487309929373025,
+        "recording_score_abs_difference": 0.46080029462575745
+      },
+      "corrected_fp32_fold_tflite": {
+        "max_abs_error": 0.001888275146484375,
+        "mean_abs_error": 1.3395641189144583e-05,
+        "elements_outside_bound": 422,
+        "strict_pass": false,
+        "recording_score": 10.026510454564344,
+        "recording_score_abs_difference": 8.198170764472934e-07
+      },
+      "corrected_float64_coefficients_cast_fp32_tflite": {
+        "max_abs_error": 0.001956939697265625,
+        "mean_abs_error": 1.3573567516037396e-05,
+        "elements_outside_bound": 442,
+        "strict_pass": false,
+        "recording_score": 10.026510463753393,
+        "recording_score_abs_difference": 8.290061259685899e-07
+      },
+      "direct_keras_converter_tflite": {
+        "max_abs_error": 0.00206756591796875,
+        "mean_abs_error": 1.3631354181133971e-05,
+        "elements_outside_bound": 465,
+        "strict_pass": false,
+        "recording_score": 10.026509854234103,
+        "recording_score_abs_difference": 2.1948683581740625e-07
+      }
+    }
+  },
+  {
+    "recording_id": "normal_id_05_00000000.wav",
+    "machine_id": "05",
+    "keras_score": 10.509282779296994,
+    "variants": {
+      "upstream_omits_bias": {
+        "max_abs_error": 5.069953918457031,
+        "mean_abs_error": 0.3297866193818051,
+        "elements_outside_bound": 125324,
+        "strict_pass": false,
+        "recording_score": 10.667435278069178,
+        "recording_score_abs_difference": 0.15815249877218385
+      },
+      "corrected_fp32_fold": {
+        "max_abs_error": 0.000457763671875,
+        "mean_abs_error": 6.659860201227497e-06,
+        "elements_outside_bound": 30,
+        "strict_pass": false,
+        "recording_score": 10.509282782774234,
+        "recording_score_abs_difference": 3.477239829408063e-09
+      },
+      "corrected_float64_coefficients_cast_fp32": {
+        "max_abs_error": 0.00040531158447265625,
+        "mean_abs_error": 6.5111765716395965e-06,
+        "elements_outside_bound": 28,
+        "strict_pass": false,
+        "recording_score": 10.509282944952474,
+        "recording_score_abs_difference": 1.656554804441157e-07
+      },
+      "upstream_omits_bias_tflite": {
+        "max_abs_error": 5.069957733154297,
+        "mean_abs_error": 0.32978701470608346,
+        "elements_outside_bound": 125325,
+        "strict_pass": false,
+        "recording_score": 10.667436840358889,
+        "recording_score_abs_difference": 0.15815406106189478
+      },
+      "corrected_fp32_fold_tflite": {
+        "max_abs_error": 0.0001506805419921875,
+        "mean_abs_error": 7.3671279319476485e-06,
+        "elements_outside_bound": 1,
+        "strict_pass": false,
+        "recording_score": 10.509282532689324,
+        "recording_score_abs_difference": 2.4660766939632595e-07
+      },
+      "corrected_float64_coefficients_cast_fp32_tflite": {
+        "max_abs_error": 0.00027370452880859375,
+        "mean_abs_error": 7.440705919681041e-06,
+        "elements_outside_bound": 17,
+        "strict_pass": false,
+        "recording_score": 10.509282911721412,
+        "recording_score_abs_difference": 1.3242441809779848e-07
+      },
+      "direct_keras_converter_tflite": {
+        "max_abs_error": 6.866455078125e-05,
+        "mean_abs_error": 7.206675307278768e-06,
+        "elements_outside_bound": 0,
+        "strict_pass": true,
+        "recording_score": 10.509283018176877,
+        "recording_score_abs_difference": 2.388798829855432e-07
+      }
+    }
+  },
+  {
+    "recording_id": "normal_id_05_00000500.wav",
+    "machine_id": "05",
+    "keras_score": 9.72869875011904,
+    "variants": {
+      "upstream_omits_bias": {
+        "max_abs_error": 4.408906936645508,
+        "mean_abs_error": 0.3557435290535291,
+        "elements_outside_bound": 125382,
+        "strict_pass": false,
+        "recording_score": 9.927637393235566,
+        "recording_score_abs_difference": 0.19893864311652543
+      },
+      "corrected_fp32_fold": {
+        "max_abs_error": 0.0017347335815429688,
+        "mean_abs_error": 1.158893683911016e-05,
+        "elements_outside_bound": 291,
+        "strict_pass": false,
+        "recording_score": 9.728697163163773,
+        "recording_score_abs_difference": 1.5869552676406329e-06
+      },
+      "corrected_float64_coefficients_cast_fp32": {
+        "max_abs_error": 0.001739501953125,
+        "mean_abs_error": 1.1693215937881103e-05,
+        "elements_outside_bound": 314,
+        "strict_pass": false,
+        "recording_score": 9.728697080474559,
+        "recording_score_abs_difference": 1.6696444813391054e-06
+      },
+      "upstream_omits_bias_tflite": {
+        "max_abs_error": 4.408897399902344,
+        "mean_abs_error": 0.3557405785817982,
+        "elements_outside_bound": 125385,
+        "strict_pass": false,
+        "recording_score": 9.927634389028903,
+        "recording_score_abs_difference": 0.19893563890986243
+      },
+      "corrected_fp32_fold_tflite": {
+        "max_abs_error": 0.0009546279907226562,
+        "mean_abs_error": 1.1511262145715443e-05,
+        "elements_outside_bound": 246,
+        "strict_pass": false,
+        "recording_score": 9.728697817282786,
+        "recording_score_abs_difference": 9.328362544636093e-07
+      },
+      "corrected_float64_coefficients_cast_fp32_tflite": {
+        "max_abs_error": 0.0011663436889648438,
+        "mean_abs_error": 1.1406673224790174e-05,
+        "elements_outside_bound": 258,
+        "strict_pass": false,
+        "recording_score": 9.728698099657851,
+        "recording_score_abs_difference": 6.504611889113221e-07
+      },
+      "direct_keras_converter_tflite": {
+        "max_abs_error": 0.00103759765625,
+        "mean_abs_error": 1.1604145209053152e-05,
+        "elements_outside_bound": 262,
+        "strict_pass": false,
+        "recording_score": 9.728698055816265,
+        "recording_score_abs_difference": 6.943027752726039e-07
+      }
+    }
+  },
+  {
+    "recording_id": "normal_id_06_00000000.wav",
+    "machine_id": "06",
+    "keras_score": 9.898942986853333,
+    "variants": {
+      "upstream_omits_bias": {
+        "max_abs_error": 6.130153656005859,
+        "mean_abs_error": 0.4200056736490556,
+        "elements_outside_bound": 125361,
+        "strict_pass": false,
+        "recording_score": 10.384151227202075,
+        "recording_score_abs_difference": 0.4852082403487419
+      },
+      "corrected_fp32_fold": {
+        "max_abs_error": 0.000904083251953125,
+        "mean_abs_error": 9.111725554174307e-06,
+        "elements_outside_bound": 66,
+        "strict_pass": false,
+        "recording_score": 9.89894144246599,
+        "recording_score_abs_difference": 1.5443873433440558e-06
+      },
+      "corrected_float64_coefficients_cast_fp32": {
+        "max_abs_error": 0.00083160400390625,
+        "mean_abs_error": 8.856858678010045e-06,
+        "elements_outside_bound": 54,
+        "strict_pass": false,
+        "recording_score": 9.898941152134551,
+        "recording_score_abs_difference": 1.8347187822342903e-06
+      },
+      "upstream_omits_bias_tflite": {
+        "max_abs_error": 6.130100250244141,
+        "mean_abs_error": 0.4200058514575417,
+        "elements_outside_bound": 125362,
+        "strict_pass": false,
+        "recording_score": 10.384153921461666,
+        "recording_score_abs_difference": 0.4852109346083324
+      },
+      "corrected_fp32_fold_tflite": {
+        "max_abs_error": 0.000522613525390625,
+        "mean_abs_error": 1.0234204938217084e-05,
+        "elements_outside_bound": 36,
+        "strict_pass": false,
+        "recording_score": 9.898942864465507,
+        "recording_score_abs_difference": 1.2238782609585996e-07
+      },
+      "corrected_float64_coefficients_cast_fp32_tflite": {
+        "max_abs_error": 0.00061798095703125,
+        "mean_abs_error": 1.0141772123015657e-05,
+        "elements_outside_bound": 40,
+        "strict_pass": false,
+        "recording_score": 9.898942461193194,
+        "recording_score_abs_difference": 5.256601394165727e-07
+      },
+      "direct_keras_converter_tflite": {
+        "max_abs_error": 0.000423431396484375,
+        "mean_abs_error": 9.786744354938975e-06,
+        "elements_outside_bound": 38,
+        "strict_pass": false,
+        "recording_score": 9.898943167299052,
+        "recording_score_abs_difference": 1.8044571881148386e-07
+      }
+    }
+  },
+  {
+    "recording_id": "normal_id_06_00000500.wav",
+    "machine_id": "06",
+    "keras_score": 10.047800025365596,
+    "variants": {
+      "upstream_omits_bias": {
+        "max_abs_error": 6.1414642333984375,
+        "mean_abs_error": 0.32890362024287356,
+        "elements_outside_bound": 125312,
+        "strict_pass": false,
+        "recording_score": 10.323383118094586,
+        "recording_score_abs_difference": 0.27558309272898995
+      },
+      "corrected_fp32_fold": {
+        "max_abs_error": 0.0026645660400390625,
+        "mean_abs_error": 1.77921233573995e-05,
+        "elements_outside_bound": 1245,
+        "strict_pass": false,
+        "recording_score": 10.047800414716145,
+        "recording_score_abs_difference": 3.893505482466253e-07
+      },
+      "corrected_float64_coefficients_cast_fp32": {
+        "max_abs_error": 0.0026836395263671875,
+        "mean_abs_error": 1.8055874385695182e-05,
+        "elements_outside_bound": 1308,
+        "strict_pass": false,
+        "recording_score": 10.047799700076007,
+        "recording_score_abs_difference": 3.2528958904265437e-07
+      },
+      "upstream_omits_bias_tflite": {
+        "max_abs_error": 6.141475677490234,
+        "mean_abs_error": 0.32889490255834153,
+        "elements_outside_bound": 125311,
+        "strict_pass": false,
+        "recording_score": 10.323359563918267,
+        "recording_score_abs_difference": 0.27555953855267035
+      },
+      "corrected_fp32_fold_tflite": {
+        "max_abs_error": 0.0020990371704101562,
+        "mean_abs_error": 1.2845156906761838e-05,
+        "elements_outside_bound": 514,
+        "strict_pass": false,
+        "recording_score": 10.047796707576207,
+        "recording_score_abs_difference": 3.317789389001291e-06
+      },
+      "corrected_float64_coefficients_cast_fp32_tflite": {
+        "max_abs_error": 0.0021848678588867188,
+        "mean_abs_error": 1.2754445731620855e-05,
+        "elements_outside_bound": 471,
+        "strict_pass": false,
+        "recording_score": 10.047796026781116,
+        "recording_score_abs_difference": 3.9985844804135695e-06
+      },
+      "direct_keras_converter_tflite": {
+        "max_abs_error": 0.0023174285888671875,
+        "mean_abs_error": 1.265563009002683e-05,
+        "elements_outside_bound": 494,
+        "strict_pass": false,
+        "recording_score": 10.047797232318596,
+        "recording_score_abs_difference": 2.7930470007930808e-06
+      }
+    }
+  },
+  {
+    "recording_id": "normal_id_07_00000000.wav",
+    "machine_id": "07",
+    "keras_score": 10.324065624677127,
+    "variants": {
+      "upstream_omits_bias": {
+        "max_abs_error": 5.146579742431641,
+        "mean_abs_error": 0.5822085653417458,
+        "elements_outside_bound": 125386,
+        "strict_pass": false,
+        "recording_score": 11.019682820918916,
+        "recording_score_abs_difference": 0.6956171962417894
+      },
+      "corrected_fp32_fold": {
+        "max_abs_error": 0.0006866455078125,
+        "mean_abs_error": 8.216327411474242e-06,
+        "elements_outside_bound": 42,
+        "strict_pass": false,
+        "recording_score": 10.324066548815281,
+        "recording_score_abs_difference": 9.241381544455862e-07
+      },
+      "corrected_float64_coefficients_cast_fp32": {
+        "max_abs_error": 0.0007724761962890625,
+        "mean_abs_error": 7.921917695428567e-06,
+        "elements_outside_bound": 58,
+        "strict_pass": false,
+        "recording_score": 10.32406644065145,
+        "recording_score_abs_difference": 8.159743227764693e-07
+      },
+      "upstream_omits_bias_tflite": {
+        "max_abs_error": 5.146572113037109,
+        "mean_abs_error": 0.5822083445678391,
+        "elements_outside_bound": 125385,
+        "strict_pass": false,
+        "recording_score": 11.019681288127543,
+        "recording_score_abs_difference": 0.6956156634504165
+      },
+      "corrected_fp32_fold_tflite": {
+        "max_abs_error": 0.000843048095703125,
+        "mean_abs_error": 9.718503564244554e-06,
+        "elements_outside_bound": 140,
+        "strict_pass": false,
+        "recording_score": 10.324065231883704,
+        "recording_score_abs_difference": 3.927934226766183e-07
+      },
+      "corrected_float64_coefficients_cast_fp32_tflite": {
+        "max_abs_error": 0.0009765625,
+        "mean_abs_error": 9.504482785610444e-06,
+        "elements_outside_bound": 121,
+        "strict_pass": false,
+        "recording_score": 10.32406548594171,
+        "recording_score_abs_difference": 1.3873541782061238e-07
+      },
+      "direct_keras_converter_tflite": {
+        "max_abs_error": 0.0008602142333984375,
+        "mean_abs_error": 9.228358471680584e-06,
+        "elements_outside_bound": 121,
+        "strict_pass": false,
+        "recording_score": 10.324065561901689,
+        "recording_score_abs_difference": 6.277543818100639e-08
+      }
+    }
+  },
+  {
+    "recording_id": "normal_id_07_00000150.wav",
+    "machine_id": "07",
+    "keras_score": 10.07048810583401,
+    "variants": {
+      "upstream_omits_bias": {
+        "max_abs_error": 5.331317901611328,
+        "mean_abs_error": 0.46609794221007994,
+        "elements_outside_bound": 125356,
+        "strict_pass": false,
+        "recording_score": 10.52502831616395,
+        "recording_score_abs_difference": 0.45454021032994163
+      },
+      "corrected_fp32_fold": {
+        "max_abs_error": 0.0005788803100585938,
+        "mean_abs_error": 7.5057986114003064e-06,
+        "elements_outside_bound": 59,
+        "strict_pass": false,
+        "recording_score": 10.07048856715063,
+        "recording_score_abs_difference": 4.6131662045922894e-07
+      },
+      "corrected_float64_coefficients_cast_fp32": {
+        "max_abs_error": 0.00047779083251953125,
+        "mean_abs_error": 7.587306175323925e-06,
+        "elements_outside_bound": 55,
+        "strict_pass": false,
+        "recording_score": 10.070488527495806,
+        "recording_score_abs_difference": 4.216617970342895e-07
+      },
+      "upstream_omits_bias_tflite": {
+        "max_abs_error": 5.331348419189453,
+        "mean_abs_error": 0.4660985182252818,
+        "elements_outside_bound": 125356,
+        "strict_pass": false,
+        "recording_score": 10.525030777279547,
+        "recording_score_abs_difference": 0.4545426714455374
+      },
+      "corrected_fp32_fold_tflite": {
+        "max_abs_error": 0.0009307861328125,
+        "mean_abs_error": 9.174055995405367e-06,
+        "elements_outside_bound": 68,
+        "strict_pass": false,
+        "recording_score": 10.070490024524235,
+        "recording_score_abs_difference": 1.918690225366504e-06
+      },
+      "corrected_float64_coefficients_cast_fp32_tflite": {
+        "max_abs_error": 0.0007476806640625,
+        "mean_abs_error": 8.781774730388342e-06,
+        "elements_outside_bound": 27,
+        "strict_pass": false,
+        "recording_score": 10.070489600703526,
+        "recording_score_abs_difference": 1.4948695170602377e-06
+      },
+      "direct_keras_converter_tflite": {
+        "max_abs_error": 0.000579833984375,
+        "mean_abs_error": 8.341596816424091e-06,
+        "elements_outside_bound": 28,
+        "strict_pass": false,
+        "recording_score": 10.070488945132894,
+        "recording_score_abs_difference": 8.392988846139815e-07
+      }
+    }
+  }
+]

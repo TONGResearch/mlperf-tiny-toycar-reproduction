@@ -1,0 +1,58 @@
+{
+  "status": "completed",
+  "n_training_probes": 14,
+  "conversion_errors": {},
+  "variants": {
+    "upstream_omits_bias": {
+      "strict_pass": false,
+      "max_abs_error": 4.3216094970703125,
+      "elements_outside_bound": 1753220,
+      "max_recording_score_abs_difference": 0.16997958226856014
+    },
+    "corrected_fp32_fold": {
+      "strict_pass": false,
+      "max_abs_error": 0.002719879150390625,
+      "elements_outside_bound": 4609,
+      "max_recording_score_abs_difference": 7.65098279309484e-06
+    },
+    "corrected_float64_coefficients_cast_fp32": {
+      "strict_pass": false,
+      "max_abs_error": 0.00283050537109375,
+      "elements_outside_bound": 5094,
+      "max_recording_score_abs_difference": 8.893699959600099e-06
+    },
+    "upstream_omits_bias_tflite": {
+      "strict_pass": false,
+      "max_abs_error": 4.321642875671387,
+      "elements_outside_bound": 1753210,
+      "max_recording_score_abs_difference": 0.16998013544012558
+    },
+    "corrected_fp32_fold_tflite": {
+      "strict_pass": false,
+      "max_abs_error": 0.003278017044067383,
+      "elements_outside_bound": 4120,
+      "max_recording_score_abs_difference": 6.479983159835001e-06
+    },
+    "corrected_float64_coefficients_cast_fp32_tflite": {
+      "strict_pass": false,
+      "max_abs_error": 0.0035386085510253906,
+      "elements_outside_bound": 4061,
+      "max_recording_score_abs_difference": 5.593856188923496e-06
+    },
+    "direct_keras_converter_tflite": {
+      "strict_pass": false,
+      "max_abs_error": 0.003419637680053711,
+      "elements_outside_bound": 4017,
+      "max_recording_score_abs_difference": 5.2829902781326155e-06
+    }
+  },
+  "tflite_sha256": {
+    "upstream_omits_bias": "9827764d3b790041cc27d6e587b9a30c4f3b987e9cc8dec3a0cc76b5d9d0dd6b",
+    "corrected_fp32_fold": "b38a5899379c460fbe9c184539fb08e57558cf51d0353a13a1c3e4055982d648",
+    "corrected_float64_coefficients_cast_fp32": "31f705711ce345d59c4ca57169ca3bd9412e510a2a018704193dd33362a7142f",
+    "direct_keras_converter": "d5f34570e92927a47df0ef94dd3e59a2d5bbefd662606a9abb3d0830c9adc0d0"
+  },
+  "strict_corrected_fp32_gate_passed": false,
+  "historical_pretrained_strict_failure_preserved": true,
+  "original_model_unchanged": true
+}

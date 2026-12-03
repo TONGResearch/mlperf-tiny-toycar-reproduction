@@ -1,0 +1,179 @@
+{
+  "golden_half_cases": {
+    "input": [
+      [
+        -0.75,
+        -0.25,
+        0.25,
+        0.75
+      ]
+    ],
+    "native_quantize": [
+      [
+        -5,
+        -4,
+        -2,
+        -1
+      ]
+    ],
+    "current_external": [
+      [
+        -5,
+        -3,
+        -3,
+        -1
+      ]
+    ]
+  },
+  "training_probe_count": 14,
+  "elements": 1756160,
+  "total_mismatches": {
+    "current_external": 10,
+    "float32_divide_half_away": 5,
+    "float32_multiply_inverse_half_away": 5,
+    "float64_divide_half_away": 10,
+    "float64_multiply_inverse_half_away": 10
+  },
+  "per_recording": [
+    {
+      "recording_id": "normal_id_01_00000000.wav",
+      "mismatches": {
+        "current_external": 0,
+        "float32_divide_half_away": 0,
+        "float32_multiply_inverse_half_away": 0,
+        "float64_divide_half_away": 0,
+        "float64_multiply_inverse_half_away": 0
+      }
+    },
+    {
+      "recording_id": "normal_id_01_00000500.wav",
+      "mismatches": {
+        "current_external": 0,
+        "float32_divide_half_away": 0,
+        "float32_multiply_inverse_half_away": 0,
+        "float64_divide_half_away": 0,
+        "float64_multiply_inverse_half_away": 0
+      }
+    },
+    {
+      "recording_id": "normal_id_02_00000000.wav",
+      "mismatches": {
+        "current_external": 0,
+        "float32_divide_half_away": 0,
+        "float32_multiply_inverse_half_away": 0,
+        "float64_divide_half_away": 0,
+        "float64_multiply_inverse_half_away": 0
+      }
+    },
+    {
+      "recording_id": "normal_id_02_00000500.wav",
+      "mismatches": {
+        "current_external": 0,
+        "float32_divide_half_away": 0,
+        "float32_multiply_inverse_half_away": 0,
+        "float64_divide_half_away": 0,
+        "float64_multiply_inverse_half_away": 0
+      }
+    },
+    {
+      "recording_id": "normal_id_03_00000000.wav",
+      "mismatches": {
+        "current_external": 0,
+        "float32_divide_half_away": 0,
+        "float32_multiply_inverse_half_away": 0,
+        "float64_divide_half_away": 0,
+        "float64_multiply_inverse_half_away": 0
+      }
+    },
+    {
+      "recording_id": "normal_id_03_00000500.wav",
+      "mismatches": {
+        "current_external": 0,
+        "float32_divide_half_away": 0,
+        "float32_multiply_inverse_half_away": 0,
+        "float64_divide_half_away": 0,
+        "float64_multiply_inverse_half_away": 0
+      }
+    },
+    {
+      "recording_id": "normal_id_04_00000000.wav",
+      "mismatches": {
+        "current_external": 0,
+        "float32_divide_half_away": 0,
+        "float32_multiply_inverse_half_away": 0,
+        "float64_divide_half_away": 0,
+        "float64_multiply_inverse_half_away": 0
+      }
+    },
+    {
+      "recording_id": "normal_id_04_00000500.wav",
+      "mismatches": {
+        "current_external": 0,
+        "float32_divide_half_away": 0,
+        "float32_multiply_inverse_half_away": 0,
+        "float64_divide_half_away": 0,
+        "float64_multiply_inverse_half_away": 0
+      }
+    },
+    {
+      "recording_id": "normal_id_05_00000000.wav",
+      "mismatches": {
+        "current_external": 5,
+        "float32_divide_half_away": 5,
+        "float32_multiply_inverse_half_away": 5,
+        "float64_divide_half_away": 5,
+        "float64_multiply_inverse_half_away": 5
+      }
+    },
+    {
+      "recording_id": "normal_id_05_00000500.wav",
+      "mismatches": {
+        "current_external": 5,
+        "float32_divide_half_away": 0,
+        "float32_multiply_inverse_half_away": 0,
+        "float64_divide_half_away": 5,
+        "float64_multiply_inverse_half_away": 5
+      }
+    },
+    {
+      "recording_id": "normal_id_06_00000000.wav",
+      "mismatches": {
+        "current_external": 0,
+        "float32_divide_half_away": 0,
+        "float32_multiply_inverse_half_away": 0,
+        "float64_divide_half_away": 0,
+        "float64_multiply_inverse_half_away": 0
+      }
+    },
+    {
+      "recording_id": "normal_id_06_00000500.wav",
+      "mismatches": {
+        "current_external": 0,
+        "float32_divide_half_away": 0,
+        "float32_multiply_inverse_half_away": 0,
+        "float64_divide_half_away": 0,
+        "float64_multiply_inverse_half_away": 0
+      }
+    },
+    {
+      "recording_id": "normal_id_07_00000000.wav",
+      "mismatches": {
+        "current_external": 0,
+        "float32_divide_half_away": 0,
+        "float32_multiply_inverse_half_away": 0,
+        "float64_divide_half_away": 0,
+        "float64_multiply_inverse_half_away": 0
+      }
+    },
+    {
+      "recording_id": "normal_id_07_00000150.wav",
+      "mismatches": {
+        "current_external": 0,
+        "float32_divide_half_away": 0,
+        "float32_multiply_inverse_half_away": 0,
+        "float64_divide_half_away": 0,
+        "float64_multiply_inverse_half_away": 0
+      }
+    }
+  ]
+}

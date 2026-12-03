@@ -1,0 +1,135 @@
+{
+  "status": "completed",
+  "n_training_seeds": 3,
+  "n_noise_seeds": 3,
+  "n_calibration_seeds": 3,
+  "n_predictions": 118032,
+  "n_failed": 0,
+  "macro_metrics": [
+    {
+      "model_variant": "fp32",
+      "condition": "original",
+      "machine_id": "macro",
+      "mean_roc_auc": 0.866887786217975,
+      "sd_across_training_seeds_roc_auc": 0.020740409696473075,
+      "mean_standardized_pauc_0_1": 0.7513656031158513,
+      "sd_across_training_seeds_pauc": 0.008994680240795338,
+      "n_training_seeds": 3
+    },
+    {
+      "model_variant": "fp32",
+      "condition": "extra_awgn_20db",
+      "machine_id": "macro",
+      "mean_roc_auc": 0.7240729611932443,
+      "sd_across_training_seeds_roc_auc": 0.013661540704002738,
+      "mean_standardized_pauc_0_1": 0.6082750472522073,
+      "sd_across_training_seeds_pauc": 0.002486849677263875,
+      "n_training_seeds": 3
+    },
+    {
+      "model_variant": "fp32",
+      "condition": "extra_awgn_10db",
+      "machine_id": "macro",
+      "mean_roc_auc": 0.6448272414168641,
+      "sd_across_training_seeds_roc_auc": 0.017235873842337487,
+      "mean_standardized_pauc_0_1": 0.5236662804810769,
+      "sd_across_training_seeds_pauc": 0.01129924720437412,
+      "n_training_seeds": 3
+    },
+    {
+      "model_variant": "int8",
+      "condition": "original",
+      "machine_id": "macro",
+      "mean_roc_auc": 0.8558115725993085,
+      "sd_across_training_seeds_roc_auc": 0.001038904548393537,
+      "mean_standardized_pauc_0_1": 0.746777177363076,
+      "sd_across_training_seeds_pauc": 0.009470754290594472,
+      "n_training_seeds": 3
+    },
+    {
+      "model_variant": "int8",
+      "condition": "extra_awgn_20db",
+      "machine_id": "macro",
+      "mean_roc_auc": 0.7490192944721247,
+      "sd_across_training_seeds_roc_auc": 0.02189512112408291,
+      "mean_standardized_pauc_0_1": 0.6160012070389428,
+      "sd_across_training_seeds_pauc": 0.0169776556677596,
+      "n_training_seeds": 3
+    },
+    {
+      "model_variant": "int8",
+      "condition": "extra_awgn_10db",
+      "machine_id": "macro",
+      "mean_roc_auc": 0.6482067201666258,
+      "sd_across_training_seeds_roc_auc": 0.03091721980688756,
+      "mean_standardized_pauc_0_1": 0.529462575105574,
+      "sd_across_training_seeds_pauc": 0.01966699699788155,
+      "n_training_seeds": 3
+    }
+  ],
+  "conditional_intervals": [
+    {
+      "contrast": "int8_minus_fp32",
+      "condition": "original",
+      "machine_id": "macro",
+      "metric": "roc_auc",
+      "estimate": -0.011076213618666508,
+      "conditional_ci95_low": -0.014793846313539628,
+      "conditional_ci95_high": -0.0072404111022622815,
+      "n_recording_bootstrap": 1000
+    },
+    {
+      "contrast": "int8_minus_fp32",
+      "condition": "original",
+      "machine_id": "macro",
+      "metric": "standardized_pauc_0_1",
+      "estimate": -0.004588425752775294,
+      "conditional_ci95_low": -0.011803080994367027,
+      "conditional_ci95_high": 0.0020104206521162787,
+      "n_recording_bootstrap": 1000
+    },
+    {
+      "contrast": "int8_minus_fp32",
+      "condition": "extra_awgn_20db",
+      "machine_id": "macro",
+      "metric": "roc_auc",
+      "estimate": 0.024946333278880406,
+      "conditional_ci95_low": 0.02073371694256116,
+      "conditional_ci95_high": 0.029335166041592753,
+      "n_recording_bootstrap": 1000
+    },
+    {
+      "contrast": "int8_minus_fp32",
+      "condition": "extra_awgn_20db",
+      "machine_id": "macro",
+      "metric": "standardized_pauc_0_1",
+      "estimate": 0.00772615978673552,
+      "conditional_ci95_low": 0.0030120008604989255,
+      "conditional_ci95_high": 0.013497167106588789,
+      "n_recording_bootstrap": 1000
+    },
+    {
+      "contrast": "int8_minus_fp32",
+      "condition": "extra_awgn_10db",
+      "machine_id": "macro",
+      "metric": "roc_auc",
+      "estimate": 0.003379478749761744,
+      "conditional_ci95_low": -0.00047283978032799657,
+      "conditional_ci95_high": 0.00716451177883967,
+      "n_recording_bootstrap": 1000
+    },
+    {
+      "contrast": "int8_minus_fp32",
+      "condition": "extra_awgn_10db",
+      "machine_id": "macro",
+      "metric": "standardized_pauc_0_1",
+      "estimate": 0.005796294624497156,
+      "conditional_ci95_low": 0.0034193729212969232,
+      "conditional_ci95_high": 0.008625644717377617,
+      "n_recording_bootstrap": 1000
+    }
+  ],
+  "bootstrap_seconds": 15.676552208024077,
+  "all_sources_and_pairs_validated": true,
+  "scope": "compatibility reproduction plus exploratory controlled perturbations; numerical-history limitations retained"
+}

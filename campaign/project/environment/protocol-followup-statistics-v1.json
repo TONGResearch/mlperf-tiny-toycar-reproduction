@@ -1,0 +1,26 @@
+{
+  "protocol_id": "three_seed_descriptive_followup_v1",
+  "registration": "follow-up analysis after initial seed17 exploratory observations; not original preregistration",
+  "training_seeds": [17, 18, 19],
+  "noise_seeds": [20261125, 20261126, 20261127],
+  "calibration_seeds": [17202611, 17202612, 17202613],
+  "main_calibration_seed": 17202611,
+  "main_conditions": ["original", "extra_awgn_20db", "extra_awgn_10db"],
+  "main_estimator": "compute recording-level AUC and standardized pAUC per ID, macro-average IDs; average noisy-condition metrics over three noise seeds within each training seed; then average over three training seeds",
+  "training_variability": "sample standard deviation of the three per-training-seed metrics; report every seed; no best-run selection",
+  "conditional_bootstrap": {
+    "n": 1000,
+    "seed": 20261128,
+    "unit": "recording, stratified within four fixed IDs and class",
+    "pairing": "same sampled indices across every fixed training model, quantization variant, noise condition and realization",
+    "interval": "95 percent percentile for mean-metric contrasts",
+    "scope": "conditional on all observed trained models, perturbations and IDs; does not resample training seeds or assert unseen-machine uncertainty"
+  },
+  "calibration_sensitivity": "original-condition INT8 metrics for all three fixed calibration samples; show per-training-seed range and SD; retain main calibration choice regardless of outcomes",
+  "required_main_predictions": 103278,
+  "required_additional_calibration_predictions": 14754,
+  "total_predictions": 118032,
+  "failure_policy": "no silent exclusions; complete required cohorts before aggregate metrics",
+  "numerical_policy": "preserve original failed FP32-reference checks; report any separate FP64-reference qualification with its changed reference and unchanged task/output limits",
+  "claims": "descriptive compatibility reproduction and controlled synthetic-noise extension; no method novelty, MLPerf certification, MCU, energy or industrial validation"
+}

@@ -1,12 +1,37 @@
-# MLPerf Tiny ToyCar reproduction
+# MLPerf Tiny ToyCar: Reproduction and Embedded Deployment Study
 
-**A documented compatibility reproduction, numerical conversion audit, and paired FP32/INT8 study.**
+**An auditable study of anomalous sound detection, numerical conversion, and resource-constrained inference.**
 
-[中文导览](README.zh-CN.md) · [Technical report](reports/ToyCar_Report_EN.pdf) · [Methods](docs/methods.md) · [Reproduce and verify](docs/reproduction.md) · [Evidence index](docs/evidence.md)
+[中文导览](README.zh-CN.md) · [Research brief](docs/research-brief.md) · [Technical report](reports/ToyCar_Report_EN.pdf) · [Reproduce and verify](docs/reproduction.md) · [Current board work](docs/hardware-roadmap.md)
+
+[![Artifact verification](https://github.com/TONGResearch/mlperf-tiny-toycar-reproduction/actions/workflows/verify.yml/badge.svg)](https://github.com/TONGResearch/mlperf-tiny-toycar-reproduction/actions/workflows/verify.yml)
+
+**Maintainer:** [Jiatong Li · TONGResearch](https://github.com/TONGResearch) · **Updated:** 3 December 2026
+
+> **Current research stage — STM32F407 deployment in progress.** The host-side computational campaign is complete. Work is now focused on transferring the frozen INT8 model to an ALIENTEK Explorer STM32F407ZGT6 board, establishing numerical agreement, and preparing reproducible memory and timing measurements. Board execution and performance results have not yet been verified in this repository. [Milestones and evidence log →](docs/hardware-lab-notebook.md)
+
+## Research at a glance
+
+The project asks how faithfully a small autoencoder reference can be reproduced in a newer software environment, how deployment conversion affects its anomaly scores, and what evidence is needed to carry the same model onto a microcontroller.
+
+| Research question | Work and evidence |
+|---|---|
+| Can the reference evaluation and training be reproduced? | Pretrained control, three independent training seeds, fixed source/data provenance and retained histories |
+| Do conversion changes preserve the intended computation? | Dense/BatchNorm audit, disclosed numerical-reference changes and native integer-interface checks |
+| How do paired FP32 and INT8 graphs behave under the tested conditions? | Per-recording predictions, per-ID metrics, added-noise experiments and calibration sensitivity |
+| Can the frozen model run on the target MCU with measured costs? | **Current work:** board bring-up, fixed-vector agreement, resource measurements and recording-level validation |
+
+![Research workflow: completed host-side study and current STM32 deployment](figures/research_workflow.svg)
+
+### Suggested review route
+
+- **Two minutes:** read the [research brief](docs/research-brief.md), the result table below, and the current-stage note above.
+- **Technical review:** read the [six-page report](reports/ToyCar_Report_EN.pdf), [methods](docs/methods.md), [numerical audit](docs/numerical-audit.md), and [limitations](docs/results.md).
+- **Evidence review:** follow the [claim-to-artifact index](docs/evidence.md) and run the standard-library verifier below.
 
 This repository documents the ToyCar autoencoder reference pipeline from **MLPerf Tiny** in a modern Apple Silicon CPU environment. Three models were trained from scratch for 100 fixed epochs. Paired FP32 and INT8 deployment graphs were evaluated on 2,459 development recordings under original and additional Gaussian-noise conditions. Historical failures and subsequent numerical-reference changes are retained.
 
-This is a **reproduction study and exploratory extension**, not a new detector, an official MLPerf submission, or a completed microcontroller deployment. Implementation, execution, diagnostics, and documentation were assisted by Codex/AI tools. See [contributions and tool use](docs/contributions.md).
+This is a **reproduction study with an exploratory quantization study and an ongoing embedded extension**. It does not claim a new detector, an official MLPerf submission, or completed microcontroller deployment. Implementation, execution, diagnostics, and documentation were assisted by Codex/AI tools. See [contributions and tool use](docs/contributions.md).
 
 ## Status
 
@@ -17,10 +42,10 @@ This is a **reproduction study and exploratory extension**, not a new detector, 
 | Paired deployment-graph evaluation | Completed; 118,032 designated predictions, zero failures |
 | Numerical conversion and integer-interface audits | Completed; original failed checks remain failed |
 | Added-noise and calibration sensitivity | Completed; exploratory follow-up |
-| STM32F407 board deployment | **Not completed**; hardware identified, no verified chip read, flash or MCU inference |
+| STM32F407 board deployment | **In progress**; target hardware identified; board results pending verification |
 | MCU memory, latency, microphone pipeline and energy | **Not measured** |
 
-The computational campaign completed on 26 November 2026; its report and local evidence package were reviewed on 29 November. This public snapshot was prepared on 1 December 2026. Windows preflight is not evidence of scientific inference and is not required for these results.
+The computational campaign completed on 26 November 2026; its report and local evidence package were reviewed on 29 November. The repository snapshot was prepared on 1 December and its research presentation updated on 3 December. The maintainer reports the board phase as ongoing on 3 December; no specific hardware milestone is inferred from that status. Windows preflight is not evidence of scientific inference and is not required for these results.
 
 ## Main findings
 
@@ -63,6 +88,7 @@ For new model inference on an official recording, see [the inference command](do
 reports/                   Six-page technical report
 figures/                   Main results and calibration sensitivity
 docs/                      Methods, audit, results, provenance and limitations
+docs/hardware-lab-notebook.md  Current board stage and evidence requirements
 scripts/                   New read-only inference entry point
 campaign/analysis/         Complete summary tables and run index
 campaign/results/          Predictions, protocols, conversion models and audits
@@ -89,3 +115,5 @@ Large audio archives, feature caches, local environments, native optimizer check
 Start with [MLPerf Tiny Benchmark](https://arxiv.org/abs/2106.07597), the [fixed reference code](https://github.com/mlcommons/tiny/tree/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection), and the [DCASE2020 Task 2 description](https://arxiv.org/abs/2006.05822). The dataset releases request attribution to ToyADMOS, MIMII and DCASE2020 Task 2; this repository evaluates ToyCar only. See [references](docs/references.md), [BibTeX](references.bib), [license scope](LICENSE_SCOPE.md), and [third-party notices](NOTICE.md).
 
 To reference this project use [CITATION.cff](CITATION.cff). It identifies a software/research-artifact snapshot, not a peer-reviewed publication. No DOI or venue acceptance is claimed.
+
+For discussion or reproducibility questions, use [GitHub Issues](https://github.com/TONGResearch/mlperf-tiny-toycar-reproduction/issues). [Contribution guidance](CONTRIBUTING.md) describes the evidence needed for a correction or a new hardware result.

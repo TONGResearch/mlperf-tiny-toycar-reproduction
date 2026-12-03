@@ -1,0 +1,7 @@
+{
+  "n_recordings": 2459,
+  "max_absolute_score_difference": 2.4188503676469963e-05,
+  "mean_absolute_score_difference": 1.9704900474223713e-06,
+  "metric_independent_sklearn_check": "passed",
+  "reference_log_kind": "official_predictions_for_the_identical_pretrained_H5_model"
+}

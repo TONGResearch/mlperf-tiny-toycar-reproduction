@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "scope": "64_normal_training_recordings_only_no_test_data",
+  "streaming_core_sha256": "145b54f05309591cfe0d9ab1c5de334e38d0dc5538db37f892d98a0672a4de50",
+  "page_residency_hint_exercised_every_batches": 2,
+  "feature_shape": [
+    12544,
+    640
+  ],
+  "source_dtype": "float64",
+  "cache_dtype": "float32",
+  "float32_input_roundtrip_identical": true,
+  "controlled_batches": 23,
+  "last_batch_size": 25,
+  "maximum_weight_difference": 0.0,
+  "maximum_loss_difference": 0.0,
+  "optimizer_state_equal": true,
+  "native_checkpoint_restore_and_next_update_identical": true,
+  "threads": 2,
+  "shuffle_protocol": "PCG64 SeedSequence([seed,epoch0]); differs from upstream TensorLikeDataAdapter RNG",
+  "n_test_recordings_used": 0
+}

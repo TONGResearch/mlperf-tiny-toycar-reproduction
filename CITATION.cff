@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Cite this repository snapshot and retain the upstream benchmark, task and dataset citations. This is not an accepted publication."
+type: software
+title: "MLPerf Tiny ToyCar Reproduction with Documented Compatibility Changes and Paired INT8 Evaluation"
+authors:
+  - family-names: Li
+    given-names: Jiatong
+version: 0.1.0
+date-released: 2026-12-03
+repository-code: "https://github.com/TONGResearch/mlperf-tiny-toycar-reproduction"
+url: "https://github.com/TONGResearch/mlperf-tiny-toycar-reproduction"
+abstract: "Tool-assisted compatibility reproduction of a ToyCar autoencoder, including retained numerical failures, a disclosed FP64-reference audit, paired FP32/INT8 added-noise evaluation and calibration sensitivity. The computational campaign is complete; STM32F407 deployment is in progress with board results pending verification."
+keywords:
+  - reproducibility
+  - anomalous sound detection
+  - post-training quantization
+  - ToyCar
+  - MLPerf Tiny

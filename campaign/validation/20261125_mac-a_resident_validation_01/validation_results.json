@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "scope": "controlled_normal_training_only",
+  "resident_core_sha256": "95539234be4a5391b623782b1d18619ed3aa43db380c3e8536da346ab0ce4a4c",
+  "all_copied_values_verified": true,
+  "fit_weight_maximum_difference": 0.0,
+  "fit_optimizer_states_identical": true,
+  "native_resume_next_update_identical": true,
+  "feature_cache_excluded_from_checkpoint": true,
+  "threads": 2,
+  "n_test_recordings_used": 0
+}

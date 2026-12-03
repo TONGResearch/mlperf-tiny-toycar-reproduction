@@ -1,0 +1,25 @@
+{
+  "scope": "normal_training_only_float_diagnostic",
+  "training_run_id": "20261125_mac-a_full_train_s18_01",
+  "model_sha256": "8bf307211d5d213ea34dd2b241f18ef493bbb0ebc0496032b7cd6491ef2f50ad",
+  "probe_rule": "first_and_midpoint_training_recording_in_each_of_seven_IDs",
+  "strict_elementwise_bound": {
+    "atol": 0.0001,
+    "rtol": 1e-05
+  },
+  "bound_origin": "unchanged_from_pretrained_diagnostic",
+  "test_or_validation_inputs_used": 0,
+  "quantization_performed": false,
+  "variants": [
+    "upstream_omits_bias",
+    "corrected_fp32_fold",
+    "corrected_float64_coefficients_cast_fp32",
+    "direct_keras_converter"
+  ],
+  "gate_definition": "every element of every selected recording passes",
+  "fingerprints": {
+    "script": "605be006f150b67b64d9591ad638e574533d1295d807b554dbab82d48ccca880",
+    "manifest": "a93dc6cb5c0a7dca6674f0c19aad42a49228bf1487c6877902b9d47607aeee43",
+    "cache_metadata": "9358730dd8a9fc2099a35a4d57273709815c5391b5400ba8eddb1ebbcdb5aa24"
+  }
+}

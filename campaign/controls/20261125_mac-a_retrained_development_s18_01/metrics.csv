@@ -1,0 +1,6 @@
+run_id,model_variant,condition,machine_id,n_normal,n_anomaly,n_failed,roc_auc,standardized_pauc_0_1,n_machine_ids
+20261125_mac-a_retrained_development_s18_01,keras_retrained,original,01,350,264,0,0.8763636363636363,0.734107997265892,
+20261125_mac-a_retrained_development_s18_01,keras_retrained,original,02,350,265,0,0.8996873315363881,0.8174492835863243,
+20261125_mac-a_retrained_development_s18_01,keras_retrained,original,03,350,265,0,0.675633423180593,0.5704922684068663,
+20261125_mac-a_retrained_development_s18_01,keras_retrained,original,04,350,265,0,0.948388140161725,0.8435522769187118,
+20261125_mac-a_retrained_development_s18_01,keras_retrained,original,macro,,,,0.8500181328105856,0.7414004565444486,4

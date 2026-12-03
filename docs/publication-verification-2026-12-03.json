@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-12-03T08:53:18.376880+00:00",
+  "platform": "macOS-14.6.1-arm64-arm-64bit",
+  "python": "3.12.10",
+  "manifest_files_verified": 446,
+  "prediction_runs_verified": 15,
+  "predictions_verified": 118032,
+  "per_run_metric_max_abs_error": 0.0,
+  "aggregate_mean_sd_max_abs_error": 2.220446049250313e-16,
+  "calibration_manifests_verified": 9,
+  "models_with_100_epochs_and_Adam_state_counter": 3,
+  "raw_sha256_cross_split_overlap": 0,
+  "original_failed_numerical_checks_preserved": true,
+  "scope": "artifact/split/calibration/metric review only; no new model inference; audio and feature-cache binary restoration not performed"
+}

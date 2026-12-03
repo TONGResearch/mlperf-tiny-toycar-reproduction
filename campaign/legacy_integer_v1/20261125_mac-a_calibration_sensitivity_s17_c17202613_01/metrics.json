@@ -1,0 +1,55 @@
+[
+  {
+    "run_id": "20261125_mac-a_calibration_sensitivity_s17_c17202613_01",
+    "model_variant": "int8",
+    "condition": "original",
+    "machine_id": "01",
+    "n_normal": 350,
+    "n_anomaly": 264,
+    "n_failed": 0,
+    "roc_auc": 0.8713095238095239,
+    "standardized_pauc_0_1": 0.7158806106174528
+  },
+  {
+    "run_id": "20261125_mac-a_calibration_sensitivity_s17_c17202613_01",
+    "model_variant": "int8",
+    "condition": "original",
+    "machine_id": "02",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.9001832884097035,
+    "standardized_pauc_0_1": 0.8122854305575259
+  },
+  {
+    "run_id": "20261125_mac-a_calibration_sensitivity_s17_c17202613_01",
+    "model_variant": "int8",
+    "condition": "original",
+    "machine_id": "03",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.7087547169811321,
+    "standardized_pauc_0_1": 0.5923960845510001
+  },
+  {
+    "run_id": "20261125_mac-a_calibration_sensitivity_s17_c17202613_01",
+    "model_variant": "int8",
+    "condition": "original",
+    "machine_id": "04",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.9467385444743935,
+    "standardized_pauc_0_1": 0.8303305433394808
+  },
+  {
+    "run_id": "20261125_mac-a_calibration_sensitivity_s17_c17202613_01",
+    "model_variant": "int8",
+    "condition": "original",
+    "machine_id": "macro",
+    "n_machine_ids": 4,
+    "roc_auc": 0.8567465184186882,
+    "standardized_pauc_0_1": 0.7377231672663649
+  }
+]

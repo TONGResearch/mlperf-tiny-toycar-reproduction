@@ -1,0 +1,122 @@
+[
+  {
+    "machine_id": "01",
+    "condition": "original",
+    "n_input_elements": 77020160,
+    "n_clipped": 765,
+    "clipped_fraction": 9.932464435285515e-06,
+    "boundary_fraction": 1.0192136708103437e-05
+  },
+  {
+    "machine_id": "01",
+    "condition": "extra_awgn_20db",
+    "n_input_elements": 77020160,
+    "n_clipped": 0,
+    "clipped_fraction": 0.0,
+    "boundary_fraction": 0.0
+  },
+  {
+    "machine_id": "01",
+    "condition": "extra_awgn_10db",
+    "n_input_elements": 77020160,
+    "n_clipped": 0,
+    "clipped_fraction": 0.0,
+    "boundary_fraction": 0.0
+  },
+  {
+    "machine_id": "02",
+    "condition": "original",
+    "n_input_elements": 77145600,
+    "n_clipped": 0,
+    "clipped_fraction": 0.0,
+    "boundary_fraction": 0.0
+  },
+  {
+    "machine_id": "02",
+    "condition": "extra_awgn_20db",
+    "n_input_elements": 77145600,
+    "n_clipped": 0,
+    "clipped_fraction": 0.0,
+    "boundary_fraction": 0.0
+  },
+  {
+    "machine_id": "02",
+    "condition": "extra_awgn_10db",
+    "n_input_elements": 77145600,
+    "n_clipped": 0,
+    "clipped_fraction": 0.0,
+    "boundary_fraction": 0.0
+  },
+  {
+    "machine_id": "03",
+    "condition": "original",
+    "n_input_elements": 77145600,
+    "n_clipped": 623,
+    "clipped_fraction": 8.075638792102207e-06,
+    "boundary_fraction": 1.1082939273270283e-05
+  },
+  {
+    "machine_id": "03",
+    "condition": "extra_awgn_20db",
+    "n_input_elements": 77145600,
+    "n_clipped": 0,
+    "clipped_fraction": 0.0,
+    "boundary_fraction": 0.0
+  },
+  {
+    "machine_id": "03",
+    "condition": "extra_awgn_10db",
+    "n_input_elements": 77145600,
+    "n_clipped": 0,
+    "clipped_fraction": 0.0,
+    "boundary_fraction": 0.0
+  },
+  {
+    "machine_id": "04",
+    "condition": "original",
+    "n_input_elements": 77145600,
+    "n_clipped": 50,
+    "clipped_fraction": 6.481251037000166e-07,
+    "boundary_fraction": 8.036751285880206e-07
+  },
+  {
+    "machine_id": "04",
+    "condition": "extra_awgn_20db",
+    "n_input_elements": 77145600,
+    "n_clipped": 0,
+    "clipped_fraction": 0.0,
+    "boundary_fraction": 0.0
+  },
+  {
+    "machine_id": "04",
+    "condition": "extra_awgn_10db",
+    "n_input_elements": 77145600,
+    "n_clipped": 0,
+    "clipped_fraction": 0.0,
+    "boundary_fraction": 0.0
+  },
+  {
+    "machine_id": "all_recordings",
+    "condition": "original",
+    "n_input_elements": 308456960,
+    "n_clipped": 1438,
+    "clipped_fraction": 4.6619145828319125e-06,
+    "boundary_fraction": 5.51778763559104e-06
+  },
+  {
+    "machine_id": "all_recordings",
+    "condition": "extra_awgn_20db",
+    "n_input_elements": 308456960,
+    "n_clipped": 0,
+    "clipped_fraction": 0.0,
+    "boundary_fraction": 0.0
+  },
+  {
+    "machine_id": "all_recordings",
+    "condition": "extra_awgn_10db",
+    "n_input_elements": 308456960,
+    "n_clipped": 0,
+    "clipped_fraction": 0.0,
+    "boundary_fraction": 0.0
+  }
+]

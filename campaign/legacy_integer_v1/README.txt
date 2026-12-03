@@ -1,0 +1,1 @@
+Initial seed17 evaluations used custom nearest-even input conversion. These results are retained as historical evidence and are excluded from the final 118032-prediction campaign. Final seed17 runs use suffix 02 and native TFLite QUANTIZE.

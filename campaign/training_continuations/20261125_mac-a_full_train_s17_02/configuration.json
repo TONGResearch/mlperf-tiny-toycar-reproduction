@@ -1,0 +1,60 @@
+{
+  "run_id": "20261125_mac-a_full_train_s17_02",
+  "protocol_id": "toycar_full_training_resident_v2",
+  "scope": "full_reference_data_training_with_documented_compatibility_migration",
+  "started_at": "2026-11-25T20:51:10.750722+08:00",
+  "seed": 17,
+  "epochs": 100,
+  "batch_size": 512,
+  "optimizer_class": "<class 'tf_keras.src.optimizers.legacy.adam.Adam'>",
+  "loss": "mean_squared_error",
+  "threads": 2,
+  "inter_op_threads": 1,
+  "host": "Apple M2 CPU / 8GiB Mac",
+  "n_normal_recordings": 7000,
+  "train_rows": 1234800,
+  "validation_rows": 137200,
+  "n_test_recordings_used_during_training": 0,
+  "validation_split": 0.1,
+  "validation_protocol": "same_final_10_percent_of_sorted_concatenated_array_as_reference",
+  "final_model_policy": "fixed_epoch_100_no_test_selection_or_early_stopping",
+  "cache_sha256": "13e2bd85c7f8da9d1d10f12d11bcae996b49b7c3309a7afafe44c8dfc8e5c94c",
+  "cache_metadata_sha256": "9358730dd8a9fc2099a35a4d57273709815c5391b5400ba8eddb1ebbcdb5aa24",
+  "upstream_commit": "4addd0fa08d216e20637637874e084895f289da4",
+  "code_commit_at_start": "65cd714978087b0f95bd37153b3e3d1bbda0ecf4",
+  "fingerprints": {
+    "train_full_streamed.py": "712dd98165b13b5d8d1c3386fe4c851695f1576ab5285745ddcae329df0dd312",
+    "streaming_core.py": "145b54f05309591cfe0d9ab1c5de334e38d0dc5538db37f892d98a0672a4de50",
+    "legacy_seed_compat.py": "09dbb55ae5121043e83052da4ebc5bc8ecc4a786f53cec4e4123fbcddf32dab9",
+    "environment_lock": "f897862acd6831b8a0a3e8c619198191de171ee6eafba42a800772cb34995d33",
+    "keras_model.py": "261eb19019522a0aed6bde1a9528165e0cb69395625b4073544a30878b8563a4",
+    "common.py": "061f809bb231f41549acbbfec6573e056e456c9f8644c309c13026481e768d72",
+    "resident_core.py": "95539234be4a5391b623782b1d18619ed3aa43db380c3e8536da346ab0ce4a4c"
+  },
+  "seed_compatibility": {
+    "library": "tf-keras",
+    "version": "2.16.0",
+    "scope": "thread_local_seed_generator_only",
+    "integer_valued_float_bounds_converted": true,
+    "rng_state_preserved": true,
+    "installed_package_files_modified": false
+  },
+  "streaming_validation_sha256": "b6dd863b9b8a566d4fafa443eb5e7502a62da4d6bfbc8a7bcdcf013af76b0776",
+  "deviations": [
+    "TF2.16 legacy-Keras / modern librosa compatibility environment",
+    "float32 disk cache instead of float64 in-memory array; controlled updates verified identical",
+    "PCG64 SeedSequence([seed,epoch0]) permutation instead of TensorLikeDataAdapter RNG",
+    "one fit call per epoch, optimizer retained; native resume tested",
+    "explicit two-thread CPU configuration",
+    "one verified FP32 resource cache in RAM; resource-gather batches replace mmap callbacks; numerical fit/resume equivalence validated"
+  ],
+  "resident_cache": true,
+  "continuation_from": {
+    "run_id": "20261125_mac-a_full_train_s17_01",
+    "completed_epochs": 28,
+    "configuration_sha256": "004314e44f3c25e7c6ab52c895c5dc167ff15bdb5ae00f84bcc6ae6f670b9f7c",
+    "checkpoint_index_sha256": "ba0f6dc55f80ad6c8ad54590ce76fd5ef7f75944c0c3fc15f3450a6f60e25d30",
+    "optimizer_state_restored": true,
+    "reason": "IO optimization only; no sample/order/model/optimizer change"
+  }
+}

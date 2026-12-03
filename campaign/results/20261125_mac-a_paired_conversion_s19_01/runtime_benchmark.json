@@ -1,0 +1,56 @@
+{
+  "settings": {
+    "scope": "Mac_CPU_TFLite_runtime_only",
+    "threads": 1,
+    "batch_size": 1,
+    "warmup_per_variant": 200,
+    "measured_per_variant": 5000,
+    "blocks": 10,
+    "calls_per_block": 500,
+    "order": "alternate_first_variant_each_block",
+    "timer": "perf_counter_ns",
+    "timed_operations": "set_tensor + invoke + get_tensor",
+    "excluded": "feature extraction, external quantization, dequantization and score calculation",
+    "delegate": "default_XNNPACK_when_available",
+    "script_sha256": "470aa83a4177b37e54eb9850a2b5d90aec33a5f221bd9e4db57fd81fa1f5b772",
+    "external_preprocessing": "native_TFLite_QUANTIZE_v2; excluded from timing"
+  },
+  "variants": {
+    "fp32": {
+      "n": 5000,
+      "median_microseconds": 19.292,
+      "p95_microseconds": 20.375,
+      "operations": [
+        "FULLY_CONNECTED",
+        "FULLY_CONNECTED",
+        "FULLY_CONNECTED",
+        "FULLY_CONNECTED",
+        "FULLY_CONNECTED",
+        "FULLY_CONNECTED",
+        "FULLY_CONNECTED",
+        "FULLY_CONNECTED",
+        "FULLY_CONNECTED",
+        "FULLY_CONNECTED",
+        "DELEGATE"
+      ]
+    },
+    "int8": {
+      "n": 5000,
+      "median_microseconds": 7.75,
+      "p95_microseconds": 8.209,
+      "operations": [
+        "FULLY_CONNECTED",
+        "FULLY_CONNECTED",
+        "FULLY_CONNECTED",
+        "FULLY_CONNECTED",
+        "FULLY_CONNECTED",
+        "FULLY_CONNECTED",
+        "FULLY_CONNECTED",
+        "FULLY_CONNECTED",
+        "FULLY_CONNECTED",
+        "FULLY_CONNECTED",
+        "DELEGATE"
+      ]
+    }
+  }
+}

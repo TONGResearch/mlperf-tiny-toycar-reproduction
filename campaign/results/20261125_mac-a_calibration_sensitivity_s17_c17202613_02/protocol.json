@@ -1,0 +1,41 @@
+{
+  "scope": "exploratory_paired_deployment_graph_comparison",
+  "conditions_frozen_before_predictions": [
+    "original"
+  ],
+  "noise_seed": 20261125,
+  "noise_rng": "PCG64_SeedSequence_seed_plus_little_endian_source_SHA256_words",
+  "noise_rule": "normalize_empirical_Gaussian_power_to_whole_recording_SNR; same_noise_direction_across_strengths",
+  "noise_precision": "mix_in_float64_then_cast_waveform_float32; measure_achieved_SNR_after_cast",
+  "noise_clip_or_peak_normalization": false,
+  "silence_policy": "leave_unchanged_and_mark_SNR_undefined",
+  "n_noise_seeds": 1,
+  "noise_results_exploratory": true,
+  "variants": [
+    "int8"
+  ],
+  "same_features_for_both_models": true,
+  "no_retraining_or_recalibration": true,
+  "integer_rounding": "native_TFLite_QUANTIZE_builtin_v2_without_default_delegates_on_FP32_feature_matrix",
+  "integer_interface_protocol": "runtime_quantize_v2",
+  "input_range_metric": "fraction of FP32 features outside representable grid endpoints; actual int8 boundary fraction separate",
+  "score": "mean_over_frames_of_mean_feature_squared_error_in_original_float64_feature_scale",
+  "int8_error_attribution": "paired_int8_minus_paired_fp32; original_Keras_conversion_difference_separate",
+  "original_keras_strict_gate_passed": false,
+  "original_keras_task_qualification_passed": false,
+  "training_run_id": "20261125_mac-a_full_train_s17_03",
+  "training_seed": 17,
+  "conversion_run_id": "20261125_mac-a_paired_conversion_s17_c17202613_01",
+  "keras_evaluation_run_id": "20261125_mac-a_retrained_development_s17_01",
+  "source_model_sha256": "00984d0932a38ed5aff9c56a4912ea0638942b6e2e8e64dd366c8edd08553d92",
+  "model_sha256": {
+    "int8": "bb1fb8dbdac366927cb2a0cfcf5c41c6baf973652c5db92d2ae6a3528c950ab5"
+  },
+  "test_manifest_sha256": "73817e1bfe78de923f08d95f58da44741081f5c93cb693483a784494131aa58a",
+  "script_sha256": "68869ca5fb82edf12340fc39ecb537d849bae4500495b9259eda2470eb063873",
+  "paired_core_sha256": "8cb0d345a40c34cf637cff581307f0d8be56c336fbba3c0ab8d8c3724d7c4ebc",
+  "runtime": "TensorFlow_Lite_2.16.2_default_XNNPACK_when_available",
+  "threads": 1,
+  "batch": 1,
+  "in_memory_feature_validation": "exact_match_to_fixed_common_on_every_original_recording"
+}

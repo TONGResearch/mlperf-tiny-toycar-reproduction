@@ -1,0 +1,18 @@
+[
+  {
+    "archive": "dev_data_ToyCar.zip",
+    "source_record": "3678171",
+    "bytes": 1816443231,
+    "official_md5_verified": true,
+    "md5": "4dec75ca8d9f666aa9e4c1894a740501",
+    "sha256": "f9ba027260be6daad6203d3d2491949cd0b78c9cb20ca52529ef955377536617"
+  },
+  {
+    "archive": "eval_data_train_ToyCar.zip",
+    "source_record": "3727685",
+    "bytes": 861354584,
+    "official_md5_verified": true,
+    "md5": "a5d4ccd498af70b04dd74b644b820006",
+    "sha256": "99462b591d5e9d131d6512e905ed3dc81fa5dadc3895feea68fdf83a222b10f9"
+  }
+]

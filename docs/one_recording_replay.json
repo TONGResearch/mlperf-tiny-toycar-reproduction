@@ -1,0 +1,36 @@
+{
+  "scope": "One verified recording replay; no AUC, training or MCU validation",
+  "recording_id": "normal_id_01_00000000.wav",
+  "source_sha256": "0385da04d6cf8c1f9d0df775f98fda55409a71890c02ed53bb5d2c66171f6828",
+  "label": 0,
+  "machine_id": "01",
+  "training_seed": 17,
+  "condition": "original",
+  "tensorflow": "2.16.2",
+  "numpy": "1.26.4",
+  "python": "3.12.10",
+  "results": {
+    "fp32": {
+      "model_sha256": "2f5e351db7949ccc01fb61a7b026ddc012408bc71cc2d1f5afa89798652b623d",
+      "anomaly_score": 9.697438099111931,
+      "archived_original_score": 9.697438099111931,
+      "absolute_difference_from_archive": 0.0,
+      "input_coverage": {
+        "n_elements": 125440,
+        "n_outside_grid": 0,
+        "n_at_boundary": 0
+      }
+    },
+    "int8": {
+      "model_sha256": "7ed4687aaa1a34d496da7b9ad32006bad3b096c68b928fa58d40d502748b3cb3",
+      "anomaly_score": 10.062962447006162,
+      "archived_original_score": 10.062962447006162,
+      "absolute_difference_from_archive": 0.0,
+      "input_coverage": {
+        "n_elements": 125440,
+        "n_outside_grid": 0,
+        "n_at_boundary": 0
+      }
+    }
+  }
+}

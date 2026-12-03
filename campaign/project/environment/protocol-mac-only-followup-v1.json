@@ -1,0 +1,39 @@
+{
+  "protocol_id": "mac_only_followup_v1",
+  "frozen_at": "2026-11-25T23:35:10.780350+08:00",
+  "registration": "follow-up specification after seed17 exploratory observations; not original preregistration",
+  "training_seeds": [
+    17,
+    18,
+    19
+  ],
+  "additional_training_seeds": [
+    18,
+    19
+  ],
+  "training_protocol": "toycar_full_training_compact_v3; same fixed source/model/Adam/batch512/100epochs/tail10pct_validation; no test selection",
+  "noise_seeds": [
+    20261125,
+    20261126,
+    20261127
+  ],
+  "noise_conditions": [
+    "original",
+    "extra_awgn_20db",
+    "extra_awgn_10db"
+  ],
+  "calibration_seeds": [
+    17202611,
+    17202612,
+    17202613
+  ],
+  "calibration_rule": "32 normal training recordings per ID x8 frames; exclude validation/test; first seed main, remaining original-condition sensitivity",
+  "primary_pairing": "same corrected folded float graph per training seed; paired input features and noise realization",
+  "failed_historical_checks": "preserve strict elementwise and training-informed output-L2 failures; do not silently relabel acceptance",
+  "numerical_followup": "high-precision reference and batch-order/runtime diagnostics; report separately from integer quantization",
+  "statistics": "report all per-training-seed and per-noise-seed metrics; means and sample SD across three training seeds; recording bootstrap conditional on fixed weights/IDs where supplied; no treating windows/noise realizations as independent recordings",
+  "windows_required": false,
+  "user_required_now": false,
+  "primary_host": "Mac",
+  "no_system_install_or_purchase_required": true
+}

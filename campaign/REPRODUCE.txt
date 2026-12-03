@@ -1,0 +1,17 @@
+Result and replay guide
+
+The main scientific results are stored in analysis/ and results/. No installation is needed to read them.
+
+Portable transfer/metric review (Python 3.9+ standard library only):
+  python verify_campaign.py --package . --output ../review_receipt_01.json
+Use the actual interpreter command on your system. The receipt must be a new path. This checks artifacts, model hashes, all 118032 designated predictions, data split and calibration provenance, and recomputes means/SD and metrics. It does not perform new model inference or restore missing audio binaries.
+
+Full experiment replay requires an isolated compatible environment, the fixed upstream commit, and the two authorized official ToyCar audio archives. Do not copy a Mac virtual environment to Windows. Read project/README.txt and the fixed protocols in project/environment/. Code.bundle preserves local history; reference_source/ preserves selected upstream text with provenance, not a full Git checkout. Obtain/verify the actual upstream commit for scripts that enforce Git HEAD checks.
+
+Large audio and feature caches are excluded. Restore the official archives according to data_provenance/full_training_archives.json, verify their hashes, then use scripts/build_training_cache.py and the numerical loader validations before full training. Completed run IDs must not be reused or overwritten. Models are always fixed final epoch 100. Training, validation and test separation and calibration exclusions must be retained.
+
+The original Mac working project remains at:
+  <PROJECT_ROOT>
+All audio, feature caches, native optimizer checkpoints and isolated dependencies used in this campaign remain there. It is ready for local follow-up without Windows.
+
+The reconstruction is a modern-environment compatibility study. Original failed numerical checks are not erased. The FP64-reference follow-up and exploratory statistical timing are disclosed. Do not describe this as original TF2.3 binary restoration or an official MLPerf/MCU/energy result.

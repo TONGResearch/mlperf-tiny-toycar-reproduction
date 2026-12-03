@@ -1,0 +1,130 @@
+[
+  {
+    "name": "README.md",
+    "path": "benchmark/training/anomaly_detection/trained_models/README.md",
+    "sha": "c0e55f482766785f4fdaf3c51f719e27348e0534",
+    "size": 1543,
+    "url": "https://api.github.com/repos/mlcommons/tiny/contents/benchmark/training/anomaly_detection/trained_models/README.md?ref=4addd0fa08d216e20637637874e084895f289da4",
+    "html_url": "https://github.com/mlcommons/tiny/blob/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection/trained_models/README.md",
+    "git_url": "https://api.github.com/repos/mlcommons/tiny/git/blobs/c0e55f482766785f4fdaf3c51f719e27348e0534",
+    "download_url": "https://raw.githubusercontent.com/mlcommons/tiny/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection/trained_models/README.md",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/mlcommons/tiny/contents/benchmark/training/anomaly_detection/trained_models/README.md?ref=4addd0fa08d216e20637637874e084895f289da4",
+      "git": "https://api.github.com/repos/mlcommons/tiny/git/blobs/c0e55f482766785f4fdaf3c51f719e27348e0534",
+      "html": "https://github.com/mlcommons/tiny/blob/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection/trained_models/README.md"
+    }
+  },
+  {
+    "name": "ToyCar",
+    "path": "benchmark/training/anomaly_detection/trained_models/ToyCar",
+    "sha": "c58d3b9d88ccc6fc5f1e15cf78a01af86729e271",
+    "size": 0,
+    "url": "https://api.github.com/repos/mlcommons/tiny/contents/benchmark/training/anomaly_detection/trained_models/ToyCar?ref=4addd0fa08d216e20637637874e084895f289da4",
+    "html_url": "https://github.com/mlcommons/tiny/tree/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection/trained_models/ToyCar",
+    "git_url": "https://api.github.com/repos/mlcommons/tiny/git/trees/c58d3b9d88ccc6fc5f1e15cf78a01af86729e271",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/mlcommons/tiny/contents/benchmark/training/anomaly_detection/trained_models/ToyCar?ref=4addd0fa08d216e20637637874e084895f289da4",
+      "git": "https://api.github.com/repos/mlcommons/tiny/git/trees/c58d3b9d88ccc6fc5f1e15cf78a01af86729e271",
+      "html": "https://github.com/mlcommons/tiny/tree/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection/trained_models/ToyCar"
+    }
+  },
+  {
+    "name": "ad01.h5",
+    "path": "benchmark/training/anomaly_detection/trained_models/ad01.h5",
+    "sha": "39c4d9996355ef88a0ac5ed1a955d6ce95fd4732",
+    "size": 3411016,
+    "url": "https://api.github.com/repos/mlcommons/tiny/contents/benchmark/training/anomaly_detection/trained_models/ad01.h5?ref=4addd0fa08d216e20637637874e084895f289da4",
+    "html_url": "https://github.com/mlcommons/tiny/blob/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection/trained_models/ad01.h5",
+    "git_url": "https://api.github.com/repos/mlcommons/tiny/git/blobs/39c4d9996355ef88a0ac5ed1a955d6ce95fd4732",
+    "download_url": "https://raw.githubusercontent.com/mlcommons/tiny/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection/trained_models/ad01.h5",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/mlcommons/tiny/contents/benchmark/training/anomaly_detection/trained_models/ad01.h5?ref=4addd0fa08d216e20637637874e084895f289da4",
+      "git": "https://api.github.com/repos/mlcommons/tiny/git/blobs/39c4d9996355ef88a0ac5ed1a955d6ce95fd4732",
+      "html": "https://github.com/mlcommons/tiny/blob/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection/trained_models/ad01.h5"
+    }
+  },
+  {
+    "name": "ad01.h5.md5",
+    "path": "benchmark/training/anomaly_detection/trained_models/ad01.h5.md5",
+    "sha": "c1df5e4e38d40be8560bb60677236abfd467c220",
+    "size": 42,
+    "url": "https://api.github.com/repos/mlcommons/tiny/contents/benchmark/training/anomaly_detection/trained_models/ad01.h5.md5?ref=4addd0fa08d216e20637637874e084895f289da4",
+    "html_url": "https://github.com/mlcommons/tiny/blob/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection/trained_models/ad01.h5.md5",
+    "git_url": "https://api.github.com/repos/mlcommons/tiny/git/blobs/c1df5e4e38d40be8560bb60677236abfd467c220",
+    "download_url": "https://raw.githubusercontent.com/mlcommons/tiny/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection/trained_models/ad01.h5.md5",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/mlcommons/tiny/contents/benchmark/training/anomaly_detection/trained_models/ad01.h5.md5?ref=4addd0fa08d216e20637637874e084895f289da4",
+      "git": "https://api.github.com/repos/mlcommons/tiny/git/blobs/c1df5e4e38d40be8560bb60677236abfd467c220",
+      "html": "https://github.com/mlcommons/tiny/blob/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection/trained_models/ad01.h5.md5"
+    }
+  },
+  {
+    "name": "ad01_fp32.tflite",
+    "path": "benchmark/training/anomaly_detection/trained_models/ad01_fp32.tflite",
+    "sha": "18675df4a5ac167ec529e836eb988645b1d48218",
+    "size": 1067648,
+    "url": "https://api.github.com/repos/mlcommons/tiny/contents/benchmark/training/anomaly_detection/trained_models/ad01_fp32.tflite?ref=4addd0fa08d216e20637637874e084895f289da4",
+    "html_url": "https://github.com/mlcommons/tiny/blob/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection/trained_models/ad01_fp32.tflite",
+    "git_url": "https://api.github.com/repos/mlcommons/tiny/git/blobs/18675df4a5ac167ec529e836eb988645b1d48218",
+    "download_url": "https://raw.githubusercontent.com/mlcommons/tiny/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection/trained_models/ad01_fp32.tflite",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/mlcommons/tiny/contents/benchmark/training/anomaly_detection/trained_models/ad01_fp32.tflite?ref=4addd0fa08d216e20637637874e084895f289da4",
+      "git": "https://api.github.com/repos/mlcommons/tiny/git/blobs/18675df4a5ac167ec529e836eb988645b1d48218",
+      "html": "https://github.com/mlcommons/tiny/blob/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection/trained_models/ad01_fp32.tflite"
+    }
+  },
+  {
+    "name": "ad01_fp32.tflite.md5",
+    "path": "benchmark/training/anomaly_detection/trained_models/ad01_fp32.tflite.md5",
+    "sha": "6ac82fcc7e819368926fed1b62c6cf3b8eb8f5db",
+    "size": 51,
+    "url": "https://api.github.com/repos/mlcommons/tiny/contents/benchmark/training/anomaly_detection/trained_models/ad01_fp32.tflite.md5?ref=4addd0fa08d216e20637637874e084895f289da4",
+    "html_url": "https://github.com/mlcommons/tiny/blob/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection/trained_models/ad01_fp32.tflite.md5",
+    "git_url": "https://api.github.com/repos/mlcommons/tiny/git/blobs/6ac82fcc7e819368926fed1b62c6cf3b8eb8f5db",
+    "download_url": "https://raw.githubusercontent.com/mlcommons/tiny/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection/trained_models/ad01_fp32.tflite.md5",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/mlcommons/tiny/contents/benchmark/training/anomaly_detection/trained_models/ad01_fp32.tflite.md5?ref=4addd0fa08d216e20637637874e084895f289da4",
+      "git": "https://api.github.com/repos/mlcommons/tiny/git/blobs/6ac82fcc7e819368926fed1b62c6cf3b8eb8f5db",
+      "html": "https://github.com/mlcommons/tiny/blob/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection/trained_models/ad01_fp32.tflite.md5"
+    }
+  },
+  {
+    "name": "ad01_int8.tflite",
+    "path": "benchmark/training/anomaly_detection/trained_models/ad01_int8.tflite",
+    "sha": "55f35b7f3ddecfbac94e0e85258620823a2cd97a",
+    "size": 276976,
+    "url": "https://api.github.com/repos/mlcommons/tiny/contents/benchmark/training/anomaly_detection/trained_models/ad01_int8.tflite?ref=4addd0fa08d216e20637637874e084895f289da4",
+    "html_url": "https://github.com/mlcommons/tiny/blob/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection/trained_models/ad01_int8.tflite",
+    "git_url": "https://api.github.com/repos/mlcommons/tiny/git/blobs/55f35b7f3ddecfbac94e0e85258620823a2cd97a",
+    "download_url": "https://raw.githubusercontent.com/mlcommons/tiny/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection/trained_models/ad01_int8.tflite",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/mlcommons/tiny/contents/benchmark/training/anomaly_detection/trained_models/ad01_int8.tflite?ref=4addd0fa08d216e20637637874e084895f289da4",
+      "git": "https://api.github.com/repos/mlcommons/tiny/git/blobs/55f35b7f3ddecfbac94e0e85258620823a2cd97a",
+      "html": "https://github.com/mlcommons/tiny/blob/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection/trained_models/ad01_int8.tflite"
+    }
+  },
+  {
+    "name": "ad01_int8.tflite.md5",
+    "path": "benchmark/training/anomaly_detection/trained_models/ad01_int8.tflite.md5",
+    "sha": "1067eafe8aafeebc8ddd1226d60c389e6553fe7f",
+    "size": 51,
+    "url": "https://api.github.com/repos/mlcommons/tiny/contents/benchmark/training/anomaly_detection/trained_models/ad01_int8.tflite.md5?ref=4addd0fa08d216e20637637874e084895f289da4",
+    "html_url": "https://github.com/mlcommons/tiny/blob/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection/trained_models/ad01_int8.tflite.md5",
+    "git_url": "https://api.github.com/repos/mlcommons/tiny/git/blobs/1067eafe8aafeebc8ddd1226d60c389e6553fe7f",
+    "download_url": "https://raw.githubusercontent.com/mlcommons/tiny/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection/trained_models/ad01_int8.tflite.md5",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/mlcommons/tiny/contents/benchmark/training/anomaly_detection/trained_models/ad01_int8.tflite.md5?ref=4addd0fa08d216e20637637874e084895f289da4",
+      "git": "https://api.github.com/repos/mlcommons/tiny/git/blobs/1067eafe8aafeebc8ddd1226d60c389e6553fe7f",
+      "html": "https://github.com/mlcommons/tiny/blob/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection/trained_models/ad01_int8.tflite.md5"
+    }
+  }
+]

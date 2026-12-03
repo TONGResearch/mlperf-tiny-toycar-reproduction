@@ -1,0 +1,6 @@
+run_id,model_variant,condition,machine_id,n_normal,n_anomaly,n_failed,roc_auc,standardized_pauc_0_1,n_machine_ids
+20261125_mac-a_calibration_sensitivity_s17_c17202612_02,int8,original,01,350,264,0,0.8693614718614718,0.7129186602870813,
+20261125_mac-a_calibration_sensitivity_s17_c17202612_02,int8,original,02,350,265,0,0.9004851752021563,0.8115477372676976,
+20261125_mac-a_calibration_sensitivity_s17_c17202612_02,int8,original,03,350,265,0,0.7055525606469003,0.5902397503191942,
+20261125_mac-a_calibration_sensitivity_s17_c17202612_02,int8,original,04,350,265,0,0.9453908355795149,0.8252801815860407,
+20261125_mac-a_calibration_sensitivity_s17_c17202612_02,int8,original,macro,,,,0.8551975108225108,0.7349965823650034,4

@@ -1,0 +1,58 @@
+{
+  "status": "completed",
+  "n_training_probes": 14,
+  "conversion_errors": {},
+  "variants": {
+    "upstream_omits_bias": {
+      "strict_pass": false,
+      "max_abs_error": 5.932782173156738,
+      "elements_outside_bound": 1752990,
+      "max_recording_score_abs_difference": 0.2189279845650418
+    },
+    "corrected_fp32_fold": {
+      "strict_pass": false,
+      "max_abs_error": 0.002902984619140625,
+      "elements_outside_bound": 4665,
+      "max_recording_score_abs_difference": 1.0663245165076773e-05
+    },
+    "corrected_float64_coefficients_cast_fp32": {
+      "strict_pass": false,
+      "max_abs_error": 0.0035772323608398438,
+      "elements_outside_bound": 4826,
+      "max_recording_score_abs_difference": 8.360458863876374e-06
+    },
+    "upstream_omits_bias_tflite": {
+      "strict_pass": false,
+      "max_abs_error": 5.932722330093384,
+      "elements_outside_bound": 1752986,
+      "max_recording_score_abs_difference": 0.21893097669740236
+    },
+    "corrected_fp32_fold_tflite": {
+      "strict_pass": false,
+      "max_abs_error": 0.003139495849609375,
+      "elements_outside_bound": 4260,
+      "max_recording_score_abs_difference": 4.9354860127692746e-06
+    },
+    "corrected_float64_coefficients_cast_fp32_tflite": {
+      "strict_pass": false,
+      "max_abs_error": 0.00331878662109375,
+      "elements_outside_bound": 4444,
+      "max_recording_score_abs_difference": 4.933619802471867e-06
+    },
+    "direct_keras_converter_tflite": {
+      "strict_pass": false,
+      "max_abs_error": 0.0031337738037109375,
+      "elements_outside_bound": 4474,
+      "max_recording_score_abs_difference": 5.148268950705415e-06
+    }
+  },
+  "tflite_sha256": {
+    "upstream_omits_bias": "951724fe908cab1e16a72b9d1e912417091027f12fd36b17b9c5d972cd76283b",
+    "corrected_fp32_fold": "9f2f83a58ba189d7782437fb6a6eee846e0256951fb9859f0849315e1d242446",
+    "corrected_float64_coefficients_cast_fp32": "f79a7f2672fbd79bc94f5fddf3b181a2a6034018b7391dc669c2df9c49573fde",
+    "direct_keras_converter": "e795b2e837bc1ad92a88a1c563dd21cd0c68f92ae65525dce9452bd6d6f3e605"
+  },
+  "strict_corrected_fp32_gate_passed": false,
+  "historical_pretrained_strict_failure_preserved": true,
+  "original_model_unchanged": true
+}

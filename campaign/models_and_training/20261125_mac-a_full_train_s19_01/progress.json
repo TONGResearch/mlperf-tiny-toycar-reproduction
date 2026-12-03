@@ -1,0 +1,1013 @@
+{
+  "status": "completed",
+  "epochs_completed": 100,
+  "epochs_target": 100,
+  "updated_at": "2026-11-26T01:59:53.787407+08:00",
+  "checkpoint_prefix": "checkpoints/ckpt-100",
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 59.660369873046875,
+      "val_loss": 11.571504592895508,
+      "seconds": 78.75839016702957,
+      "optimizer_iterations": 2412,
+      "row_permutation_sha256": "cd3adeb231a4fc59266cd8353f4f0ea02772dd182c2c3339ac8bb8fd22496dae",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-1"
+    },
+    {
+      "epoch": 2,
+      "loss": 11.053262710571289,
+      "val_loss": 10.96955680847168,
+      "seconds": 43.83693879103521,
+      "optimizer_iterations": 4824,
+      "row_permutation_sha256": "3530bc6e25d3e4c2772d07d6d7c4f9537ea17be85e66342fdda4d42cad06dd08",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-2"
+    },
+    {
+      "epoch": 3,
+      "loss": 10.544305801391602,
+      "val_loss": 10.650805473327637,
+      "seconds": 40.77297562500462,
+      "optimizer_iterations": 7236,
+      "row_permutation_sha256": "e33972f359c49b6dba48d498d1f45062182c3e318c72294bd204c0c60a547dcb",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-3"
+    },
+    {
+      "epoch": 4,
+      "loss": 10.289712905883789,
+      "val_loss": 10.497818946838379,
+      "seconds": 41.09524833300384,
+      "optimizer_iterations": 9648,
+      "row_permutation_sha256": "551b158aa1395433f579d103b875d0514295d0eaa3a78245336d1b426ec67729",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-4"
+    },
+    {
+      "epoch": 5,
+      "loss": 10.179911613464355,
+      "val_loss": 10.410319328308105,
+      "seconds": 48.02942079096101,
+      "optimizer_iterations": 12060,
+      "row_permutation_sha256": "4d05b4c5f94c06076c4717698ba814a240fa187efc5f47e7413e279d3f0b3006",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-5"
+    },
+    {
+      "epoch": 6,
+      "loss": 10.114217758178711,
+      "val_loss": 10.737748146057129,
+      "seconds": 80.51953066699207,
+      "optimizer_iterations": 14472,
+      "row_permutation_sha256": "cb067f3cf61f9470c93a941236413743991c8d15295be7a42716087a538dc86a",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-6"
+    },
+    {
+      "epoch": 7,
+      "loss": 10.073040008544922,
+      "val_loss": 10.698705673217773,
+      "seconds": 80.38296495896066,
+      "optimizer_iterations": 16884,
+      "row_permutation_sha256": "4a986c3213f426b376c95d6e0b59d1971e4e455338f3eaff92761686bd620e88",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-7"
+    },
+    {
+      "epoch": 8,
+      "loss": 10.038134574890137,
+      "val_loss": 10.079052925109863,
+      "seconds": 81.10602183296578,
+      "optimizer_iterations": 19296,
+      "row_permutation_sha256": "8ccc7a582d37665f28e266be6d16d04a4b5cee52938033431f33701b315b6182",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-8"
+    },
+    {
+      "epoch": 9,
+      "loss": 10.01141357421875,
+      "val_loss": 10.137758255004883,
+      "seconds": 71.70670658303425,
+      "optimizer_iterations": 21708,
+      "row_permutation_sha256": "04717c371ac2ec07d306639f9094c754400feaefe77f4cdad79f69da5abff842",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-9"
+    },
+    {
+      "epoch": 10,
+      "loss": 9.990300178527832,
+      "val_loss": 11.128544807434082,
+      "seconds": 80.51890387502499,
+      "optimizer_iterations": 24120,
+      "row_permutation_sha256": "91b855fa6da6f182f04eb2753c746556e1642a632bd532787498c0e88e444f3f",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-10"
+    },
+    {
+      "epoch": 11,
+      "loss": 9.971506118774414,
+      "val_loss": 10.033227920532227,
+      "seconds": 81.04813995800214,
+      "optimizer_iterations": 26532,
+      "row_permutation_sha256": "bbcb81830709f4dd1fd175b7aa5440332e60a02a29cfcbb4ffbed244fe4fe376",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-11"
+    },
+    {
+      "epoch": 12,
+      "loss": 9.955228805541992,
+      "val_loss": 9.96967601776123,
+      "seconds": 84.32450495800003,
+      "optimizer_iterations": 28944,
+      "row_permutation_sha256": "7918cffdd1b53e36ad8348d5a32e22b01d1e4198370e7e52a03cbf183bfb3820",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-12"
+    },
+    {
+      "epoch": 13,
+      "loss": 9.940268516540527,
+      "val_loss": 10.043968200683594,
+      "seconds": 74.98115708300611,
+      "optimizer_iterations": 31356,
+      "row_permutation_sha256": "4debe8dde6b3fa30261945c07f5c6f591dd3c605bf7b9495c9cf0a4e4b6136b8",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-13"
+    },
+    {
+      "epoch": 14,
+      "loss": 9.927388191223145,
+      "val_loss": 9.983516693115234,
+      "seconds": 83.30222741700709,
+      "optimizer_iterations": 33768,
+      "row_permutation_sha256": "3f1824fe7b12b3d0c166eb488adcb61ceff987bb7e9f439bc8e56142f9263f1e",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-14"
+    },
+    {
+      "epoch": 15,
+      "loss": 9.915512084960938,
+      "val_loss": 10.011436462402344,
+      "seconds": 84.23829108302016,
+      "optimizer_iterations": 36180,
+      "row_permutation_sha256": "08cad8c3d4730f6acbeb1361444e8c188d55f3a68d228e52f1b9f5a9a5d26a3e",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-15"
+    },
+    {
+      "epoch": 16,
+      "loss": 9.907358169555664,
+      "val_loss": 10.236845970153809,
+      "seconds": 65.13791066699196,
+      "optimizer_iterations": 38592,
+      "row_permutation_sha256": "757c35c252849837317b691b44b27080995dc88dd58b65d91b47e571d76a5d47",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-16"
+    },
+    {
+      "epoch": 17,
+      "loss": 9.897761344909668,
+      "val_loss": 9.92587947845459,
+      "seconds": 81.63941512501333,
+      "optimizer_iterations": 41004,
+      "row_permutation_sha256": "5afd8f82c8eaef9b0ede30467cdab2461d133d4c6747a3dc37f76ae8ceaede23",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-17"
+    },
+    {
+      "epoch": 18,
+      "loss": 9.888919830322266,
+      "val_loss": 10.391005516052246,
+      "seconds": 64.12559191597393,
+      "optimizer_iterations": 43416,
+      "row_permutation_sha256": "1448280a9a4a12cbeb7bd78029fa53386b53306b86064a55a39d3f4c669a6a29",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-18"
+    },
+    {
+      "epoch": 19,
+      "loss": 9.88223934173584,
+      "val_loss": 9.995675086975098,
+      "seconds": 67.12997770798393,
+      "optimizer_iterations": 45828,
+      "row_permutation_sha256": "06a5dd8baebe6abfdfd0562f86ff9db9b28a858819aaf532575f26289f1f84d2",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-19"
+    },
+    {
+      "epoch": 20,
+      "loss": 9.876440048217773,
+      "val_loss": 9.866806030273438,
+      "seconds": 31.490751416014973,
+      "optimizer_iterations": 48240,
+      "row_permutation_sha256": "cc96bea24f445288967ef374b05010a7ad82b9ba2bd1661a07fa3afae4297ff1",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-20"
+    },
+    {
+      "epoch": 21,
+      "loss": 9.869181632995605,
+      "val_loss": 10.493155479431152,
+      "seconds": 32.2759369169944,
+      "optimizer_iterations": 50652,
+      "row_permutation_sha256": "cad7dffd743ba8671aa3b8aad7ed24bac05dd3f97ce359fca7fb1330c8966459",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-21"
+    },
+    {
+      "epoch": 22,
+      "loss": 9.862920761108398,
+      "val_loss": 9.889650344848633,
+      "seconds": 33.75774829200236,
+      "optimizer_iterations": 53064,
+      "row_permutation_sha256": "02cdda0183e478462ff40248eee949f3b0f3a4321e78296e3e9f4a3a8fe19c01",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-22"
+    },
+    {
+      "epoch": 23,
+      "loss": 9.856963157653809,
+      "val_loss": 9.910154342651367,
+      "seconds": 32.50499604200013,
+      "optimizer_iterations": 55476,
+      "row_permutation_sha256": "ab2a02a7096235110977421c9db0fc97c4d9c6a4e986a9f9e7e9f5eb383886af",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-23"
+    },
+    {
+      "epoch": 24,
+      "loss": 9.851902961730957,
+      "val_loss": 9.88709831237793,
+      "seconds": 33.78668887499953,
+      "optimizer_iterations": 57888,
+      "row_permutation_sha256": "5414de7acc896d2447059dab800fafa577cc6677aa3c88ad5fd4aa53f71da6cf",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-24"
+    },
+    {
+      "epoch": 25,
+      "loss": 9.847055435180664,
+      "val_loss": 10.05432415008545,
+      "seconds": 33.2569113339996,
+      "optimizer_iterations": 60300,
+      "row_permutation_sha256": "54db9a6b5b8f362484418c927403db4a3d61385f3ca9057eca8542a00c3d68d6",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-25"
+    },
+    {
+      "epoch": 26,
+      "loss": 9.84200668334961,
+      "val_loss": 10.142857551574707,
+      "seconds": 33.285615833010525,
+      "optimizer_iterations": 62712,
+      "row_permutation_sha256": "b7fff748bfc12c483ca84d84d22b21e4cfde01e46cf460c118c4f7789d8e05c8",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-26"
+    },
+    {
+      "epoch": 27,
+      "loss": 9.838226318359375,
+      "val_loss": 9.98340892791748,
+      "seconds": 32.8381679590093,
+      "optimizer_iterations": 65124,
+      "row_permutation_sha256": "493644ea9f17be65b792e0001321de9b35302679321a6357463b20698aa5859b",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-27"
+    },
+    {
+      "epoch": 28,
+      "loss": 9.834707260131836,
+      "val_loss": 10.142926216125488,
+      "seconds": 33.06820787501056,
+      "optimizer_iterations": 67536,
+      "row_permutation_sha256": "da54d064bee0f3a6d208162c14eadd3241a892b73bab261e2f7c21c5ff25fdeb",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-28"
+    },
+    {
+      "epoch": 29,
+      "loss": 9.8291597366333,
+      "val_loss": 10.286660194396973,
+      "seconds": 33.57488879200537,
+      "optimizer_iterations": 69948,
+      "row_permutation_sha256": "b00b93b6a2ea597ecbb193a5d79e8b63f39faf91eb67f915081e16b551bd6bf3",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-29"
+    },
+    {
+      "epoch": 30,
+      "loss": 9.825959205627441,
+      "val_loss": 9.939716339111328,
+      "seconds": 33.375623291998636,
+      "optimizer_iterations": 72360,
+      "row_permutation_sha256": "a0f22337b25613e1bead707c65ac28be3d5226305fff8be35d809bf1f9e2e767",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-30"
+    },
+    {
+      "epoch": 31,
+      "loss": 9.821415901184082,
+      "val_loss": 9.885798454284668,
+      "seconds": 33.89630920899799,
+      "optimizer_iterations": 74772,
+      "row_permutation_sha256": "57bbeaeeacbe3b10a759956db370c4e4cf4fb840dcd2de803868b410cfc8573b",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-31"
+    },
+    {
+      "epoch": 32,
+      "loss": 9.816338539123535,
+      "val_loss": 9.987332344055176,
+      "seconds": 33.16068037500372,
+      "optimizer_iterations": 77184,
+      "row_permutation_sha256": "275a459da135d05cfa3f16c635b2b65df98a606a9bc3b1ff5032be8dc360c801",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-32"
+    },
+    {
+      "epoch": 33,
+      "loss": 9.813344955444336,
+      "val_loss": 9.956439018249512,
+      "seconds": 33.20033916697139,
+      "optimizer_iterations": 79596,
+      "row_permutation_sha256": "a764bebe58d59cde1bd99154f713bc4ceb8ff922146de6ada6632da2af56f7b6",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-33"
+    },
+    {
+      "epoch": 34,
+      "loss": 9.80849552154541,
+      "val_loss": 9.908924102783203,
+      "seconds": 33.41175899998052,
+      "optimizer_iterations": 82008,
+      "row_permutation_sha256": "07423af93b87933869982b8536ca9df2a184ed1ec1ac5d9af5266ff2f20413f5",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-34"
+    },
+    {
+      "epoch": 35,
+      "loss": 9.80615234375,
+      "val_loss": 9.904569625854492,
+      "seconds": 33.03748933400493,
+      "optimizer_iterations": 84420,
+      "row_permutation_sha256": "cdc2da371c1d54913e116c837e7d1adabb73d736cb97245a02072d1c43ad4be6",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-35"
+    },
+    {
+      "epoch": 36,
+      "loss": 9.802385330200195,
+      "val_loss": 9.887913703918457,
+      "seconds": 33.04375599999912,
+      "optimizer_iterations": 86832,
+      "row_permutation_sha256": "6215a7ae5e27708ee1587b0ac9f1cc7d895f66d4df0483044c086c88a4b45548",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-36"
+    },
+    {
+      "epoch": 37,
+      "loss": 9.801078796386719,
+      "val_loss": 10.221944808959961,
+      "seconds": 32.65278900001431,
+      "optimizer_iterations": 89244,
+      "row_permutation_sha256": "7be4d2de29b83d83e07b27f0f254779f8c75811580f3a72b20fe99a64012bd3f",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-37"
+    },
+    {
+      "epoch": 38,
+      "loss": 9.797408103942871,
+      "val_loss": 10.121047973632812,
+      "seconds": 33.22562983300304,
+      "optimizer_iterations": 91656,
+      "row_permutation_sha256": "b1d944009e9e3282782dccd0e1e8a506c0efd2e25ae0d3de45b1681b8a8cd10a",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-38"
+    },
+    {
+      "epoch": 39,
+      "loss": 9.793793678283691,
+      "val_loss": 10.060416221618652,
+      "seconds": 32.99311745900195,
+      "optimizer_iterations": 94068,
+      "row_permutation_sha256": "22fca98b0a55e15e4ecb39827cdb6def61a2929cba3ac734bb327346c896ba09",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-39"
+    },
+    {
+      "epoch": 40,
+      "loss": 9.79265022277832,
+      "val_loss": 9.975669860839844,
+      "seconds": 34.13886608299799,
+      "optimizer_iterations": 96480,
+      "row_permutation_sha256": "e0700881a452f38ef445582a688bd199527f03d402148efa1ecab1d5a82a13c0",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-40"
+    },
+    {
+      "epoch": 41,
+      "loss": 9.787520408630371,
+      "val_loss": 10.042618751525879,
+      "seconds": 33.39372612501029,
+      "optimizer_iterations": 98892,
+      "row_permutation_sha256": "873c8637d347e1a9b9cb1de46c2e632d4309e7626b8b0ff3c8164141490cf52b",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-41"
+    },
+    {
+      "epoch": 42,
+      "loss": 9.786800384521484,
+      "val_loss": 10.046717643737793,
+      "seconds": 33.46655529201962,
+      "optimizer_iterations": 101304,
+      "row_permutation_sha256": "e06f51e18003cbbce2500469bfc62cb8abb4f65913bb0fe27dbbc2a9cc19df60",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-42"
+    },
+    {
+      "epoch": 43,
+      "loss": 9.783549308776855,
+      "val_loss": 9.854201316833496,
+      "seconds": 32.740468040981796,
+      "optimizer_iterations": 103716,
+      "row_permutation_sha256": "48e9edc9f827351e7b651c553fa8c3b39006502731ff4487d6573937fc67b998",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-43"
+    },
+    {
+      "epoch": 44,
+      "loss": 9.781082153320312,
+      "val_loss": 9.874227523803711,
+      "seconds": 32.964326874993276,
+      "optimizer_iterations": 106128,
+      "row_permutation_sha256": "6c026d83db6a1a348378a584bcadc784a4ee73536c4a87216dbb86874455d133",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-44"
+    },
+    {
+      "epoch": 45,
+      "loss": 9.776074409484863,
+      "val_loss": 9.84196662902832,
+      "seconds": 35.08351137500722,
+      "optimizer_iterations": 108540,
+      "row_permutation_sha256": "f5229eaccbe873159e9fd2825b7bc87c496e32603e18e2d61372cd583e0021e7",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-45"
+    },
+    {
+      "epoch": 46,
+      "loss": 9.77313232421875,
+      "val_loss": 10.266009330749512,
+      "seconds": 35.64760450000176,
+      "optimizer_iterations": 110952,
+      "row_permutation_sha256": "bdcd3217e4bae9f9af5370e20e9927d7ecdec4133829585889e187571651bc9b",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-46"
+    },
+    {
+      "epoch": 47,
+      "loss": 9.769869804382324,
+      "val_loss": 9.902460098266602,
+      "seconds": 33.722314541984815,
+      "optimizer_iterations": 113364,
+      "row_permutation_sha256": "b8150c5e7f4194f0ebe859501f7c4337cdb9bde0c46fe5130b70760aac20338b",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-47"
+    },
+    {
+      "epoch": 48,
+      "loss": 9.769303321838379,
+      "val_loss": 9.9054536819458,
+      "seconds": 33.0489802499651,
+      "optimizer_iterations": 115776,
+      "row_permutation_sha256": "504c17a1c7e576c23c2f3d2a40dfcce07fb917bd453daad07b2798b22a7d0139",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-48"
+    },
+    {
+      "epoch": 49,
+      "loss": 9.76799201965332,
+      "val_loss": 9.986427307128906,
+      "seconds": 32.95169695903314,
+      "optimizer_iterations": 118188,
+      "row_permutation_sha256": "1638820f34156ebddb75193119f6185be413275ced38c70dfd4535972e1f8115",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-49"
+    },
+    {
+      "epoch": 50,
+      "loss": 9.76469898223877,
+      "val_loss": 10.044866561889648,
+      "seconds": 33.62452433403814,
+      "optimizer_iterations": 120600,
+      "row_permutation_sha256": "ce8b8475baf2941f8e5d473650709d2965badbb339cf1bb247165443d1ace3a4",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-50"
+    },
+    {
+      "epoch": 51,
+      "loss": 9.764060974121094,
+      "val_loss": 10.292166709899902,
+      "seconds": 33.59164208301809,
+      "optimizer_iterations": 123012,
+      "row_permutation_sha256": "083d3b45e47f0e0c2e7e10804f8c1086df5668e149f72475aa83c5a311efbafc",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-51"
+    },
+    {
+      "epoch": 52,
+      "loss": 9.760766983032227,
+      "val_loss": 10.090438842773438,
+      "seconds": 33.232929833000526,
+      "optimizer_iterations": 125424,
+      "row_permutation_sha256": "9dd215624147c217c76d199e0fd8a8f096943077cff1a399e12ee8d8ca49fce4",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-52"
+    },
+    {
+      "epoch": 53,
+      "loss": 9.758384704589844,
+      "val_loss": 9.830196380615234,
+      "seconds": 33.8864133330062,
+      "optimizer_iterations": 127836,
+      "row_permutation_sha256": "a91776c6e75b6368bd0768fcf58ad2e7b8f53cb5632937924f270b752030fe64",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-53"
+    },
+    {
+      "epoch": 54,
+      "loss": 9.757614135742188,
+      "val_loss": 9.859665870666504,
+      "seconds": 33.57831795903621,
+      "optimizer_iterations": 130248,
+      "row_permutation_sha256": "041bbe35e4544e7f38a3a8faa0e34ad52c5cf173b37b2d7c0e5410d3a49afc03",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-54"
+    },
+    {
+      "epoch": 55,
+      "loss": 9.754429817199707,
+      "val_loss": 9.991105079650879,
+      "seconds": 33.38164804200642,
+      "optimizer_iterations": 132660,
+      "row_permutation_sha256": "d11a066352ec16f17ab9ed29eaddc86d72ed53274ed58afbda008b15e808a4a0",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-55"
+    },
+    {
+      "epoch": 56,
+      "loss": 9.751660346984863,
+      "val_loss": 10.020451545715332,
+      "seconds": 33.494353291986044,
+      "optimizer_iterations": 135072,
+      "row_permutation_sha256": "0841d7872b03e0afc15ede0ae04ea7b41498b1188d7343477cb3f01344367d9a",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-56"
+    },
+    {
+      "epoch": 57,
+      "loss": 9.748525619506836,
+      "val_loss": 10.041864395141602,
+      "seconds": 33.63151266705245,
+      "optimizer_iterations": 137484,
+      "row_permutation_sha256": "eae8599c19e21ece82df8ee31f8a3986215c842d772b4541f3575a72ea719197",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-57"
+    },
+    {
+      "epoch": 58,
+      "loss": 9.750262260437012,
+      "val_loss": 9.905729293823242,
+      "seconds": 33.53383308299817,
+      "optimizer_iterations": 139896,
+      "row_permutation_sha256": "4cf3d17f28a55b3fb6b3b5bf4e23f85f413e48a21eaea4f99bd20d2670acd755",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-58"
+    },
+    {
+      "epoch": 59,
+      "loss": 9.7447509765625,
+      "val_loss": 9.841753005981445,
+      "seconds": 33.24959362496156,
+      "optimizer_iterations": 142308,
+      "row_permutation_sha256": "91f3a0bdad9fde0414261de5c4b28aa8403147a695ea586b50d6aaa52df705b9",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-59"
+    },
+    {
+      "epoch": 60,
+      "loss": 9.743967056274414,
+      "val_loss": 9.999176025390625,
+      "seconds": 34.4005182919791,
+      "optimizer_iterations": 144720,
+      "row_permutation_sha256": "fa8770b00346cf2832739e16d3e4b11a66082a57967f36cd42c449a423019137",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-60"
+    },
+    {
+      "epoch": 61,
+      "loss": 9.742934226989746,
+      "val_loss": 9.951128959655762,
+      "seconds": 33.270937749999575,
+      "optimizer_iterations": 147132,
+      "row_permutation_sha256": "d3eae7cafa0feff2c0545761d565575b14b0870d5f6cc2083629a79b9ab2d7a5",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-61"
+    },
+    {
+      "epoch": 62,
+      "loss": 9.741329193115234,
+      "val_loss": 9.922088623046875,
+      "seconds": 33.57730833301321,
+      "optimizer_iterations": 149544,
+      "row_permutation_sha256": "9f34dd17a81bad0cd561d5bc7005b7464cb0d8d307158a2534c9e340de0dbc53",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-62"
+    },
+    {
+      "epoch": 63,
+      "loss": 9.736896514892578,
+      "val_loss": 10.066943168640137,
+      "seconds": 33.38368900003843,
+      "optimizer_iterations": 151956,
+      "row_permutation_sha256": "fb5c8fff800cf304c066b3ac6ed01bdc558af495256317371cd0e88715d144f7",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-63"
+    },
+    {
+      "epoch": 64,
+      "loss": 9.736547470092773,
+      "val_loss": 9.962111473083496,
+      "seconds": 33.700552415975835,
+      "optimizer_iterations": 154368,
+      "row_permutation_sha256": "7b9d76f53acd76c6a82e06cc25788659a4907bbae75e45d3a7e41b3ac569f92a",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-64"
+    },
+    {
+      "epoch": 65,
+      "loss": 9.731854438781738,
+      "val_loss": 9.90645980834961,
+      "seconds": 34.15815224999096,
+      "optimizer_iterations": 156780,
+      "row_permutation_sha256": "5062cad9f539d28d42aae243030f68c4ed12a8eac20744b54cf76279a5352f23",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-65"
+    },
+    {
+      "epoch": 66,
+      "loss": 9.733890533447266,
+      "val_loss": 9.937417030334473,
+      "seconds": 34.111649250029586,
+      "optimizer_iterations": 159192,
+      "row_permutation_sha256": "673576da193ab8fc1fee01ce97a8521ac4926cc3017c1f00e39a7247b786c5e3",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-66"
+    },
+    {
+      "epoch": 67,
+      "loss": 9.734097480773926,
+      "val_loss": 10.679083824157715,
+      "seconds": 33.990983916970436,
+      "optimizer_iterations": 161604,
+      "row_permutation_sha256": "70d356b57af3d0f0ccc138176763127579f327f5ae5ab950c6cd41c4e8ae3cfd",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-67"
+    },
+    {
+      "epoch": 68,
+      "loss": 9.728839874267578,
+      "val_loss": 9.960529327392578,
+      "seconds": 33.483805374999065,
+      "optimizer_iterations": 164016,
+      "row_permutation_sha256": "c791a0eab1c23305dd2d7fdecf7d955325bc733e614862554ddaef4f0e5b0b07",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-68"
+    },
+    {
+      "epoch": 69,
+      "loss": 9.728206634521484,
+      "val_loss": 9.86589527130127,
+      "seconds": 33.68081674998393,
+      "optimizer_iterations": 166428,
+      "row_permutation_sha256": "306230accb736fa6e7e39bf1a711d233045d41f4f314540d2ef2c69c991670da",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-69"
+    },
+    {
+      "epoch": 70,
+      "loss": 9.726724624633789,
+      "val_loss": 9.777674674987793,
+      "seconds": 34.00968370802002,
+      "optimizer_iterations": 168840,
+      "row_permutation_sha256": "8d3dcd8f498062e26b027ce4062eec5e58b0281d132ae741f2af485a3bfb1d72",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-70"
+    },
+    {
+      "epoch": 71,
+      "loss": 9.725207328796387,
+      "val_loss": 9.966547966003418,
+      "seconds": 34.211293458007276,
+      "optimizer_iterations": 171252,
+      "row_permutation_sha256": "9a08ea65e4b5054a9c6a9a5811288cc86d1bf3d2bcdc6fce4a11a001cb76c50c",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-71"
+    },
+    {
+      "epoch": 72,
+      "loss": 9.722265243530273,
+      "val_loss": 9.92713737487793,
+      "seconds": 34.84191399998963,
+      "optimizer_iterations": 173664,
+      "row_permutation_sha256": "3dc85470642bc80730148e6a95c40d85f6b61dcabb1e0e54e727c104cf9583a0",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-72"
+    },
+    {
+      "epoch": 73,
+      "loss": 9.721826553344727,
+      "val_loss": 9.938044548034668,
+      "seconds": 34.35619999998016,
+      "optimizer_iterations": 176076,
+      "row_permutation_sha256": "916e9980003dd248c0b7115c97407df6ef5e8ad62d8310be0fe46cc3684a1199",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-73"
+    },
+    {
+      "epoch": 74,
+      "loss": 9.718924522399902,
+      "val_loss": 9.98706340789795,
+      "seconds": 34.92204524995759,
+      "optimizer_iterations": 178488,
+      "row_permutation_sha256": "46b6537332a0a63c3a614ed33b820e53bfefc50d3a65afe918e75f6d9a5e7515",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-74"
+    },
+    {
+      "epoch": 75,
+      "loss": 9.730939865112305,
+      "val_loss": 9.883182525634766,
+      "seconds": 33.78917854197789,
+      "optimizer_iterations": 180900,
+      "row_permutation_sha256": "fe02fdcff7300217449add5194c86f468893313014c59b8692358501af767643",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-75"
+    },
+    {
+      "epoch": 76,
+      "loss": 9.717870712280273,
+      "val_loss": 9.974495887756348,
+      "seconds": 34.18491362500936,
+      "optimizer_iterations": 183312,
+      "row_permutation_sha256": "f2485c71ac895377e4f51a5d7c97791bfadf2d9a37c0b2bb1673f2bbe2191ea9",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-76"
+    },
+    {
+      "epoch": 77,
+      "loss": 9.715230941772461,
+      "val_loss": 9.918699264526367,
+      "seconds": 34.55211424996378,
+      "optimizer_iterations": 185724,
+      "row_permutation_sha256": "25da3c3a6cf09e550e1950cc3a6a9e67ea7085bc9c9ebb36d4a7430142069dfe",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-77"
+    },
+    {
+      "epoch": 78,
+      "loss": 9.717062950134277,
+      "val_loss": 9.885079383850098,
+      "seconds": 34.61885024997173,
+      "optimizer_iterations": 188136,
+      "row_permutation_sha256": "bc8b51b419292128319798e45bb9f1b846d5f91348f2bf3d0afb4c1c5c6b77ce",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-78"
+    },
+    {
+      "epoch": 79,
+      "loss": 9.71552848815918,
+      "val_loss": 9.934408187866211,
+      "seconds": 33.934472458960954,
+      "optimizer_iterations": 190548,
+      "row_permutation_sha256": "494e1d3205c887ac02347ce14befcc1b3acf5e7feb9e81a79ced95d0d9d844de",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-79"
+    },
+    {
+      "epoch": 80,
+      "loss": 9.715206146240234,
+      "val_loss": 9.97760009765625,
+      "seconds": 33.92390091705602,
+      "optimizer_iterations": 192960,
+      "row_permutation_sha256": "a98752e1da19315f9b3d41ecdf2019e0f263412b3ba29c174d69f6546331da41",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-80"
+    },
+    {
+      "epoch": 81,
+      "loss": 9.711943626403809,
+      "val_loss": 9.78753662109375,
+      "seconds": 33.90075454197358,
+      "optimizer_iterations": 195372,
+      "row_permutation_sha256": "5a3d0928fe4b115ef3af0387fe881704cd9fb0080d01f09394ebbb90ef9b86ab",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-81"
+    },
+    {
+      "epoch": 82,
+      "loss": 9.70764446258545,
+      "val_loss": 9.899106979370117,
+      "seconds": 34.45162854105001,
+      "optimizer_iterations": 197784,
+      "row_permutation_sha256": "3d19c71250bf07ba99aeffe90c15c669b7d6dd57e3a552193bf8793f9b4ff494",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-82"
+    },
+    {
+      "epoch": 83,
+      "loss": 9.706950187683105,
+      "val_loss": 9.837600708007812,
+      "seconds": 34.412323167023715,
+      "optimizer_iterations": 200196,
+      "row_permutation_sha256": "e6976ceb033b8a163c618d2ab2346925f8db84895731c9afa407c199616e2bb5",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-83"
+    },
+    {
+      "epoch": 84,
+      "loss": 9.711183547973633,
+      "val_loss": 9.933114051818848,
+      "seconds": 38.21046650002245,
+      "optimizer_iterations": 202608,
+      "row_permutation_sha256": "2ebe93b29220301140f4aef8664935ba2baee83dd7ca9b6a7b2934d23f7f403f",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-84"
+    },
+    {
+      "epoch": 85,
+      "loss": 9.707704544067383,
+      "val_loss": 9.7967529296875,
+      "seconds": 36.39449550001882,
+      "optimizer_iterations": 205020,
+      "row_permutation_sha256": "9da2072e806b9760fbfcfe9ef6b756b2c651554467052ec9322cf98a5ec5846c",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-85"
+    },
+    {
+      "epoch": 86,
+      "loss": 9.703438758850098,
+      "val_loss": 9.79353141784668,
+      "seconds": 34.49534025002504,
+      "optimizer_iterations": 207432,
+      "row_permutation_sha256": "90e12047e8f81879d8912a73157dbea7bc992d3109285fea0b0cfe94bb7d43e4",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-86"
+    },
+    {
+      "epoch": 87,
+      "loss": 9.704087257385254,
+      "val_loss": 9.766748428344727,
+      "seconds": 34.608547375013586,
+      "optimizer_iterations": 209844,
+      "row_permutation_sha256": "885c74cd5602b5117cef1f3b64f30e76ea6d28af4a1658399bbe00e12058f9c0",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-87"
+    },
+    {
+      "epoch": 88,
+      "loss": 9.70415210723877,
+      "val_loss": 9.84351921081543,
+      "seconds": 33.69285658397712,
+      "optimizer_iterations": 212256,
+      "row_permutation_sha256": "01370e34265f70971dc25555f773471bbe4682e93bed7a4c60e042e9eb047d89",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-88"
+    },
+    {
+      "epoch": 89,
+      "loss": 9.700830459594727,
+      "val_loss": 9.977696418762207,
+      "seconds": 33.87601895799162,
+      "optimizer_iterations": 214668,
+      "row_permutation_sha256": "14fcba97bc182d9b15323a861fdd458643d6e0233dbf71dc36a4bcb72bd5fc58",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-89"
+    },
+    {
+      "epoch": 90,
+      "loss": 9.702173233032227,
+      "val_loss": 9.75350284576416,
+      "seconds": 34.23139833396999,
+      "optimizer_iterations": 217080,
+      "row_permutation_sha256": "a378ac3a2a1d3eb9235781ebcbed95c1d37e5bc1ed7e0e54e781549ab119928e",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-90"
+    },
+    {
+      "epoch": 91,
+      "loss": 9.698811531066895,
+      "val_loss": 9.823931694030762,
+      "seconds": 33.60309487499762,
+      "optimizer_iterations": 219492,
+      "row_permutation_sha256": "e743da42869fa863d87b7e76cbf72040020116f0616f38e7fddcb68037fee702",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-91"
+    },
+    {
+      "epoch": 92,
+      "loss": 9.698607444763184,
+      "val_loss": 9.832324981689453,
+      "seconds": 33.24094354099361,
+      "optimizer_iterations": 221904,
+      "row_permutation_sha256": "d144e9f56796042f074d4aaef387d8f253a0fd2154933898f31883bd36f78ea7",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-92"
+    },
+    {
+      "epoch": 93,
+      "loss": 9.698580741882324,
+      "val_loss": 9.872221946716309,
+      "seconds": 33.543462667032145,
+      "optimizer_iterations": 224316,
+      "row_permutation_sha256": "52ac66e77deb03c54fe98bd3711068c0fe0c3594d77499aa75e6f21ad7a556da",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-93"
+    },
+    {
+      "epoch": 94,
+      "loss": 9.697030067443848,
+      "val_loss": 9.811613082885742,
+      "seconds": 33.85091612499673,
+      "optimizer_iterations": 226728,
+      "row_permutation_sha256": "4d164d0177454c60ffc960505e3e97a71a2f38b2aee55aacb91e12414e41f17d",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-94"
+    },
+    {
+      "epoch": 95,
+      "loss": 9.693746566772461,
+      "val_loss": 10.008801460266113,
+      "seconds": 34.09995445900131,
+      "optimizer_iterations": 229140,
+      "row_permutation_sha256": "0c028ece89a5ceaf5d779c3fd26aa4dcc9ab4dde2151f091c4cc90b8e94eca45",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-95"
+    },
+    {
+      "epoch": 96,
+      "loss": 9.694486618041992,
+      "val_loss": 9.869058609008789,
+      "seconds": 33.74773058301071,
+      "optimizer_iterations": 231552,
+      "row_permutation_sha256": "7a15fbaf6aee83ed926a0d56e4aa69cba3a3998b1f9521e4c1f83a20927fd713",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-96"
+    },
+    {
+      "epoch": 97,
+      "loss": 9.690034866333008,
+      "val_loss": 9.765664100646973,
+      "seconds": 34.348031333996914,
+      "optimizer_iterations": 233964,
+      "row_permutation_sha256": "71bba6e75d787f3686a26a382b10d4c701ca1029519130c51c45fac30a140d37",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-97"
+    },
+    {
+      "epoch": 98,
+      "loss": 9.694806098937988,
+      "val_loss": 9.726451873779297,
+      "seconds": 33.11696983297588,
+      "optimizer_iterations": 236376,
+      "row_permutation_sha256": "5217330c96bc0d112ffbe307c891b60bd5b8b2a29862ea8759d34b4e10de14c4",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-98"
+    },
+    {
+      "epoch": 99,
+      "loss": 9.692061424255371,
+      "val_loss": 9.793662071228027,
+      "seconds": 33.69901658402523,
+      "optimizer_iterations": 238788,
+      "row_permutation_sha256": "b9a412ea94fd4df0e07dbd980315c3ea144c5f0f37608fcfbe03663abcfeac67",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-99"
+    },
+    {
+      "epoch": 100,
+      "loss": 9.69419002532959,
+      "val_loss": 9.761689186096191,
+      "seconds": 33.40667762502562,
+      "optimizer_iterations": 241200,
+      "row_permutation_sha256": "5687e721822b5191b6928d6a7144f21695bc8292571148c86c2ba6aec5b54ba2",
+      "process_lifetime_peak_rss_bytes": 1041268736,
+      "checkpoint_prefix": "checkpoints/ckpt-100"
+    }
+  ],
+  "model_file": "trained_from_scratch.h5",
+  "model_sha256": "62d6e57556416de8b758731b8bc62a0621739d39d7b8ef1a5d4b01777298929c",
+  "ended_at": "2026-11-26T01:59:53.947736+08:00",
+  "training_session_seconds": 4077.321729541989
+}

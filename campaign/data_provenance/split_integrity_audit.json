@@ -1,0 +1,9 @@
+{
+  "scope": "raw_recording_sha256_audit",
+  "n_train_recordings": 6300,
+  "n_validation_recordings": 700,
+  "n_test_recordings": 2459,
+  "train_validation_sha_overlap": 0,
+  "train_test_sha_overlap": 0,
+  "validation_test_sha_overlap": 0
+}

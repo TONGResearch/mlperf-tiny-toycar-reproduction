@@ -1,0 +1,6 @@
+run_id,model_variant,condition,machine_id,n_normal,n_anomaly,n_failed,roc_auc,standardized_pauc_0_1,reference_roc_auc,reference_standardized_pauc_0_1,roc_auc_delta,standardized_pauc_delta,n_machine_ids
+20261125_mac-a_pretrained_development_01,keras_pretrained,original,01,350,264,0,0.8898484848484849,0.7520505809979494,0.8898484848484849,0.7520505809979494,0.0,0.0,
+20261125_mac-a_pretrained_development_01,keras_pretrained,original,02,350,265,0,0.9135202156334232,0.8245992339338912,0.9135202156334232,0.8245992339338912,0.0,0.0,
+20261125_mac-a_pretrained_development_01,keras_pretrained,original,03,350,265,0,0.7108679245283019,0.5822386154064406,0.7108679245283019,0.5822386154064406,0.0,0.0,
+20261125_mac-a_pretrained_development_01,keras_pretrained,original,04,350,265,0,0.9433530997304582,0.8285714285714285,0.9433530997304582,0.8285714285714285,0.0,0.0,
+20261125_mac-a_pretrained_development_01,keras_pretrained,original,macro,,,,0.8643974311851671,0.7468649647274275,0.8643974311851671,0.7468649647274275,0.0,0.0,4

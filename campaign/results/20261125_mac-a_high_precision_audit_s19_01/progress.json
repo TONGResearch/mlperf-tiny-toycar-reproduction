@@ -1,0 +1,21 @@
+{
+  "processed": 7000,
+  "failed": 0,
+  "elapsed_seconds": 91.96833445801167,
+  "maxima": {
+    "train": {
+      "algebra_max_abs": 1.8903101306477765e-11,
+      "absolute_score_error": 2.5700320684052258e-05,
+      "relative_score_error": 2.636243435831295e-06,
+      "relative_output_l2_error": 8.102617254636274e-06,
+      "max_abs_output_error": 0.00954533736152463
+    },
+    "validation": {
+      "algebra_max_abs": 9.166001291305292e-12,
+      "absolute_score_error": 1.804742517208524e-05,
+      "relative_score_error": 1.8452861696695205e-06,
+      "relative_output_l2_error": 4.325678197857145e-06,
+      "max_abs_output_error": 0.007564358251009651
+    }
+  }
+}

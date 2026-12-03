@@ -1,0 +1,5 @@
+{
+  "paired_core_sha256": "81e9d9d8854e9fc752806fc2fb8501beb11ea326af499abdaa94ab9bde312705",
+  "scope": "initial nearest-even v1 compared with installed native QUANTIZE; original results retained",
+  "tensorflow": "2.16.2"
+}

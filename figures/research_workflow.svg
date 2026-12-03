@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" role="img" aria-labelledby="title desc">
+<title id="title">ToyCar research workflow and current embedded phase</title>
+<desc id="desc">Completed host work: source and training, numerical audit, and paired FP32/INT8 evaluation. Current work: STM32F407 bring-up, numerical agreement and resource measurements; board results remain unverified.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/></marker></defs>
+<rect width="1200" height="460" rx="16" fill="#f8fafc"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34" y="45" font-size="25" font-weight="700" fill="#0f172a">An auditable path from reference code to embedded inference</text>
+<text x="34" y="83" font-size="19" font-weight="700" fill="#0f766e">COMPLETED · host-side computational campaign</text>
+<g fill="#fff" stroke="#cbd5e1" stroke-width="2">
+<rect x="34" y="103" width="345" height="135" rx="10"/>
+<rect x="427" y="103" width="345" height="135" rx="10"/>
+<rect x="820" y="103" width="345" height="135" rx="10"/>
+</g>
+<g fill="#0f172a" font-size="23" font-weight="700">
+<text x="54" y="140">Reference and training</text><text x="447" y="140">Numerical audit</text><text x="840" y="140">Paired evaluation</text>
+</g>
+<g fill="#475569" font-size="20">
+<text x="54" y="177">Pinned source and data identity</text><text x="54" y="208">3 seeds × 100 epochs</text>
+<text x="447" y="177">Dense/BatchNorm conversion</text><text x="447" y="208">Native integer input checks</text>
+<text x="840" y="177">2,459 source recordings</text><text x="840" y="208">FP32/INT8 · noise · calibration</text>
+</g>
+<g stroke="#64748b" stroke-width="3" marker-end="url(#arrow)"><path d="M383 169 H418"/><path d="M776 169 H811"/></g>
+<text x="34" y="280" font-size="19" font-weight="700" fill="#92400e">IN PROGRESS · STM32F407 deployment · updated 3 December 2026</text>
+<rect x="34" y="300" width="1131" height="107" rx="10" fill="#fffbeb" stroke="#e8c46b" stroke-width="2"/>
+<text x="54" y="337" font-size="23" font-weight="700" fill="#78350f">Board bring-up → fixed-vector agreement → Flash/RAM and invocation timing</text>
+<text x="54" y="376" font-size="20" fill="#78350f">Target: ALIENTEK Explorer STM32F407ZGT6 · measured board results pending verification</text>
+<text x="34" y="438" font-size="18" fill="#64748b">Frozen host artifacts remain separate from future hardware runs. No MCU or energy result is claimed.</text>
+</g></svg>

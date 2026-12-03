@@ -1,0 +1,320 @@
+[
+  {
+    "run_id": "20261125_mac-a_paired_noise_s17_01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_10db",
+    "machine_id": "01",
+    "n_normal": 350,
+    "n_anomaly": 264,
+    "n_failed": 0,
+    "roc_auc": 0.6636471861471861,
+    "standardized_pauc_0_1": 0.5083162451583504
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s17_01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_10db",
+    "machine_id": "02",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.7365175202156334,
+    "standardized_pauc_0_1": 0.5166406582493971
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s17_01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_10db",
+    "machine_id": "03",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.5434609164420485,
+    "standardized_pauc_0_1": 0.5113065683075614
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s17_01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_10db",
+    "machine_id": "04",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.6678598382749327,
+    "standardized_pauc_0_1": 0.5229394240317775
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s17_01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_20db",
+    "machine_id": "01",
+    "n_normal": 350,
+    "n_anomaly": 264,
+    "n_failed": 0,
+    "roc_auc": 0.7298376623376623,
+    "standardized_pauc_0_1": 0.6057188425609479
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s17_01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_20db",
+    "machine_id": "02",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.8238706199460917,
+    "standardized_pauc_0_1": 0.7002695417789757
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s17_01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_20db",
+    "machine_id": "03",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.6120107816711591,
+    "standardized_pauc_0_1": 0.525890197191091
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s17_01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_20db",
+    "machine_id": "04",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.7595363881401618,
+    "standardized_pauc_0_1": 0.6049936161157611
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s17_01",
+    "model_variant": "fp32",
+    "condition": "original",
+    "machine_id": "01",
+    "n_normal": 350,
+    "n_anomaly": 264,
+    "n_failed": 0,
+    "roc_auc": 0.9097294372294372,
+    "standardized_pauc_0_1": 0.7544998860788334
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s17_01",
+    "model_variant": "fp32",
+    "condition": "original",
+    "machine_id": "02",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.9217035040431267,
+    "standardized_pauc_0_1": 0.8252234359483615
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s17_01",
+    "model_variant": "fp32",
+    "condition": "original",
+    "machine_id": "03",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.7699083557951483,
+    "standardized_pauc_0_1": 0.6031777557100297
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s17_01",
+    "model_variant": "fp32",
+    "condition": "original",
+    "machine_id": "04",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.9588355795148248,
+    "standardized_pauc_0_1": 0.8526315789473684
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s17_01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_10db",
+    "machine_id": "01",
+    "n_normal": 350,
+    "n_anomaly": 264,
+    "n_failed": 0,
+    "roc_auc": 0.6293614718614718,
+    "standardized_pauc_0_1": 0.5041581225791752
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s17_01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_10db",
+    "machine_id": "02",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.697067385444744,
+    "standardized_pauc_0_1": 0.5178890622783373
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s17_01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_10db",
+    "machine_id": "03",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.5348679245283019,
+    "standardized_pauc_0_1": 0.5098879273655837
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s17_01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_10db",
+    "machine_id": "04",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.5944150943396227,
+    "standardized_pauc_0_1": 0.5197049226840686
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s17_01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_20db",
+    "machine_id": "01",
+    "n_normal": 350,
+    "n_anomaly": 264,
+    "n_failed": 0,
+    "roc_auc": 0.7415584415584415,
+    "standardized_pauc_0_1": 0.5901686033264981
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s17_01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_20db",
+    "machine_id": "02",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.8255849056603773,
+    "standardized_pauc_0_1": 0.6717264860263867
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s17_01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_20db",
+    "machine_id": "03",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.6042371967654987,
+    "standardized_pauc_0_1": 0.5274790750461058
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s17_01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_20db",
+    "machine_id": "04",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.8066846361185984,
+    "standardized_pauc_0_1": 0.6075471698113207
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s17_01",
+    "model_variant": "int8",
+    "condition": "original",
+    "machine_id": "01",
+    "n_normal": 350,
+    "n_anomaly": 264,
+    "n_failed": 0,
+    "roc_auc": 0.8708116883116883,
+    "standardized_pauc_0_1": 0.716222374117111
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s17_01",
+    "model_variant": "int8",
+    "condition": "original",
+    "machine_id": "02",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.8995256064690027,
+    "standardized_pauc_0_1": 0.8113207547169812
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s17_01",
+    "model_variant": "int8",
+    "condition": "original",
+    "machine_id": "03",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.7067924528301887,
+    "standardized_pauc_0_1": 0.5916016456234927
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s17_01",
+    "model_variant": "int8",
+    "condition": "original",
+    "machine_id": "04",
+    "n_normal": 350,
+    "n_anomaly": 265,
+    "n_failed": 0,
+    "roc_auc": 0.946566037735849,
+    "standardized_pauc_0_1": 0.8280039721946375
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s17_01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_10db",
+    "machine_id": "macro",
+    "n_machine_ids": 4,
+    "roc_auc": 0.6528713652699502,
+    "standardized_pauc_0_1": 0.5148007239367716
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s17_01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_20db",
+    "machine_id": "macro",
+    "n_machine_ids": 4,
+    "roc_auc": 0.7313138630237688,
+    "standardized_pauc_0_1": 0.6092180494116939
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s17_01",
+    "model_variant": "fp32",
+    "condition": "original",
+    "machine_id": "macro",
+    "n_machine_ids": 4,
+    "roc_auc": 0.8900442191456343,
+    "standardized_pauc_0_1": 0.7588831641711482
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s17_01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_10db",
+    "machine_id": "macro",
+    "n_machine_ids": 4,
+    "roc_auc": 0.6139279690435351,
+    "standardized_pauc_0_1": 0.5129100087267913
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s17_01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_20db",
+    "machine_id": "macro",
+    "n_machine_ids": 4,
+    "roc_auc": 0.744516295025729,
+    "standardized_pauc_0_1": 0.5992303335525778
+  },
+  {
+    "run_id": "20261125_mac-a_paired_noise_s17_01",
+    "model_variant": "int8",
+    "condition": "original",
+    "machine_id": "macro",
+    "n_machine_ids": 4,
+    "roc_auc": 0.8559239463366821,
+    "standardized_pauc_0_1": 0.7367871866630555
+  }
+]

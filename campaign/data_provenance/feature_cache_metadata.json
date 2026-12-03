@@ -1,0 +1,22 @@
+{
+  "status": "complete",
+  "source_spec_sha256": "5527b03972c832684a68a8a639cfbae4075900d066b2dc7957d6d9aed9704c59",
+  "cache_sha256": "13e2bd85c7f8da9d1d10f12d11bcae996b49b7c3309a7afafe44c8dfc8e5c94c",
+  "cache_file": "data/features/toycar_train_fp32.npy",
+  "shape": [
+    1372000,
+    640
+  ],
+  "dtype": "float32",
+  "cache_array_bytes": 3512320000,
+  "n_recordings": 7000,
+  "n_test_recordings": 0,
+  "train_row_stop": 1234800,
+  "validation_row_start": 1234800,
+  "validation_protocol": "same_final_10_percent_array_rows_as_reference",
+  "train_recording_count": 6300,
+  "validation_recording_count": 700,
+  "last_train_recording": "normal_id_07_00000299.wav",
+  "first_validation_recording": "normal_id_07_00000300.wav",
+  "training_manifest_sha256": "a93dc6cb5c0a7dca6674f0c19aad42a49228bf1487c6877902b9d47607aeee43"
+}

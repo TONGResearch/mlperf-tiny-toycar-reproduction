@@ -1,0 +1,19 @@
+name: Verify published research artifacts
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Recompute frozen metrics and verify published files
+        run: python3 campaign/verify_campaign.py --package campaign --output "$RUNNER_TEMP/toycar-review.json"
+      - name: Check metric and protocol edge cases
+        run: python3 -m unittest discover -s campaign/project/scripts -p test_metrics.py -v

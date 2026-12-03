@@ -1,0 +1,52 @@
+{
+  "protocol_id": "MAC-A-preflight-001",
+  "state": "planned_smoke_protocol_not_completed_evaluation",
+  "upstream_commit": "4addd0fa08d216e20637637874e084895f289da4",
+  "source_acquisition_complete": false,
+  "environment_route": "python312_tf2162_legacykeras216_compatibility_migration",
+  "feature_equivalence_to_original_dependencies_verified": false,
+  "intended_sample_selection": {
+    "source_record": "3678171",
+    "archive": "dev_data_ToyCar.zip",
+    "archive_bytes": 1816443231,
+    "archive_md5": "4dec75ca8d9f666aa9e4c1894a740501",
+    "archive_checksum_verified": false,
+    "split": "test",
+    "machine_ids": ["01", "02", "03", "04"],
+    "per_id": "first_lexicographic_normal_and_anomaly",
+    "n_recordings": 8,
+    "purpose": "pipeline_smoke_only_no_benchmark_claim"
+  },
+  "features": {
+    "n_mels": 128,
+    "frames": 5,
+    "n_fft": 1024,
+    "hop_length": 512,
+    "power": 2.0,
+    "mel_crop": [50, 250],
+    "expected_shape_for_standard_clip": [196, 640]
+  },
+  "pass_conditions": [
+    "audio_member_crc_and_sha256_verified",
+    "all_features_and_outputs_finite",
+    "expected_feature_shape",
+    "repeat_inference_identical_on_same_inputs",
+    "one_valid_score_per_recording",
+    "no_silent_failure_or_default_zero_score"
+  ],
+  "complete_evaluation_gates": [
+    "complete_source_and_model_provenance",
+    "locked_dependency_environment_and_pip_check",
+    "metric_crosscheck_against_sklearn_not_skipped",
+    "feature_migration_comparison",
+    "full_evaluation_manifest",
+    "float_conversion_and_integer_io_checks_before_quantization_claims"
+  ],
+  "training_resource_estimate": {
+    "assumed_normal_recordings": 7000,
+    "assumed_vectors_per_recording": 196,
+    "dimensions": 640,
+    "original_float64_feature_array_bytes": 7024640000,
+    "note": "Estimate only. Excludes copies, TensorFlow and OS memory; verify actual counts. Do not allocate this array blindly on the 8-GiB Mac."
+  }
+}

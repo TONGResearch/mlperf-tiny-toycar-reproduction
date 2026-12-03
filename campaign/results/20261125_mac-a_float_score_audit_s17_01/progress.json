@@ -1,0 +1,11 @@
+{
+  "processed": 6300,
+  "n_failed": 3,
+  "elapsed_seconds": 75.46723637502873,
+  "maxima": {
+    "absolute_score_error": 4.7627026200203204e-05,
+    "relative_score_error": 4.77789402664603e-06,
+    "relative_output_l2_error": 1.731496314762646e-05,
+    "max_abs_output_error": 0.024999618530273438
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "protocol_id": "training_informed_score_stability_v1",
+  "created_at": "2026-11-25T21:46:59.342971+08:00",
+  "status": "frozen_before_audit",
+  "source_float_run": "20261125_mac-a_retrained_float_gate_s17_01",
+  "precision_run": "20261125_mac-a_retrained_precision_s17_01",
+  "scope": "6300_normal_training_recordings_including_6286_not_in_diagnostic",
+  "limits": {
+    "max_absolute_recording_score_error": 0.001,
+    "max_relative_recording_score_error": 0.0001,
+    "max_relative_output_l2_error": 1e-05
+  },
+  "rationale": "Score error <0.01 percent with absolute cap 0.001; output relative L2 <=1e-5. Chosen after 14 training-only precision probes, before broad audit and INT8/test comparison.",
+  "strict_elementwise_gate": "failed_preserved_not_overridden",
+  "not_original_preregistered_acceptance": true,
+  "test_or_validation_inputs_used": 0,
+  "model_sha256": "00984d0932a38ed5aff9c56a4912ea0638942b6e2e8e64dd366c8edd08553d92",
+  "fp32_tflite_sha256": "56f444622bacc2656b358d8a4f0d0ac155a343f278abc1d571a6ccc3ca366707",
+  "script_sha256": "1f700f870d4cce647581bf9514aa7256b6be53d3d8386aba221ce10be981e334",
+  "manifest_sha256": "a93dc6cb5c0a7dca6674f0c19aad42a49228bf1487c6877902b9d47607aeee43",
+  "delegate": "default_XNNPACK_when_available",
+  "threads": 1,
+  "tflite_batch": 1
+}

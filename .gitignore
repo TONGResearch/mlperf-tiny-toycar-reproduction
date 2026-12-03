@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+local_runs/
+*.receipt.json
+*.wav
+*.zip
+*.tar.gz

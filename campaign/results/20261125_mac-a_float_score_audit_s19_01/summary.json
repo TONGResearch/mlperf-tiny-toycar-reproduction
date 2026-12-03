@@ -1,0 +1,32 @@
+{
+  "status": "completed",
+  "score_qualification_passed": false,
+  "n_recordings": 6300,
+  "n_outside_initial_diagnostic": 6286,
+  "failed_recordings": [
+    "normal_id_02_00000154.wav",
+    "normal_id_02_00000481.wav",
+    "normal_id_02_00000569.wav",
+    "normal_id_02_00000740.wav",
+    "normal_id_02_00000905.wav",
+    "normal_id_03_00000384.wav",
+    "normal_id_03_00000672.wav",
+    "normal_id_03_00000924.wav"
+  ],
+  "limits": {
+    "max_absolute_recording_score_error": 0.001,
+    "max_relative_recording_score_error": 0.0001,
+    "max_relative_output_l2_error": 1e-05
+  },
+  "maxima": {
+    "absolute_score_error": 4.007950134976568e-05,
+    "relative_score_error": 4.039966278842948e-06,
+    "relative_output_l2_error": 1.480363077120509e-05,
+    "max_abs_output_error": 0.016678810119628906
+  },
+  "elapsed_seconds": 84.70436833397252,
+  "strict_elementwise_gate_passed": false,
+  "scope_warning": "task-score stability qualification; not elementwise equivalence or original preregistration",
+  "model_sha256": "62d6e57556416de8b758731b8bc62a0621739d39d7b8ef1a5d4b01777298929c",
+  "fp32_tflite_sha256": "9f2f83a58ba189d7782437fb6a6eee846e0256951fb9859f0849315e1d242446"
+}

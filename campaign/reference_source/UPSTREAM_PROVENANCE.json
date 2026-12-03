@@ -1,0 +1,22 @@
+{
+  "commit": "4addd0fa08d216e20637637874e084895f289da4",
+  "scope": "selected fixed anomaly_detection source files; not a Git checkout",
+  "sha256": {
+    "prepare_training_env.sh": "80310557458d3122eadf985f2d0323bc0be99ec7a9268e9d041b27bbefe66e4c",
+    "train.sh": "b191931446e7c4a05b4a382b62f14a24d29781fb353cd722ef30cbab79621949",
+    "01_test.py": "d5cab6e459f94aa33fa571e1ed415f49ba813f4f74bc40e1c882d01552f53bc8",
+    "requirements.txt": "f5c447dcd191f184abb3fdaded7f17cd1b8658c83a6e1abe5eee3bc4a927d3fb",
+    "03_tflite_test.py": "dba082e38c1c8ecec4abab6f234dce88db5447e0a56e1fb4132edff409c385af",
+    "convert_to_tflite.sh": "8e4cfdcda650f567d0a0d46b28b6aad7a0ff2c79a3543beb9ce3fd2e18d4ea6a",
+    "02_convert.py": "1c09b3361c6526f3dc969e26afa5aadd8bc11430251bf30d69dc951658959ac9",
+    "00_train.py": "8c3b50c012a95e33eb77c15c501182ce325a06810a53f03dcbc5dd31b600ead9",
+    "README.md": "ef6e1ce27920e801bed8a74625baeffc74d11f95505bf3ba4ae0804811b7efd4",
+    "common.py": "061f809bb231f41549acbbfec6573e056e456c9f8644c309c13026481e768d72",
+    "get_dataset.sh": "487b1b264d6de0c140be5a16eb74f29747ff1a3622afbe8a88403f26eb2a87a0",
+    "calibration.txt": "f6b2a371295165c1b977aa6289d93bba7b50f2c1161267886426f0280a58dd3f",
+    "baseline.yaml": "6c346f4e997252bdda1241ba304d9cfd7cfbc18f3a3b92146d8124513c94bff0",
+    "eval_functions_eembc.py": "64be48b7cfe4ca1157f01227f3122ee1760c8c5509c6875cacaab8ff931b22d1",
+    "keras_model.py": "261eb19019522a0aed6bde1a9528165e0cb69395625b4073544a30878b8563a4",
+    "convert_dataset.py": "3df28c0957e820c1138bc7b37649365be6f6045da323cafedecebc4292a5d0d2"
+  }
+}

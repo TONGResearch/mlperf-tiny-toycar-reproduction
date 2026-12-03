@@ -1,0 +1,56 @@
+[
+  {
+    "name": "ad01.h5",
+    "bytes": 3411016,
+    "git_blob_sha1": "39c4d9996355ef88a0ac5ed1a955d6ce95fd4732",
+    "sha256": "651a62de1b7facd68d1269373992a2d09ffd28e6a816935d4834fcc558bde512",
+    "source_url": "https://raw.githubusercontent.com/mlcommons/tiny/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection/trained_models/ad01.h5",
+    "source_commit": "4addd0fa08d216e20637637874e084895f289da4",
+    "verified": true
+  },
+  {
+    "name": "ad01.h5.md5",
+    "bytes": 42,
+    "git_blob_sha1": "c1df5e4e38d40be8560bb60677236abfd467c220",
+    "sha256": "f1c1d82a8cd5011ee01f7e7d10c917466e96fad1363fe08633e8e28d53088feb",
+    "source_url": "https://raw.githubusercontent.com/mlcommons/tiny/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection/trained_models/ad01.h5.md5",
+    "source_commit": "4addd0fa08d216e20637637874e084895f289da4",
+    "verified": true
+  },
+  {
+    "name": "ad01_fp32.tflite",
+    "bytes": 1067648,
+    "git_blob_sha1": "18675df4a5ac167ec529e836eb988645b1d48218",
+    "sha256": "c66636f4d7f8af8b10518e7be750a22c9d8d46ec97326b40b0d94c097e0aad9b",
+    "source_url": "https://raw.githubusercontent.com/mlcommons/tiny/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection/trained_models/ad01_fp32.tflite",
+    "source_commit": "4addd0fa08d216e20637637874e084895f289da4",
+    "verified": true
+  },
+  {
+    "name": "ad01_fp32.tflite.md5",
+    "bytes": 51,
+    "git_blob_sha1": "6ac82fcc7e819368926fed1b62c6cf3b8eb8f5db",
+    "sha256": "493e621f501848b95358a3d4f34e56bc730db0ed96cca92560bf71ced1b98499",
+    "source_url": "https://raw.githubusercontent.com/mlcommons/tiny/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection/trained_models/ad01_fp32.tflite.md5",
+    "source_commit": "4addd0fa08d216e20637637874e084895f289da4",
+    "verified": true
+  },
+  {
+    "name": "ad01_int8.tflite",
+    "bytes": 276976,
+    "git_blob_sha1": "55f35b7f3ddecfbac94e0e85258620823a2cd97a",
+    "sha256": "87cf24194ef93d1d9b11a591d805526b98008e351655d29883c825c9c106ba24",
+    "source_url": "https://raw.githubusercontent.com/mlcommons/tiny/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection/trained_models/ad01_int8.tflite",
+    "source_commit": "4addd0fa08d216e20637637874e084895f289da4",
+    "verified": true
+  },
+  {
+    "name": "ad01_int8.tflite.md5",
+    "bytes": 51,
+    "git_blob_sha1": "1067eafe8aafeebc8ddd1226d60c389e6553fe7f",
+    "sha256": "c1ca196b957a0c41717bc7b9eb8faf0b38da052f333490ca1fe9a669f650fd22",
+    "source_url": "https://raw.githubusercontent.com/mlcommons/tiny/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection/trained_models/ad01_int8.tflite.md5",
+    "source_commit": "4addd0fa08d216e20637637874e084895f289da4",
+    "verified": true
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "scope": "Mac_CPU_TFLite_runtime_only",
+  "threads": 1,
+  "batch_size": 1,
+  "warmup_per_variant": 200,
+  "measured_per_variant": 5000,
+  "blocks": 10,
+  "calls_per_block": 500,
+  "order": "alternate_first_variant_each_block",
+  "timer": "perf_counter_ns",
+  "timed_operations": "set_tensor + invoke + get_tensor",
+  "excluded": "feature extraction, external quantization, dequantization and score calculation",
+  "delegate": "default_XNNPACK_when_available",
+  "script_sha256": "ebf421bd726939db8472296cb403c42609bf7fe81f262b2a7388699ab4172abd"
+}

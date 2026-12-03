@@ -1,0 +1,35 @@
+[
+  {
+    "condition": "original",
+    "n_recordings": 2459,
+    "n_silent_unchanged": 0,
+    "achieved_snr_min_db": null,
+    "achieved_snr_max_db": null,
+    "max_waveform_peak_abs": 0.251190185546875,
+    "n_waveforms_outside_pcm_unit_range": 0,
+    "mean_fraction_outside_pcm_unit_range": 0.0,
+    "clipping_applied": false
+  },
+  {
+    "condition": "extra_awgn_20db",
+    "n_recordings": 2459,
+    "n_silent_unchanged": 0,
+    "achieved_snr_min_db": 19.999999980794612,
+    "achieved_snr_max_db": 20.000000018241305,
+    "max_waveform_peak_abs": 0.2520262897014618,
+    "n_waveforms_outside_pcm_unit_range": 0,
+    "mean_fraction_outside_pcm_unit_range": 0.0,
+    "clipping_applied": false
+  },
+  {
+    "condition": "extra_awgn_10db",
+    "n_recordings": 2459,
+    "n_silent_unchanged": 0,
+    "achieved_snr_min_db": 9.99999999268669,
+    "achieved_snr_max_db": 10.000000006005681,
+    "max_waveform_peak_abs": 0.2629717290401459,
+    "n_waveforms_outside_pcm_unit_range": 0,
+    "mean_fraction_outside_pcm_unit_range": 0.0,
+    "clipping_applied": false
+  }
+]

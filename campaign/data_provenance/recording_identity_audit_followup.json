@@ -1,0 +1,17 @@
+{
+  "train": {
+    "recordings": 6300,
+    "unique_raw_sha256": 6300,
+    "duplicate_sha256_groups": 0
+  },
+  "validation": {
+    "recordings": 700,
+    "unique_raw_sha256": 700,
+    "duplicate_sha256_groups": 0
+  },
+  "test": {
+    "recordings": 2459,
+    "unique_raw_sha256": 2459,
+    "duplicate_sha256_groups": 0
+  }
+}

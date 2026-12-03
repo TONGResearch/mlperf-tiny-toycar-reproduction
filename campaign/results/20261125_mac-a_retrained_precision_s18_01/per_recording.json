@@ -1,0 +1,562 @@
+[
+  {
+    "recording_id": "normal_id_01_00000000.wav",
+    "variants": {
+      "float64_fold_algebra": {
+        "max_abs_error": 9.947598300641403e-13,
+        "output_rmse": 2.7422176921161242e-14,
+        "relative_output_l2_error": 9.22118668508037e-16,
+        "score_abs_error": 1.7763568394002505e-15,
+        "score_relative_error": 1.7108057721749955e-16
+      },
+      "keras_fp32_record_batch": {
+        "max_abs_error": 0.0004547693646586026,
+        "output_rmse": 1.3452802925805908e-05,
+        "relative_output_l2_error": 4.523740313290871e-07,
+        "score_abs_error": 9.045979929567238e-07,
+        "score_relative_error": 8.712165447404086e-08
+      },
+      "keras_fp32_single_row_graph": {
+        "max_abs_error": 0.0006557992878661878,
+        "output_rmse": 1.6875561248143575e-05,
+        "relative_output_l2_error": 5.674702673388273e-07,
+        "score_abs_error": 1.1462282287766357e-06,
+        "score_relative_error": 1.1039301487887261e-07
+      },
+      "corrected_fp32_tflite": {
+        "max_abs_error": 0.0002590707722411878,
+        "output_rmse": 8.68290175555222e-06,
+        "relative_output_l2_error": 2.919777605051226e-07,
+        "score_abs_error": 1.921995913534147e-07,
+        "score_relative_error": 1.8510704775292507e-08
+      },
+      "keras_single_vs_record_batch": {
+        "max_abs_error": 0.0008473396301269531,
+        "output_rmse": 2.5843119525697618e-05,
+        "relative_output_l2_error": 8.690199759800434e-07,
+        "score_abs_error": 2.0508262217333595e-06,
+        "score_relative_error": 1.9751465214511018e-07
+      }
+    }
+  },
+  {
+    "recording_id": "normal_id_01_00000500.wav",
+    "variants": {
+      "float64_fold_algebra": {
+        "max_abs_error": 5.710987238671805e-13,
+        "output_rmse": 2.3181460754004368e-14,
+        "relative_output_l2_error": 7.816240319467434e-16,
+        "score_abs_error": 1.7763568394002505e-15,
+        "score_relative_error": 1.7788588012438995e-16
+      },
+      "keras_fp32_record_batch": {
+        "max_abs_error": 0.00018472590244833498,
+        "output_rmse": 8.828370562802917e-06,
+        "relative_output_l2_error": 2.976717760819258e-07,
+        "score_abs_error": 1.0038840319026576e-06,
+        "score_relative_error": 1.0052979817845501e-07
+      },
+      "keras_fp32_single_row_graph": {
+        "max_abs_error": 0.00018236278416239315,
+        "output_rmse": 5.637993441139124e-06,
+        "relative_output_l2_error": 1.9009980485337735e-07,
+        "score_abs_error": 7.092690168519766e-08,
+        "score_relative_error": 7.1026800758271584e-09
+      },
+      "corrected_fp32_tflite": {
+        "max_abs_error": 0.00033882022975362247,
+        "output_rmse": 1.1931902116782916e-05,
+        "relative_output_l2_error": 4.0231552015990936e-07,
+        "score_abs_error": 4.6201531134215656e-07,
+        "score_relative_error": 4.626660503460101e-08
+      },
+      "keras_single_vs_record_batch": {
+        "max_abs_error": 0.00027370452880859375,
+        "output_rmse": 1.124524154093914e-05,
+        "relative_output_l2_error": 3.791630085776042e-07,
+        "score_abs_error": 9.3295713021746e-07,
+        "score_relative_error": 9.342710871041948e-08
+      }
+    }
+  },
+  {
+    "recording_id": "normal_id_02_00000000.wav",
+    "variants": {
+      "float64_fold_algebra": {
+        "max_abs_error": 4.0891734442993766e-12,
+        "output_rmse": 7.030108751279011e-14,
+        "relative_output_l2_error": 2.346635749047872e-15,
+        "score_abs_error": 3.552713678800501e-15,
+        "score_relative_error": 3.543576250566112e-16
+      },
+      "keras_fp32_record_batch": {
+        "max_abs_error": 0.0006445012371232295,
+        "output_rmse": 2.0411763601316237e-05,
+        "relative_output_l2_error": 6.813404438337968e-07,
+        "score_abs_error": 6.52853302085532e-07,
+        "score_relative_error": 6.511741912044648e-08
+      },
+      "keras_fp32_single_row_graph": {
+        "max_abs_error": 0.0007818084774129375,
+        "output_rmse": 1.853186250991837e-05,
+        "relative_output_l2_error": 6.185897345372179e-07,
+        "score_abs_error": 2.2227863460955177e-07,
+        "score_relative_error": 2.217069434305237e-08
+      },
+      "corrected_fp32_tflite": {
+        "max_abs_error": 0.000730697127134583,
+        "output_rmse": 1.9530914470410377e-05,
+        "relative_output_l2_error": 6.51937882177473e-07,
+        "score_abs_error": 1.2306090191316343e-07,
+        "score_relative_error": 1.2274439451590245e-08
+      },
+      "keras_single_vs_record_batch": {
+        "max_abs_error": 0.001071929931640625,
+        "output_rmse": 2.917310273635144e-05,
+        "relative_output_l2_error": 9.737922487770965e-07,
+        "score_abs_error": 4.305746674759803e-07,
+        "score_relative_error": 4.294672757397418e-08
+      }
+    }
+  },
+  {
+    "recording_id": "normal_id_02_00000500.wav",
+    "variants": {
+      "float64_fold_algebra": {
+        "max_abs_error": 1.808331262509455e-12,
+        "output_rmse": 3.170162161769917e-14,
+        "relative_output_l2_error": 1.1223677472403296e-15,
+        "score_abs_error": 0.0,
+        "score_relative_error": 0.0
+      },
+      "keras_fp32_record_batch": {
+        "max_abs_error": 0.0012658118716011302,
+        "output_rmse": 2.5164259789885047e-05,
+        "relative_output_l2_error": 8.909182600165521e-07,
+        "score_abs_error": 1.1707009441863647e-06,
+        "score_relative_error": 1.1478438433334703e-07
+      },
+      "keras_fp32_single_row_graph": {
+        "max_abs_error": 0.0005715369692573802,
+        "output_rmse": 1.0895816231041108e-05,
+        "relative_output_l2_error": 3.857566929872954e-07,
+        "score_abs_error": 1.8928591494216107e-07,
+        "score_relative_error": 1.8559024247401226e-08
+      },
+      "corrected_fp32_tflite": {
+        "max_abs_error": 0.0011284827700386302,
+        "output_rmse": 2.072524980244983e-05,
+        "relative_output_l2_error": 7.337590553658544e-07,
+        "score_abs_error": 8.49748298392683e-07,
+        "score_relative_error": 8.331575690075317e-08
+      },
+      "keras_single_vs_record_batch": {
+        "max_abs_error": 0.00081634521484375,
+        "output_rmse": 2.201808843457569e-05,
+        "relative_output_l2_error": 7.795309503814775e-07,
+        "score_abs_error": 1.3599868591285258e-06,
+        "score_relative_error": 1.3334342388649108e-07
+      }
+    }
+  },
+  {
+    "recording_id": "normal_id_03_00000000.wav",
+    "variants": {
+      "float64_fold_algebra": {
+        "max_abs_error": 9.308109838457312e-13,
+        "output_rmse": 4.527796515105495e-14,
+        "relative_output_l2_error": 1.3396600311797537e-15,
+        "score_abs_error": 1.7763568394002505e-15,
+        "score_relative_error": 1.5812904873364624e-16
+      },
+      "keras_fp32_record_batch": {
+        "max_abs_error": 0.0012372394935873388,
+        "output_rmse": 3.745137382559181e-05,
+        "relative_output_l2_error": 1.1080910650364691e-06,
+        "score_abs_error": 2.9387329902874626e-08,
+        "score_relative_error": 2.6160230981137552e-09
+      },
+      "keras_fp32_single_row_graph": {
+        "max_abs_error": 0.00045554797321045726,
+        "output_rmse": 1.658848137206219e-05,
+        "relative_output_l2_error": 4.908110467858307e-07,
+        "score_abs_error": 8.594392042482468e-07,
+        "score_relative_error": 7.650619560091413e-08
+      },
+      "corrected_fp32_tflite": {
+        "max_abs_error": 0.0009142497642251612,
+        "output_rmse": 2.6838450959227998e-05,
+        "relative_output_l2_error": 7.940816229021236e-07,
+        "score_abs_error": 2.0842526513575876e-06,
+        "score_relative_error": 1.855375461560029e-07
+      },
+      "keras_single_vs_record_batch": {
+        "max_abs_error": 0.00131988525390625,
+        "output_rmse": 4.8019346614622484e-05,
+        "relative_output_l2_error": 1.4207704858701542e-06,
+        "score_abs_error": 8.300518743453722e-07,
+        "score_relative_error": 7.389017269609878e-08
+      }
+    }
+  },
+  {
+    "recording_id": "normal_id_03_00000500.wav",
+    "variants": {
+      "float64_fold_algebra": {
+        "max_abs_error": 1.021405182655144e-12,
+        "output_rmse": 2.6891680107888985e-14,
+        "relative_output_l2_error": 8.530972426761051e-16,
+        "score_abs_error": 0.0,
+        "score_relative_error": 0.0
+      },
+      "keras_fp32_record_batch": {
+        "max_abs_error": 0.0012736828681751966,
+        "output_rmse": 2.9349379289318648e-05,
+        "relative_output_l2_error": 9.310639738953221e-07,
+        "score_abs_error": 4.4608247407040835e-07,
+        "score_relative_error": 4.3893204128543404e-08
+      },
+      "keras_fp32_single_row_graph": {
+        "max_abs_error": 0.0006031306144520521,
+        "output_rmse": 1.1293376804664195e-05,
+        "relative_output_l2_error": 3.58265031188399e-07,
+        "score_abs_error": 1.572004624250667e-07,
+        "score_relative_error": 1.5468063390528518e-08
+      },
+      "corrected_fp32_tflite": {
+        "max_abs_error": 0.00019974395067245965,
+        "output_rmse": 1.0743006989611933e-05,
+        "relative_output_l2_error": 3.408053942378794e-07,
+        "score_abs_error": 9.67714138155884e-07,
+        "score_relative_error": 9.522022646747017e-08
+      },
+      "keras_single_vs_record_batch": {
+        "max_abs_error": 0.0008878707885742188,
+        "output_rmse": 2.7623063142726192e-05,
+        "relative_output_l2_error": 8.762992544435367e-07,
+        "score_abs_error": 2.8888201164534166e-07,
+        "score_relative_error": 2.8425141985685448e-08
+      }
+    }
+  },
+  {
+    "recording_id": "normal_id_04_00000000.wav",
+    "variants": {
+      "float64_fold_algebra": {
+        "max_abs_error": 1.4237500067793007e-12,
+        "output_rmse": 3.802041681604573e-14,
+        "relative_output_l2_error": 1.337110874187875e-15,
+        "score_abs_error": 5.329070518200751e-15,
+        "score_relative_error": 5.39328672499922e-16
+      },
+      "keras_fp32_record_batch": {
+        "max_abs_error": 0.0019189075988990112,
+        "output_rmse": 4.49737654881563e-05,
+        "relative_output_l2_error": 1.5816478598417317e-06,
+        "score_abs_error": 3.2465792436653373e-06,
+        "score_relative_error": 3.2857010761475274e-07
+      },
+      "keras_fp32_single_row_graph": {
+        "max_abs_error": 0.0007497028869849487,
+        "output_rmse": 1.5927185397300876e-05,
+        "relative_output_l2_error": 5.601309657644162e-07,
+        "score_abs_error": 8.595793747900871e-07,
+        "score_relative_error": 8.69937452564193e-08
+      },
+      "corrected_fp32_tflite": {
+        "max_abs_error": 0.0013591094451683716,
+        "output_rmse": 2.988601457998767e-05,
+        "relative_output_l2_error": 1.0510383217096715e-06,
+        "score_abs_error": 1.3135804746156055e-06,
+        "score_relative_error": 1.3294093429175446e-07
+      },
+      "keras_single_vs_record_batch": {
+        "max_abs_error": 0.0018711090087890625,
+        "output_rmse": 4.5096158498436526e-05,
+        "relative_output_l2_error": 1.5859516541552665e-06,
+        "score_abs_error": 2.3869998688752503e-06,
+        "score_relative_error": 2.415764417331309e-07
+      }
+    }
+  },
+  {
+    "recording_id": "normal_id_04_00000500.wav",
+    "variants": {
+      "float64_fold_algebra": {
+        "max_abs_error": 5.684341886080801e-13,
+        "output_rmse": 2.064049345637796e-14,
+        "relative_output_l2_error": 7.18416064218831e-16,
+        "score_abs_error": 0.0,
+        "score_relative_error": 0.0
+      },
+      "keras_fp32_record_batch": {
+        "max_abs_error": 0.001007899954423408,
+        "output_rmse": 2.098488530298705e-05,
+        "relative_output_l2_error": 7.304030177048415e-07,
+        "score_abs_error": 1.8673538804137024e-07,
+        "score_relative_error": 1.8182352436054533e-08
+      },
+      "keras_fp32_single_row_graph": {
+        "max_abs_error": 0.000529318114196542,
+        "output_rmse": 1.0084836059068544e-05,
+        "relative_output_l2_error": 3.5101429358557397e-07,
+        "score_abs_error": 6.275307917746886e-08,
+        "score_relative_error": 6.110243023671505e-09
+      },
+      "corrected_fp32_tflite": {
+        "max_abs_error": 0.001257553384199639,
+        "output_rmse": 2.6356917929403505e-05,
+        "relative_output_l2_error": 9.173827788467826e-07,
+        "score_abs_error": 4.407322755639598e-07,
+        "score_relative_error": 4.291393103525113e-08
+      },
+      "keras_single_vs_record_batch": {
+        "max_abs_error": 0.0010294914245605469,
+        "output_rmse": 2.5930370515139922e-05,
+        "relative_output_l2_error": 9.025364168156491e-07,
+        "score_abs_error": 2.494884672188391e-07,
+        "score_relative_error": 2.4292595018029514e-08
+      }
+    }
+  },
+  {
+    "recording_id": "normal_id_05_00000000.wav",
+    "variants": {
+      "float64_fold_algebra": {
+        "max_abs_error": 2.0108359422010835e-12,
+        "output_rmse": 3.668259766075585e-14,
+        "relative_output_l2_error": 1.2870459812884584e-15,
+        "score_abs_error": 1.7763568394002505e-15,
+        "score_relative_error": 1.652848648675847e-16
+      },
+      "keras_fp32_record_batch": {
+        "max_abs_error": 0.001253409218537449,
+        "output_rmse": 1.5878810606146882e-05,
+        "relative_output_l2_error": 5.571241046581023e-07,
+        "score_abs_error": 2.53576757991425e-06,
+        "score_relative_error": 2.3594583728077827e-07
+      },
+      "keras_fp32_single_row_graph": {
+        "max_abs_error": 0.0008242628455938927,
+        "output_rmse": 1.2703519223892062e-05,
+        "relative_output_l2_error": 4.457158000787585e-07,
+        "score_abs_error": 2.48424621318577e-07,
+        "score_relative_error": 2.311519231591172e-08
+      },
+      "corrected_fp32_tflite": {
+        "max_abs_error": 0.0006941726488136624,
+        "output_rmse": 1.6578629126911756e-05,
+        "relative_output_l2_error": 5.816779441410999e-07,
+        "score_abs_error": 1.507778030429563e-06,
+        "score_relative_error": 1.402943836971432e-07
+      },
+      "keras_single_vs_record_batch": {
+        "max_abs_error": 0.0008373260498046875,
+        "output_rmse": 1.658879493278025e-05,
+        "relative_output_l2_error": 5.820346594161479e-07,
+        "score_abs_error": 2.287342958595673e-06,
+        "score_relative_error": 2.1283069518138312e-07
+      }
+    }
+  },
+  {
+    "recording_id": "normal_id_05_00000500.wav",
+    "variants": {
+      "float64_fold_algebra": {
+        "max_abs_error": 3.0517810500896303e-12,
+        "output_rmse": 1.0909156229707358e-13,
+        "relative_output_l2_error": 3.5159295542237514e-15,
+        "score_abs_error": 0.0,
+        "score_relative_error": 0.0
+      },
+      "keras_fp32_record_batch": {
+        "max_abs_error": 0.000829715227077088,
+        "output_rmse": 2.6256319542575492e-05,
+        "relative_output_l2_error": 8.46219156835377e-07,
+        "score_abs_error": 2.0589713702889867e-06,
+        "score_relative_error": 2.072942225610016e-07
+      },
+      "keras_fp32_single_row_graph": {
+        "max_abs_error": 0.0003964850225983696,
+        "output_rmse": 1.2089108695029721e-05,
+        "relative_output_l2_error": 3.8962183371553563e-07,
+        "score_abs_error": 7.10982249074732e-07,
+        "score_relative_error": 7.158065172899082e-08
+      },
+      "corrected_fp32_tflite": {
+        "max_abs_error": 0.001569407021882796,
+        "output_rmse": 4.9888314586692485e-05,
+        "relative_output_l2_error": 1.6078585361910142e-06,
+        "score_abs_error": 4.421011789546014e-06,
+        "score_relative_error": 4.451009931810442e-07
+      },
+      "keras_single_vs_record_batch": {
+        "max_abs_error": 0.00077056884765625,
+        "output_rmse": 3.0127446668914344e-05,
+        "relative_output_l2_error": 9.7098233901194e-07,
+        "score_abs_error": 2.7699536193637186e-06,
+        "score_relative_error": 2.7887481648085415e-07
+      }
+    }
+  },
+  {
+    "recording_id": "normal_id_06_00000000.wav",
+    "variants": {
+      "float64_fold_algebra": {
+        "max_abs_error": 1.7337242752546445e-12,
+        "output_rmse": 2.6058519636516235e-14,
+        "relative_output_l2_error": 8.628792018584251e-16,
+        "score_abs_error": 3.552713678800501e-15,
+        "score_relative_error": 3.5150200984084364e-16
+      },
+      "keras_fp32_record_batch": {
+        "max_abs_error": 0.0009452286851416858,
+        "output_rmse": 1.533891047889613e-05,
+        "relative_output_l2_error": 5.079193682537664e-07,
+        "score_abs_error": 3.4989788844086434e-10,
+        "score_relative_error": 3.4618554194200086e-11
+      },
+      "keras_fp32_single_row_graph": {
+        "max_abs_error": 0.0005055894372176795,
+        "output_rmse": 8.93102832542591e-06,
+        "relative_output_l2_error": 2.957343203187717e-07,
+        "score_abs_error": 4.0394189504411315e-07,
+        "score_relative_error": 3.996561524622035e-08
+      },
+      "corrected_fp32_tflite": {
+        "max_abs_error": 0.0007382813584815295,
+        "output_rmse": 1.5945150502075118e-05,
+        "relative_output_l2_error": 5.279938741977754e-07,
+        "score_abs_error": 2.0616163887154926e-07,
+        "score_relative_error": 2.0397430518492685e-08
+      },
+      "keras_single_vs_record_batch": {
+        "max_abs_error": 0.0010547637939453125,
+        "output_rmse": 1.8203959797760273e-05,
+        "relative_output_l2_error": 6.027900358862925e-07,
+        "score_abs_error": 4.035919971556723e-07,
+        "score_relative_error": 3.99309966906438e-08
+      }
+    }
+  },
+  {
+    "recording_id": "normal_id_06_00000500.wav",
+    "variants": {
+      "float64_fold_algebra": {
+        "max_abs_error": 3.410605131648481e-13,
+        "output_rmse": 1.3182664717575903e-14,
+        "relative_output_l2_error": 4.606476024084337e-16,
+        "score_abs_error": 0.0,
+        "score_relative_error": 0.0
+      },
+      "keras_fp32_record_batch": {
+        "max_abs_error": 0.00018201799363382065,
+        "output_rmse": 9.565915932697864e-06,
+        "relative_output_l2_error": 3.3426597229335974e-07,
+        "score_abs_error": 3.9806845819612136e-08,
+        "score_relative_error": 3.881500710872651e-09
+      },
+      "keras_fp32_single_row_graph": {
+        "max_abs_error": 0.0001847896467239707,
+        "output_rmse": 5.145891584672544e-06,
+        "relative_output_l2_error": 1.7981513385322807e-07,
+        "score_abs_error": 4.059951770329917e-07,
+        "score_relative_error": 3.9587928553937856e-08
+      },
+      "corrected_fp32_tflite": {
+        "max_abs_error": 0.0003912296403854043,
+        "output_rmse": 1.0906276861018627e-05,
+        "relative_output_l2_error": 3.811027887656555e-07,
+        "score_abs_error": 2.2369602525884602e-07,
+        "score_relative_error": 2.1812235136545605e-08
+      },
+      "keras_single_vs_record_batch": {
+        "max_abs_error": 0.000247955322265625,
+        "output_rmse": 1.0715412764073597e-05,
+        "relative_output_l2_error": 3.744332667466652e-07,
+        "score_abs_error": 3.6618833121337957e-07,
+        "score_relative_error": 3.570642770447068e-08
+      }
+    }
+  },
+  {
+    "recording_id": "normal_id_07_00000000.wav",
+    "variants": {
+      "float64_fold_algebra": {
+        "max_abs_error": 3.0269120543380268e-12,
+        "output_rmse": 4.077520070488092e-14,
+        "relative_output_l2_error": 1.5622755558742898e-15,
+        "score_abs_error": 0.0,
+        "score_relative_error": 0.0
+      },
+      "keras_fp32_record_batch": {
+        "max_abs_error": 0.0020652589274430255,
+        "output_rmse": 2.8537546254812242e-05,
+        "relative_output_l2_error": 1.0933977066405559e-06,
+        "score_abs_error": 1.2683064412044587e-06,
+        "score_relative_error": 1.2196007569837572e-07
+      },
+      "keras_fp32_single_row_graph": {
+        "max_abs_error": 0.0005863116434543514,
+        "output_rmse": 1.3300589890285119e-05,
+        "relative_output_l2_error": 5.096035360977102e-07,
+        "score_abs_error": 9.348992620061836e-07,
+        "score_relative_error": 8.989971276685252e-08
+      },
+      "corrected_fp32_tflite": {
+        "max_abs_error": 0.00029544097695044513,
+        "output_rmse": 9.585967028421502e-06,
+        "relative_output_l2_error": 3.672801533537805e-07,
+        "score_abs_error": 1.348169696768764e-06,
+        "score_relative_error": 1.2963970924568439e-07
+      },
+      "keras_single_vs_record_batch": {
+        "max_abs_error": 0.0021104812622070312,
+        "output_rmse": 3.272003176813724e-05,
+        "relative_output_l2_error": 1.2536468035063127e-06,
+        "score_abs_error": 2.2032057032106422e-06,
+        "score_relative_error": 2.1185981430366725e-07
+      }
+    }
+  },
+  {
+    "recording_id": "normal_id_07_00000150.wav",
+    "variants": {
+      "float64_fold_algebra": {
+        "max_abs_error": 3.248956659263058e-12,
+        "output_rmse": 6.290565468598626e-14,
+        "relative_output_l2_error": 2.1665370664203634e-15,
+        "score_abs_error": 5.329070518200751e-15,
+        "score_relative_error": 5.282510584892457e-16
+      },
+      "keras_fp32_record_batch": {
+        "max_abs_error": 0.0009238178959556365,
+        "output_rmse": 2.009981725584351e-05,
+        "relative_output_l2_error": 6.922588967627698e-07,
+        "score_abs_error": 1.1899636600531949e-06,
+        "score_relative_error": 1.1795669823469902e-07
+      },
+      "keras_fp32_single_row_graph": {
+        "max_abs_error": 0.001604741357869699,
+        "output_rmse": 3.0250494138489536e-05,
+        "relative_output_l2_error": 1.0418589100729852e-06,
+        "score_abs_error": 8.797080219835607e-07,
+        "score_relative_error": 8.720220387160406e-08
+      },
+      "corrected_fp32_tflite": {
+        "max_abs_error": 0.0014942515979825544,
+        "output_rmse": 5.691379755438678e-05,
+        "relative_output_l2_error": 1.9601711898213982e-06,
+        "score_abs_error": 7.548879636942729e-07,
+        "score_relative_error": 7.482925296265874e-08
+      },
+      "keras_single_vs_record_batch": {
+        "max_abs_error": 0.0006809234619140625,
+        "output_rmse": 1.9216376894767854e-05,
+        "relative_output_l2_error": 6.618323016410089e-07,
+        "score_abs_error": 2.0696716820367556e-06,
+        "score_relative_error": 2.0515887790643923e-07
+      }
+    }
+  }
+]

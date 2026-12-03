@@ -1,0 +1,21 @@
+{
+  "protocol_id": "toycar_full_training_compact_v3",
+  "parent_protocols": ["toycar_full_streamed_tf216_v1", "toycar_full_training_resident_v2"],
+  "mathematical_training_protocol": "same_model_data_loss_Adam_batch512_seed17_epoch_PCG64_order_and_array_tail_validation",
+  "epochs_target": 100,
+  "effective_training_recordings": 6300,
+  "normal_validation_recordings": 700,
+  "normal_source_recordings": 7000,
+  "test_recordings_used_for_selection": 0,
+  "canonical_fp32_feature_array_bytes": 3512320000,
+  "lossless_compact_frame_storage_bytes": 716800000,
+  "representation": "200 Mel frames x128 per recording; reconstruct identical 5-frame x128 inputs by indexed gathering",
+  "copy_validation": "all source windows checked for exact reconstruction and all copied values verified",
+  "training_validation": "controlled full fit yielded zero parameter differences and identical Adam state; checkpoint next update identical",
+  "continuation_epochs": [28,29],
+  "continued_optimizer_state": true,
+  "loader_changes_selected_using": "training_IO_and_memory_only; no_test_metrics",
+  "known_original_protocol_differences": ["modern dependency compatibility environment", "reproducible PCG64 epoch permutation differs from original TensorLikeDataAdapter RNG", "explicit two-thread CPU execution", "one fit call per epoch with retained optimizer"],
+  "final_model_selection": "fixed_epoch_100",
+  "precision_conversion_status": "separate_FP32_gate_still_pending"
+}

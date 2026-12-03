@@ -1,0 +1,27 @@
+{
+  "protocol_id": "exploratory_paired_recording_bootstrap_v1",
+  "analysis_specified_after_predictions_completed": true,
+  "registration_note": "Exploratory analysis; one macro metric was visible in the completion log before this analysis specification. No claim of preregistered analysis.",
+  "scope": "descriptive one-training-seed, one-noise-seed deployment-graph comparison",
+  "bootstrap_seed": 20261125,
+  "bootstrap_replicates": 1000,
+  "confidence_interval": "percentile 95 percent",
+  "resampling_unit": "complete recording, stratified by fixed machine ID and class",
+  "pairing": "same resampled recording indices across both models and all conditions",
+  "macro": "unweighted mean over the same four fixed machine IDs",
+  "contrasts": [
+    "INT8 minus FP32 for each condition",
+    "extra noise minus original for each model",
+    "difference in noise-induced change, INT8 minus FP32"
+  ],
+  "metrics": [
+    "ROC AUC",
+    "standardized pAUC at max_fpr 0.1"
+  ],
+  "inference_limit": "conditional on observed IDs, training weights, calibration subset and one perturbation realization; does not measure training-seed or unseen-machine uncertainty",
+  "strict_original_Keras_float_gate": "failed retained; these are exploratory comparisons anchored to the same corrected folded FP32 graph",
+  "saturation_unit": "quantized input feature element, counting the repeated five-frame input windows",
+  "not_a_confirmatory_hypothesis_test": true,
+  "analysis_script_sha256": "350580f5d30ecb8107afc0b75f52196afd76148fbb8934d6b1546f0b9af351d3",
+  "source_protocol_sha256": "71b12265cb658cee2e5475bc44089946ea9f856ca6af25ab1c515cea4f3f8872"
+}

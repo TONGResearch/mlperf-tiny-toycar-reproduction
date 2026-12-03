@@ -1,0 +1,452 @@
+[
+  {
+    "machine_id": "01",
+    "model_variant": "fp32",
+    "condition": "original",
+    "roc_auc": 0.9056385281385282,
+    "standardized_pauc_0_1": 0.7788220551378446,
+    "ci95_auc": [
+      0.8798750000000001,
+      0.9276236471861471
+    ],
+    "ci95_standardized_pauc": [
+      0.7264681590339485,
+      0.8241128389154705
+    ]
+  },
+  {
+    "machine_id": "01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_20db",
+    "roc_auc": 0.7027922077922077,
+    "standardized_pauc_0_1": 0.602984734563682,
+    "ci95_auc": [
+      0.6602835497835498,
+      0.7408008658008659
+    ],
+    "ci95_standardized_pauc": [
+      0.5674399065846434,
+      0.646562428799271
+    ]
+  },
+  {
+    "machine_id": "01",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_10db",
+    "roc_auc": 0.6494805194805195,
+    "standardized_pauc_0_1": 0.5077466393255867,
+    "ci95_auc": [
+      0.6061244588744589,
+      0.6905662878787879
+    ],
+    "ci95_standardized_pauc": [
+      0.4933356117566644,
+      0.5269480519480519
+    ]
+  },
+  {
+    "machine_id": "01",
+    "model_variant": "int8",
+    "condition": "original",
+    "roc_auc": 0.9017857142857143,
+    "standardized_pauc_0_1": 0.7746639325586695,
+    "ci95_auc": [
+      0.875816829004329,
+      0.9244932359307361
+    ],
+    "ci95_standardized_pauc": [
+      0.718955058099795,
+      0.8220166894509
+    ]
+  },
+  {
+    "machine_id": "01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_20db",
+    "roc_auc": 0.7070779220779222,
+    "standardized_pauc_0_1": 0.5940988835725678,
+    "ci95_auc": [
+      0.6648035714285715,
+      0.7460213744588744
+    ],
+    "ci95_standardized_pauc": [
+      0.5578662565504671,
+      0.6328890407837776
+    ]
+  },
+  {
+    "machine_id": "01",
+    "model_variant": "int8",
+    "condition": "extra_awgn_10db",
+    "roc_auc": 0.6573268398268397,
+    "standardized_pauc_0_1": 0.5203918888129414,
+    "ci95_auc": [
+      0.6150676406926407,
+      0.6980435606060605
+    ],
+    "ci95_standardized_pauc": [
+      0.5008515607199817,
+      0.5456838118022329
+    ]
+  },
+  {
+    "machine_id": "02",
+    "model_variant": "fp32",
+    "condition": "original",
+    "roc_auc": 0.904366576819407,
+    "standardized_pauc_0_1": 0.8226698822528018,
+    "ci95_auc": [
+      0.8772563342318059,
+      0.9289598382749327
+    ],
+    "ci95_standardized_pauc": [
+      0.7802227266278905,
+      0.8602369130373102
+    ]
+  },
+  {
+    "machine_id": "02",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_20db",
+    "roc_auc": 0.8190512129380053,
+    "standardized_pauc_0_1": 0.702596112923819,
+    "ci95_auc": [
+      0.7845800539083558,
+      0.8493617250673854
+    ],
+    "ci95_standardized_pauc": [
+      0.6546375372393247,
+      0.7493204709887927
+    ]
+  },
+  {
+    "machine_id": "02",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_10db",
+    "roc_auc": 0.7445390835579515,
+    "standardized_pauc_0_1": 0.5774719818413959,
+    "ci95_auc": [
+      0.7054765498652291,
+      0.7812056603773585
+    ],
+    "ci95_standardized_pauc": [
+      0.5485047524471557,
+      0.6084011916583912
+    ]
+  },
+  {
+    "machine_id": "02",
+    "model_variant": "int8",
+    "condition": "original",
+    "roc_auc": 0.8934770889487871,
+    "standardized_pauc_0_1": 0.82278337352816,
+    "ci95_auc": [
+      0.8645280323450134,
+      0.920712938005391
+    ],
+    "ci95_standardized_pauc": [
+      0.7813945240459639,
+      0.8594580791601646
+    ]
+  },
+  {
+    "machine_id": "02",
+    "model_variant": "int8",
+    "condition": "extra_awgn_20db",
+    "roc_auc": 0.8329595687331537,
+    "standardized_pauc_0_1": 0.708611150517804,
+    "ci95_auc": [
+      0.7994816711590296,
+      0.8629078167115902
+    ],
+    "ci95_standardized_pauc": [
+      0.6625209249538941,
+      0.755830614271528
+    ]
+  },
+  {
+    "machine_id": "02",
+    "model_variant": "int8",
+    "condition": "extra_awgn_10db",
+    "roc_auc": 0.7700377358490567,
+    "standardized_pauc_0_1": 0.6211093772166265,
+    "ci95_auc": [
+      0.7325159029649596,
+      0.8036792452830189
+    ],
+    "ci95_standardized_pauc": [
+      0.5871088097602497,
+      0.6569726202298198
+    ]
+  },
+  {
+    "machine_id": "03",
+    "model_variant": "fp32",
+    "condition": "original",
+    "roc_auc": 0.6961832884097034,
+    "standardized_pauc_0_1": 0.5845651865512839,
+    "ci95_auc": [
+      0.6570199460916444,
+      0.7355609164420485
+    ],
+    "ci95_standardized_pauc": [
+      0.5558490566037736,
+      0.6152716697403887
+    ]
+  },
+  {
+    "machine_id": "03",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_20db",
+    "roc_auc": 0.5829865229110511,
+    "standardized_pauc_0_1": 0.5317917435097177,
+    "ci95_auc": [
+      0.5356137466307278,
+      0.6295730458221025
+    ],
+    "ci95_standardized_pauc": [
+      0.5087530146120017,
+      0.559940417080437
+    ]
+  },
+  {
+    "machine_id": "03",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_10db",
+    "roc_auc": 0.540733153638814,
+    "standardized_pauc_0_1": 0.5150517803943822,
+    "ci95_auc": [
+      0.49372695417789764,
+      0.5877854447439353
+    ],
+    "ci95_standardized_pauc": [
+      0.499554546744219,
+      0.534746772591857
+    ]
+  },
+  {
+    "machine_id": "03",
+    "model_variant": "int8",
+    "condition": "original",
+    "roc_auc": 0.6941994609164421,
+    "standardized_pauc_0_1": 0.5880266704497092,
+    "ci95_auc": [
+      0.6535083557951482,
+      0.7351743935309973
+    ],
+    "ci95_standardized_pauc": [
+      0.5615775287274791,
+      0.6177159880834161
+    ]
+  },
+  {
+    "machine_id": "03",
+    "model_variant": "int8",
+    "condition": "extra_awgn_20db",
+    "roc_auc": 0.6065229110512129,
+    "standardized_pauc_0_1": 0.5365016314370833,
+    "ci95_auc": [
+      0.5606973045822102,
+      0.651400269541779
+    ],
+    "ci95_standardized_pauc": [
+      0.5117576961271102,
+      0.5634600652574834
+    ]
+  },
+  {
+    "machine_id": "03",
+    "model_variant": "int8",
+    "condition": "extra_awgn_10db",
+    "roc_auc": 0.5638490566037735,
+    "standardized_pauc_0_1": 0.5128387005248971,
+    "ci95_auc": [
+      0.5158714285714286,
+      0.6094897574123989
+    ],
+    "ci95_standardized_pauc": [
+      0.4970619946091644,
+      0.5328713292665626
+    ]
+  },
+  {
+    "machine_id": "04",
+    "model_variant": "fp32",
+    "condition": "original",
+    "roc_auc": 0.9362156334231806,
+    "standardized_pauc_0_1": 0.8291956305858985,
+    "ci95_auc": [
+      0.9160417789757411,
+      0.953677088948787
+    ],
+    "ci95_standardized_pauc": [
+      0.7870690878138744,
+      0.8696623634558094
+    ]
+  },
+  {
+    "machine_id": "04",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_20db",
+    "roc_auc": 0.7290458221024259,
+    "standardized_pauc_0_1": 0.6027237906085969,
+    "ci95_auc": [
+      0.6845150943396227,
+      0.7672471698113208
+    ],
+    "ci95_standardized_pauc": [
+      0.564621932188963,
+      0.6432430131933607
+    ]
+  },
+  {
+    "machine_id": "04",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_10db",
+    "roc_auc": 0.5720862533692722,
+    "standardized_pauc_0_1": 0.5469428287700383,
+    "ci95_auc": [
+      0.5233908355795148,
+      0.6161194070080862
+    ],
+    "ci95_standardized_pauc": [
+      0.5253624627606753,
+      0.5698155766775429
+    ]
+  },
+  {
+    "machine_id": "04",
+    "model_variant": "int8",
+    "condition": "original",
+    "roc_auc": 0.9293908355795149,
+    "standardized_pauc_0_1": 0.8370265285856151,
+    "ci95_auc": [
+      0.9070727762803236,
+      0.9479353099730459
+    ],
+    "ci95_standardized_pauc": [
+      0.7936572563484182,
+      0.8750503617534402
+    ]
+  },
+  {
+    "machine_id": "04",
+    "model_variant": "int8",
+    "condition": "extra_awgn_20db",
+    "roc_auc": 0.7732075471698113,
+    "standardized_pauc_0_1": 0.6211661228543056,
+    "ci95_auc": [
+      0.7299493261455527,
+      0.8093814016172507
+    ],
+    "ci95_standardized_pauc": [
+      0.5761611576110087,
+      0.6683316782522343
+    ]
+  },
+  {
+    "machine_id": "04",
+    "model_variant": "int8",
+    "condition": "extra_awgn_10db",
+    "roc_auc": 0.6688194070080862,
+    "standardized_pauc_0_1": 0.5515392254220457,
+    "ci95_auc": [
+      0.6217487870619945,
+      0.7094576819407009
+    ],
+    "ci95_standardized_pauc": [
+      0.5266193786352674,
+      0.5772549297772733
+    ]
+  },
+  {
+    "machine_id": "macro",
+    "model_variant": "fp32",
+    "condition": "original",
+    "roc_auc": 0.8606010066977048,
+    "standardized_pauc_0_1": 0.7538131886319572,
+    "ci95_auc": [
+      0.846140224260802,
+      0.8741679375459446
+    ],
+    "ci95_standardized_pauc": [
+      0.7321087828920501,
+      0.7734793297566387
+    ]
+  },
+  {
+    "machine_id": "macro",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_20db",
+    "roc_auc": 0.7084689414359225,
+    "standardized_pauc_0_1": 0.610024095401454,
+    "ci95_auc": [
+      0.6880090250551336,
+      0.7281970003267174
+    ],
+    "ci95_standardized_pauc": [
+      0.5916450659775511,
+      0.6299626411117846
+    ]
+  },
+  {
+    "machine_id": "macro",
+    "model_variant": "fp32",
+    "condition": "extra_awgn_10db",
+    "roc_auc": 0.6267097525116393,
+    "standardized_pauc_0_1": 0.5368033075828508,
+    "ci95_auc": [
+      0.6065187788430124,
+      0.6466594768439108
+    ],
+    "ci95_standardized_pauc": [
+      0.5263882530081637,
+      0.548231970363301
+    ]
+  },
+  {
+    "machine_id": "macro",
+    "model_variant": "int8",
+    "condition": "original",
+    "roc_auc": 0.8547132749326145,
+    "standardized_pauc_0_1": 0.7556251262805385,
+    "ci95_auc": [
+      0.8403741898431757,
+      0.8689578486175774
+    ],
+    "ci95_standardized_pauc": [
+      0.7340438655601267,
+      0.7748428317792767
+    ]
+  },
+  {
+    "machine_id": "macro",
+    "model_variant": "int8",
+    "condition": "extra_awgn_20db",
+    "roc_auc": 0.7299419872580251,
+    "standardized_pauc_0_1": 0.6150944470954401,
+    "ci95_auc": [
+      0.7095765327636199,
+      0.749237549262844
+    ],
+    "ci95_standardized_pauc": [
+      0.5962640789366213,
+      0.6360267239174265
+    ]
+  },
+  {
+    "machine_id": "macro",
+    "model_variant": "int8",
+    "condition": "extra_awgn_10db",
+    "roc_auc": 0.665008259821939,
+    "standardized_pauc_0_1": 0.5514697979941277,
+    "ci95_auc": [
+      0.6443675967900026,
+      0.6850484600894389
+    ],
+    "ci95_standardized_pauc": [
+      0.5394054107717836,
+      0.5657047058576974
+    ]
+  }
+]

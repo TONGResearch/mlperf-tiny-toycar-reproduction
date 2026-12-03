@@ -1,0 +1,21 @@
+{
+  "status": "completed",
+  "n_recordings_planned": 2459,
+  "n_completed_recordings": 2459,
+  "n_predictions": 9836,
+  "n_failed": 0,
+  "expected_predictions": 9836,
+  "started_at": "2026-11-25T23:38:25.814657+08:00",
+  "environment": {
+    "tensorflow": "2.16.2",
+    "tf-keras": "2.16.0",
+    "numpy": "1.26.4",
+    "librosa": "0.10.2.post1",
+    "scikit-learn": "1.5.2"
+  },
+  "elapsed_seconds": 615.1228503329912,
+  "metric_crosscheck": "passed",
+  "n_exact_original_feature_matches": 2459,
+  "ended_at": "2026-11-25T23:48:41.881327+08:00",
+  "max_keras_to_fp32_recording_score_difference": null
+}
