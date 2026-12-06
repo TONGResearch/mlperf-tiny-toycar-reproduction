@@ -80,6 +80,13 @@ python3 -m unittest discover -s campaign/project/scripts -p test_metrics.py -v
 
 Use a new receipt path on each invocation. The verifier checks published file hashes, 15 final prediction runs, all 118,032 designated predictions, per-run metrics, aggregate means/SD, training/validation/test separation, nine calibration manifests, and three final 100-epoch model records. It **does not generate new predictions**, restore audio, rerun training, or validate MCU behavior. One optional sklearn cross-check skips if sklearn is absent.
 
+For one command that also retains the verifier receipt and unit-check logs, run
+`python scripts/verify_published.py`. It creates a new directory under
+`local_runs/` and records command exit codes, the source revision and log hashes
+in `verification-run.json`. This is still artifact verification, not model
+re-inference. Frozen files under `campaign/` preserve exact Git bytes on Windows
+as well as Linux; do not regenerate their manifest to hide line-ending changes.
+
 For new model inference on an official recording, see [the inference command](docs/reproduction.md#model-inference). Archived campaign scripts record the executed workflow and its historical run-ID guards; they are not a generic one-command retraining interface.
 
 ## Repository map

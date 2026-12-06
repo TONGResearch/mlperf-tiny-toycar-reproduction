@@ -1,0 +1,3 @@
+# Published hashes address exact Git bytes, including text line endings.
+# Keep the frozen evidence payload byte-for-byte on every platform.
+campaign/** -text
