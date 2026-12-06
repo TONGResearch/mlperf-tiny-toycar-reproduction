@@ -7,13 +7,23 @@ permissions:
   contents: read
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           persist-credentials: false
-      - name: Recompute frozen metrics and verify published files
-        run: python3 campaign/verify_campaign.py --package campaign --output "$RUNNER_TEMP/toycar-review.json"
-      - name: Check metric and protocol edge cases
-        run: python3 -m unittest discover -s campaign/project/scripts -p test_metrics.py -v
+      - name: Verify frozen metrics and retain unit-check logs
+        run: python scripts/verify_published.py --output-dir local_runs/ci-verification
+      - name: Retain verification receipts, including failures
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: toycar-verification-${{ matrix.os }}-${{ github.sha }}-${{ github.run_attempt }}
+          path: local_runs/ci-verification/
+          if-no-files-found: error
+          retention-days: 30
