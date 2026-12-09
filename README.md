@@ -119,7 +119,7 @@ Large audio archives, feature caches, local environments, native optimizer check
 
 ## Sources and attribution
 
-Start with [MLPerf Tiny Benchmark](https://arxiv.org/abs/2106.07597), the [fixed reference code](https://github.com/mlcommons/tiny/tree/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection), and the [DCASE2020 Task 2 description](https://arxiv.org/abs/2006.05822). The dataset releases request attribution to ToyADMOS, MIMII and DCASE2020 Task 2; this repository evaluates ToyCar only. See [references](docs/references.md), [BibTeX](references.bib), [license scope](LICENSE_SCOPE.md), and [third-party notices](NOTICE.md). AI coding tools assisted implementation and diagnostics; see [contributions](docs/contributions.md).
+Start with [MLPerf Tiny Benchmark](https://arxiv.org/abs/2106.07597), the [fixed reference code](https://github.com/mlcommons/tiny/tree/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection), and the [DCASE2020 Task 2 description](https://arxiv.org/abs/2006.05822). The dataset releases request attribution to ToyADMOS, MIMII and DCASE2020 Task 2; this repository evaluates ToyCar only. See [references](docs/references.md), [BibTeX](references.bib), [license scope](LICENSE_SCOPE.md), [third-party notices](NOTICE.md), and [contributions](docs/contributions.md).
 
 To reference this project use [CITATION.cff](CITATION.cff). It identifies a software/research-artifact snapshot, not a peer-reviewed publication. No DOI or venue acceptance is claimed.
 
