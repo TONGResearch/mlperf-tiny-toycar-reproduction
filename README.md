@@ -31,7 +31,7 @@ The project asks how faithfully a small autoencoder reference can be reproduced 
 
 This repository documents the ToyCar autoencoder reference pipeline from **MLPerf Tiny** in a modern Apple Silicon CPU environment. Three models were trained from scratch for 100 fixed epochs. Paired FP32 and INT8 deployment graphs were evaluated on 2,459 development recordings under original and additional Gaussian-noise conditions. Historical failures and subsequent numerical-reference changes are retained.
 
-This is a **reproduction study with an exploratory quantization study and an ongoing embedded extension**. It does not claim a new detector, an official MLPerf submission, or completed microcontroller deployment. Implementation, execution, diagnostics, and documentation were assisted by Codex/AI tools. See [contributions and tool use](docs/contributions.md).
+This is a **reproduction study with an exploratory quantization study and an ongoing embedded extension**. It does not claim a new detector, an official MLPerf submission, or completed microcontroller deployment.
 
 ## Status
 
@@ -119,7 +119,7 @@ Large audio archives, feature caches, local environments, native optimizer check
 
 ## Sources and attribution
 
-Start with [MLPerf Tiny Benchmark](https://arxiv.org/abs/2106.07597), the [fixed reference code](https://github.com/mlcommons/tiny/tree/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection), and the [DCASE2020 Task 2 description](https://arxiv.org/abs/2006.05822). The dataset releases request attribution to ToyADMOS, MIMII and DCASE2020 Task 2; this repository evaluates ToyCar only. See [references](docs/references.md), [BibTeX](references.bib), [license scope](LICENSE_SCOPE.md), and [third-party notices](NOTICE.md).
+Start with [MLPerf Tiny Benchmark](https://arxiv.org/abs/2106.07597), the [fixed reference code](https://github.com/mlcommons/tiny/tree/4addd0fa08d216e20637637874e084895f289da4/benchmark/training/anomaly_detection), and the [DCASE2020 Task 2 description](https://arxiv.org/abs/2006.05822). The dataset releases request attribution to ToyADMOS, MIMII and DCASE2020 Task 2; this repository evaluates ToyCar only. See [references](docs/references.md), [BibTeX](references.bib), [license scope](LICENSE_SCOPE.md), and [third-party notices](NOTICE.md). AI coding tools assisted implementation and diagnostics; see [contributions](docs/contributions.md).
 
 To reference this project use [CITATION.cff](CITATION.cff). It identifies a software/research-artifact snapshot, not a peer-reviewed publication. No DOI or venue acceptance is claimed.
 

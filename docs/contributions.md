@@ -1,13 +1,15 @@
-# Contributions and tool assistance
+# Contributions
 
-**Project maintainer:** Jiatong Li (TONGResearch), an undergraduate computer science student at Universiti Putra Malaysia. This repository does not imply institutional endorsement, a formal lab appointment, or unaided implementation.
+**Project maintainer:** Jiatong Li (TONGResearch), an undergraduate computer science student at Universiti Putra Malaysia. This repository does not imply institutional endorsement or a formal lab appointment.
 
-The maintainer initiated the reproduction project, set its research/application objectives, provided computing resources, selected its general direction, and supplied the target hardware information. Codex/AI tools assisted source inspection, implementation, execution, numerical diagnostics, artifact review, reporting and repository preparation. Reading, oral explanation, independent analysis and board operation should be attributed only when personally completed and documented.
+The maintainer initiated the reproduction project, set its research questions and direction, provided the computing resources and the target hardware, and directs the embedded extension.
 
-The experimental statements describe recorded computation, not a certificate of personal proficiency. Authorship for any later submitted paper must reflect actual scholarly contributions and the target venue's policies; the citation metadata here identifies this repository snapshot, not an accepted publication.
+**Tool use:** AI coding tools assisted implementation, numerical diagnostics and documentation.
 
-## Record later personal contributions
+The citation metadata identifies this repository snapshot, not an accepted publication.
 
-For each new entry record date, question, personally performed action, evidence path, finding and remaining uncertainty. Suitable examples after completion include tracing paired recordings, independently checking per-ID metrics, implementing a reviewed change, or measuring a board run. No such completion is inferred merely from an automatically generated file.
+## Personal contribution log
 
-AI tools are not listed as human authors. Third-party research, code and datasets retain their original attribution. Private application materials and the personal learning guide are outside this public repository.
+Each entry records the date, question, action personally performed, evidence path, finding and remaining uncertainty, for example independently checking per-ID metrics, implementing a change, or measuring a board run.
+
+Third-party research, code and datasets retain their original attribution.
